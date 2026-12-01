@@ -4,9 +4,9 @@
 
 # Türkçe Usta
 
-Yapay zekâ modelleri Türkçeyi çoğu zaman İngilizce düşünüp yazar: "önemli bir rol oynamaktadır", "etkili bir şekilde", "Günümüzün hızla değişen dünyasında"... Türkçe Usta, bu çeviri iskeletini söküp metni Türkçenin kendi sözdizimine, ek sistemine ve güncel TDK yazım kurallarına taşıyan bir **agent skill** paketidir. Claude Code, claude.ai, Codex ve Gemini CLI ile çalışır.
+Yapay zekâ modelleri Türkçeyi çoğu zaman İngilizce düşünüp yazar: "önemli bir rol oynamaktadır", "etkili bir şekilde", "Günümüzün hızla değişen dünyasında"... Türkçe Usta, bu çeviri iskeletini söküp metni Türkçenin kendi söz dizimine, ek sistemine ve güncel TDK yazım kurallarına taşıyan bir **agent skill** paketidir. Hedef, modelin Türkçeyi Türkçe büyümüş usta bir yazar gibi kullanmasıdır: doğru kelimeyle, doğal ritimle, yapmacıklığa kaçmadan. Claude Code, claude.ai, ChatGPT, Codex, Gemini ve Antigravity ile çalışır.
 
-Skill kendiliğinden devreye girmez. `/turkce-usta` yazdığınızda ya da açıkça Türkçe yazım ve düzeltme desteği istediğinizde açılır.
+Claude Code'da skill kendiliğinden devreye girmez, `/turkce-usta` yazdığınızda açılır. Bu davranışı sağlayan `disable-model-invocation` alanını yalnız Claude Code tanır. Diğer platformlarda skill, Türkçe metin, senaryo ya da düzeltme istediğinizde açıklamasına bakılarak devreye girer.
 
 <p align="center">
   <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip">
@@ -18,17 +18,28 @@ Skill kendiliğinden devreye girmez. `/turkce-usta` yazdığınızda ya da açı
 
 ## Ne sağlar
 
-- **TDK imla ve noktalama.** Kesme işareti ve ekler (`TDK'ye`, `URL'yi`, `GitHub'da`, `Türk Dil Kurumuna`), ayrı yazılan `de/da`, `ki` ve `mi`, noktalı saat (`14.30`), sayı ve yüzde biçimi (`1.250,75 TL`, `%25`), düzeltme işareti (`hâlâ/hala`, `resmî`), başlıklarda bağlaçların küçük yazılması. Uzun tire (`—`) ara sözde kullanılmaz.
-- **Türkçe cümle mimarisi.** Niteleyici sıfat-fiille ismin önüne alınır, vurgulanan bilgi yüklemin hemen önüne yerleşir, ardışık eylemler ulaçlarla (`-Ip`, `-ArAk`, `-IncA`) bağlanır. "Bir sistem kurduk, bu sistem..." türü İngilizce iskelet kurulmaz.
-- **Bağlaç ve ek çeşitliliği.** `ancak, ayrıca, dolayısıyla` refleksi yerine nüansa göre seçim (*oysa, hâlbuki, nitekim, zira, meğer, gelgelelim, kaldı ki, diye*). Kanıtsal `-mIş`, `-(y)Iver`, işteş çatı, `m-p-r-s` pekiştirmesi (*bembeyaz, sapasağlam*) gibi Türkçenin kendi araçları kullanılır; `-mAktAdIr` yığını çözülür.
-- **Yapay zekâ kalıbı temizliği.** "Günümüzün hızla değişen dünyasında", "sadece X değil, aynı zamanda Y", "Önemle belirtmek gerekir ki", "Sonuç olarak şunu söyleyebiliriz ki", "rol oynamak / sahip olmak / gerçekleştirmek" gibi kof fiiller, mekanik üçlemeler ve slogan kapanışları ayıklanır.
-- **Olgu kilidi.** Metin onarılırken kaynakta olmayan sayı, tarih, kişi, kurum ya da neden-sonuç bağı eklenmez. Somut veri gerekiyorsa `[somut veri: ...]` yer tutucusu bırakılır.
-- **Sicil ayarı.** Sohbet, blog, teknik, kurumsal e-posta, akademik, resmî/hukuki, edebî ve arayüz metni için ayrı ölçüler. Resmî yazışma için Resmî Yazışma Yönetmeliği ve CK 2646 biçimleri; hukuk metninde mevzuat yazımı (*re'sen, zamanaşımı*) ile genel TDK yazımının (*resen, zaman aşımı*) aynı belgede karışmaması.
-- **Aşırı düzeltme freni.** Yaşayan yabancı kökenli sözcükler (*sistem, performans, detay*) zorla öz Türkçeye çevrilmez. Kullanıcının kendi yazısından örnek varsa onun sesi en üst kural sayılır.
-- **Dört çalışma modu.** `yaz` (sıfırdan üretim), `duzelt` (varsayılan onarım), `denetle` (yeniden yazmadan P0/P1/P2 bulgu listesi), `imla` (düzeltilmiş metin ve `Yanlış -> Doğru -> Kural` tablosu).
+- **Türkçe düşünme.** Anlam önce Türkçe sıralanır: bilinen bilgi başta, yeni bilgi çoğunlukla yüklemin önünde, yüklem sonda. Niteleyici ismin önüne alınır, ardışık eylemler ulaçla bağlanır. "Bir sistem kurduk, bu sistem..." türü İngilizce iskelet kurulmaz.
+- **Doğru kelime, nadir kelime değil.** Bağlaç ve geçişler derlem sıklığına göre üç banda ayrılır: çekirdek (*ama, çünkü, yine de*), yazı dili (*fakat, oysa, dolayısıyla*) ve işaretli (*lakin, zira, gelgelelim*). İşaretli kelimeler bütçelidir: metinde en çok bir iki kez geçer ve tekrar etmez. Gündelik kelimeden "fazla sıradan" diye kaçılmaz.
+- **Tekrar yönetimi.** Yakın cümlelerde aynı içerik kelimesi ve aynı açılış önce cümle yeniden kurularak kırılır. Sözlükten rastgele eş anlamlı çekilmez; anahtar terim metin boyunca aynı kalır.
+- **Ek ve yapı zenginliği.** Türkçenin inceliği çoğu zaman ekte ve kuruluştadır: ulaçlar, görünüş ve kip, duyulan geçmiş *-mış*, işteş ve ettirgen çatı, ikileme, pekiştirme. Ünlü uyumu, ünsüz değişimi, kaynaştırma ve ek sırası gibi modelin sık yanıldığı ses olayları ayrı bir bölümde.
+- **Seslendirme ve video metni.** Kulak için yazım: nefese göre cümle, vurgu, sayı ve kısaltma okunuşu, ilk saniyelerde kanca, tek mesajlı kapanış. Yapmacık kibarlık ve abartılı coşku yok.
+- **TDK imla ve noktalama.** Kesme işareti ve ekler (`TDK'ye`, `URL'yi`, `GitHub'da`, `Türk Dil Kurumuna`), ayrı yazılan `de/da`, `ki` ve `mi`, noktalı saat (`14.30`), sayı ve yüzde biçimi (`1.250,75 TL`, `%25`), düzeltme işareti (`hâlâ/hala`, `resmî`), birleşik ve ayrı yazımlar.
+- **Yapay zekâ kalıbı temizliği.** Türkçe YZ metinlerinde ölçülmüş izler (cümle başı bağlaç yığını, `-arak` zinciri, kalıp kapanış) ve çeviri kalıpları ("Günümüzün hızla değişen dünyasında", "sadece X değil, aynı zamanda Y", "rol oynamak / sahip olmak / gerçekleştirmek") ayıklanır. Kof ifade açılırken iddia büyütülmez.
+- **Olgu kilidi.** Metin onarılırken kaynakta olmayan sayı, tarih, kişi, kurum ya da neden-sonuç bağı eklenmez; kaynaktaki hiçbir olgu, atıf ya da kesinlik derecesi de düşmez. Somut veri gerekiyorsa `[somut veri: ...]` yer tutucusu bırakılır.
+- **Talimat önceliği.** Kullanıcının verdiği uzunluk, cümle sayısı ya da biçim sınırı bütün üslup ilkelerinden önce gelir.
+- **Sicil ayarı.** Sohbet, blog, teknik, kurumsal e-posta, akademik, resmî/hukukî, edebî, arayüz, seslendirme ve sosyal medya için ayrı ölçüler. Resmî yazışmada Resmî Yazışma Yönetmeliği biçimleri; hukuk metninde mevzuat yazımı ile genel TDK yazımının aynı belgede karışmaması.
+- **Dört çalışma modu.** `yaz` (sıfırdan üretim), `duzelt` (varsayılan onarım), `denetle` (yeniden yazmadan K/Ç/Ü bulgu listesi), `imla` (düzeltilmiş metin ve `Yanlış → Doğru → Kural` tablosu).
 - **Yerel denetim betiği.** `scripts/denetle.py`, yalnız Python standart kütüphanesiyle çalışır; ağ bağlantısı ya da dış paket istemez.
 
-Ayrıntılar yedi başvuru dosyasında durur: sözdizimi, ekler ve kipler, bağlaçlar, duygu ve anlatım, TDK imla ve terim, yapay zekâ kalıbı temizliği, sicil profilleri. Model yalnız işin gerektirdiği dosyayı açar.
+Ayrıntılar dokuz başvuru dosyasında durur: cümle ve bilgi yapısı, ekler ve ses olayları, bağlaçlar, söz varlığı ve çeşitlilik, anlatım ve ritim, seslendirme, TDK yazımı, yapay zekâ izleri, sicil ve örnekler. Model yalnız işin gerektirdiği dosyayı açar.
+
+## v3'te ne değişti
+
+- **Nadir kelime baskısı kalktı.** v2 nadir bağlaçları öne çıkardığı için modeller *lakin*, *zira* gibi kelimeleri gereğinden sık kullanabiliyordu. v3'te kelimeler derlem sıklığına göre bantlara ayrıldı ve işaretli kelimeye bütçe kondu.
+- **Yeni dosyalar:** söz varlığı ve tekrar yönetimi (`04`), seslendirme ve video metni (`06`). Ekler dosyasına ses olayları bölümü eklendi.
+- **Doğruluk denetimi:** v2'deki yazım ve dil bilgisi iddiaları TDK Yazım Kılavuzu, Güncel Türkçe Sözlük ve dil bilgisi kaynaklarıyla tek tek karşılaştırıldı. Yanlış ya da eksik maddeler düzeltildi, üslup tercihleri kesin kural gibi sunulmaktan çıkarıldı. Örnekler, kaynakta olmayan bilgi eklemeyecek biçimde yeniden yazıldı.
+- **v2 testinin dersleri işlendi:** kullanıcının uzunluk sınırı artık ritim kuralından önce gelir; düzeltme sırasında anlam taşıyan kelimeler ve atıflar korunur.
+- **`denetle.py`:** işaretli kelime bütçesi, içerik kelimesi tekrarı, açılış tekrarı ve seslendirme sicili denetimleri eklendi; büyük harfli kısaltma kuralı gibi çalışmayan desenler onarıldı. Seçenek artık `--sicil` (eski `--register` de çalışır).
 
 ## Normal model ne yazıyor, Türkçe Usta ile ne yazıyor
 
@@ -36,7 +47,7 @@ Ayrıntılar yedi başvuru dosyasında durur: sözdizimi, ekler ve kipler, bağl
   <img src="docs/once-sonra.png" alt="Solda tekdüze gri bloklar, sağda akışkan mürekkep vuruşları" width="100%">
 </p>
 
-Aşağıdaki örneklerin hepsi testteki gerçek çıktılardır; tek harfine dokunulmadan alıntılandı. "Skill'siz" sütunu aynı modelin aynı istemi skill yüklenmeden yanıtladığı hâldir.
+Aşağıdaki örneklerin hepsi v2.2.0 testindeki gerçek çıktılardır; tek harfine dokunulmadan alıntılandı. "Skill'siz" sütunu aynı modelin aynı istemi skill yüklenmeden yanıtladığı hâldir.
 
 ### 1. Kalıp temizliği: Gemini 3.8 Flash (High), madde e
 
@@ -98,7 +109,7 @@ Skill'li çıktıdan:
 
 ## Testlerim ve sonuçlar
 
-Skill'in gerçekten bir şey değiştirip değiştirmediğini görmek için her modeli aynı sekiz görevle, skill'li ve skill'siz olarak iki kez çalıştırdım. Çıktıları kimliklerini gizleyerek puanlattım. Bütün çıktılar, puanlar ve puanlayıcı gerekçeleri [`testler/`](testler) klasöründe.
+Bu bölümdeki test v2.2.0 ile yapıldı. Skill'in gerçekten bir şey değiştirip değiştirmediğini görmek için her modeli aynı sekiz görevle, skill'li ve skill'siz olarak iki kez çalıştırdım. Çıktıları kimliklerini gizleyerek puanlattım. Bütün çıktılar, puanlar ve puanlayıcı gerekçeleri [`testler/`](testler) klasöründe.
 
 ### Test cümleleri
 
@@ -172,7 +183,7 @@ Tek örnekle 0,3 puanın altındaki farklar gürültüden ayırt edilemez. Bu so
 
 ### Skill'in zayıf kaldığı yerler
 
-- **Uzunluk sınırını aşma.** Madde g "4-5 cümle" istiyordu. Skill'li Claude Opus 5.5 yedi, skill'li Claude Sonnet 5.5 altı cümle yazdı; ikisinin skill'siz çıktısı beş cümleydi. Opus'un görev uyumu bu maddede 5'ten 2,33'e düştü. Muhtemel neden skill'in ritim kuralı: uzun cümleleri kısa, net ifadelerle harmanlama yönergesi cümleleri bölmeye itiyor ve açık cümle sayısı sınırını ezebiliyor. Bir sonraki sürümde "kullanıcının verdiği uzunluk sınırı ritim kuralından önce gelir" kuralı eklenecek; bu test, kuralın eklenmediği v2.2.0 ile yapıldı.
+- **Uzunluk sınırını aşma.** Madde g "4-5 cümle" istiyordu. Skill'li Claude Opus 5.5 yedi, skill'li Claude Sonnet 5.5 altı cümle yazdı; ikisinin skill'siz çıktısı beş cümleydi. Opus'un görev uyumu bu maddede 5'ten 2,33'e düştü. Muhtemel neden skill'in ritim kuralı: uzun cümleleri kısa, net ifadelerle harmanlama yönergesi cümleleri bölmeye itiyor ve açık cümle sayısı sınırını ezebiliyor. v3'te "kullanıcının verdiği uzunluk sınırı ritim kuralından önce gelir" kuralı eklendi; bu test, kuralın bulunmadığı v2.2.0 ile yapıldı.
 - **Bilgi kaybı.** Sadeleştirirken kaynaktaki bazı öğeler düştü: "önemli" ve "kendi" (madde c; Gemini 3.8 Flash, Claude Sonnet 5.5), "Uzmanlar" atfı (GPT-6.1 Sol, madde e). Görev uyumu dört modelde skill ile düştü: Claude Opus 5.5 4,58'den 4,21'e, GPT-6.1 Sol 4,58'den 4,29'a, Claude Sonnet 5.5 4,42'den 4,29'a, GPT-6.1 Terra 4,58'den 4,50'ye.
 - **Anlam kayması.** Claude Opus 5.5 madde c'de "Bu yeni özellik önemli, çünkü kullanıcılar verilerini onun sayesinde daha etkili yönetebiliyor." yazdı; neden-sonuç sırası değişti ve "kendi" düştü (4,58'den 4,08'e).
 - **Soru işareti kaybı.** Claude Sonnet 5.5 madde a'da skill ile `TDK'ye` düzeltmesini yaptı ama soru cümlesini noktayla bitirdi (5'ten 4,08'e).
@@ -203,20 +214,22 @@ Expand-Archive turkce-usta.zip -DestinationPath "$HOME\.claude\skills" -Force
 
 Sonuçta `~/.claude/skills/turkce-usta/SKILL.md` yolu oluşmalı. Claude Code'u yeniden başlatın ve `/turkce-usta` yazın.
 
-### Codex
+### Codex ve ChatGPT masaüstü
 
-Aynı arşivi `~/.codex/skills/` altına açın:
+Arşivi kullanıcı skill klasörüne açın. Güncel Codex `~/.agents/skills/` klasörünü okur; eski `~/.codex/skills/` klasörü de geriye uyumluluk için okunmaya devam eder.
 
 ```bash
-mkdir -p ~/.codex/skills
-unzip -o turkce-usta.zip -d ~/.codex/skills
+mkdir -p ~/.agents/skills
+unzip -o turkce-usta.zip -d ~/.agents/skills
 ```
 
-Windows'ta hedef klasör `"$HOME\.codex\skills"` olur. Codex'i yeniden başlatın; isteğinizde skill'in adını (`turkce-usta`) anın.
+Windows'ta hedef klasör `"$HOME\.agents\skills"` olur. Codex'i yeniden başlatın; isteğinizde skill'in adını (`turkce-usta`) anın.
 
-### Gemini CLI ve Antigravity
+### Antigravity ve Gemini CLI
 
-Gemini CLI, depoyu doğrudan kurabilir:
+Antigravity'nin uygulama, IDE ve komut satırı sürümleri ortak global klasörü okur: `~/.gemini/config/skills/`. Arşivi oraya açın; klasör adı `turkce-usta` olarak kalmalı.
+
+Gemini CLI depoyu doğrudan kurabilir:
 
 ```bash
 gemini skills install https://github.com/yigityildiz0/turkce-usta
@@ -224,13 +237,19 @@ gemini skills install https://github.com/yigityildiz0/turkce-usta
 
 Ya da arşivi `~/.gemini/skills/` (veya ortak `~/.agents/skills/`) altına açın. Açık bir oturumda `/skills reload` komutuyla listeyi yenileyin.
 
-Antigravity için `turkce-usta` klasörünü kullandığınız sürümün skill dizinine kopyalayın (çoğu kurulumda ortak `~/.agents/skills/`). Klasör adı `turkce-usta` olarak kalmalı.
-
 ### claude.ai
 
 1. `turkce-usta.zip` dosyasını indirin, açmayın.
-2. **Ayarlar → Yetenekler (Capabilities) → Skills** bölümünde **Yükle**'ye tıklayın ve zip dosyasını seçin.
-3. Sohbette `/turkce-usta` yazın ya da Türkçe düzeltme isteyin.
+2. **Customize → Skills → Add → Upload** yolunu izleyip zip dosyasını seçin. Kod çalıştırma özelliği açık olmalı.
+3. Sohbette `/turkce-usta` yazın ya da Türkçe metin veya düzeltme isteyin.
+
+### ChatGPT
+
+Skill yükleme, yöneticinin açtığı Business, Enterprise ve Edu çalışma alanlarında var: **Plugins → Skills → Add → Upload from your computer** yolundan zip dosyasını yükleyin.
+
+### Gemini (web)
+
+**Customize → Skills → Create → Upload** yolundan `turkce-usta` klasörünü ya da zip dosyasını yükleyin. Gemini bir seferde tek skill alır ve `SKILL.md` dosyasını yüklemenin kökünde bekler.
 
 ## Kullanım
 
@@ -240,6 +259,10 @@ Antigravity için `turkce-usta` klasörünü kullandığınız sürümün skill 
 
 ```text
 /turkce-usta yaz: Belediyeye sokak lambası arızası için resmî bir dilekçe. Ad, adres ve tarih yer tutucu olsun.
+```
+
+```text
+/turkce-usta yaz: 60 saniyelik YouTube kısa videosu için seslendirme metni. Konu: uykudan önce ekrana bakmak. Samimi, "sen" diye hitap eden, merak uyandıran bir ton.
 ```
 
 ```text
@@ -255,11 +278,17 @@ Mod belirtmezseniz skill varsayılan olarak `duzelt` modunda çalışır ve yaln
 Yerel denetim betiği, Python 3 yüklü her makinede çalışır:
 
 ```bash
-python -B scripts/denetle.py metin.md --register blog
-python -B scripts/denetle.py metin.md --register resmi --json
+python -B scripts/denetle.py metin.md --sicil blog
+python -B scripts/denetle.py senaryo.txt --sicil seslendirme --json
 ```
 
-Sicil seçenekleri: `sohbet`, `blog`, `teknik`, `kurumsal`, `resmi`, `edebi`, `ux`.
+Sicil seçenekleri: `sohbet`, `blog`, `teknik`, `kurumsal`, `resmi`, `akademik`, `edebi`, `ux`, `seslendirme`, `sosyal`. Eski `--register` seçeneği de çalışır. Betiğin bulgusu bir ipucudur, hüküm değildir.
+
+Betiğin testleri depo kökünden çalışır:
+
+```bash
+python -I testler/denetle_test.py
+```
 
 ## Lisans
 
