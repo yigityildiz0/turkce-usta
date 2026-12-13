@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.1.0 (2026-12-13)
+
+### Added
+- `references/13-dil-bagimsiz-ilkeler.md`: language-independent writing principles that also hold in Turkish: decision-first (BLUF) structure, short announcement format, one-read clarity checks with the Ateşman (1997) readability formula as a hint, extra AI tells (answering objections nobody raised, the text describing itself, filling gaps with guesses, hedge stacks), and method tweaks (re-scan after fixing, keep voice-carrying detail).
+
 ## 4.0.0 (2026-12-13)
 
 ### Changed

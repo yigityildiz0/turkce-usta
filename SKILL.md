@@ -3,7 +3,7 @@ name: turkce-usta
 description: "Türkçe yazının ustası: cümle türleri, bağlaç envanteri, TDK noktalama kuralları ve Türkçe yapay zekâ örüntüleriyle metni doğal, zengin ve kusursuz yazar ya da düzeltir. Uzun ya da başkasına gidecek her Türkçe metinde kullanıcı istemese de kendiliğinden kullan: e-posta, mesaj taslağı, dilekçe, makale, blog, web sitesi ve ürün metni, sunum ya da video metni, seslendirme, sosyal medya gönderisi, duyuru, mektup, ön yazı. Kullanıcı 'Türkçeleştir', 'doğallaştır', 'düzelt', 'yapay durmasın', 'daha akıcı yap', 'imla kontrol' dediğinde ya da bir metni Türkçeye çevirttiğinde de kullan. /turkce-usta ile elle de çağrılır. Kısa sohbet yanıtı, kod ve kod yorumu için gerekmez."
 license: MIT
 metadata:
-  version: "4.0.0"
+  version: "4.1.0"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity"
 ---
 
@@ -73,6 +73,7 @@ Yalnız işin gerektirdiğini aç; başvuru dosyalarının çoğunun başında i
 | [07-tdk-yazim-ve-noktalama.md](references/07-tdk-yazim-ve-noktalama.md) | Ayrıntılı yazım: birleşik kelime, şapka, terim ekleri |
 | [08-yz-izleri-ve-olgu-kilidi.md](references/08-yz-izleri-ve-olgu-kilidi.md) | Çeviri izleri, yapısal tuzaklar, olgu kilidi, yanlış pozitifler |
 | [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) | Sicil profilleri, resmî yazışma, önce-sonra örnekleri |
+| [13-dil-bagimsiz-ilkeler.md](references/13-dil-bagimsiz-ilkeler.md) | Karar önce yapısı, kısa bildirim biçimi, sade dil sınamaları, Ateşman okunabilirlik, ek YZ izleri (kimsenin açmadığı itiraz, metnin kendini anlatması, tahminle doldurma) |
 
 ## Skill'i güncel tutmak
 
