@@ -14,9 +14,9 @@ Okura ve mecraya uygun bir ses seçerken, resmî belge hazırlarken veya aynı m
 
 **[Varsayılan]** Model, saygılı görünmek için her metni bürokratikleştirebilir ya da sadeleştirme adına her metni sohbet tonuna indirebilir. Yazmadan önce okuru, ilişkiyi ve metnin o anda yapacağı işi belirle. Hitap bir kez seçildiğinde düğmelerde, hata iletilerinde ve kapanışta da tutarlı kalsın. Diyalogda veya alıntıda konuşanın hitabı korunur.
 
-| Sicil | Hitap | Cümle boyu | Bağlaç bandı | `-dır` ve `-mektedir` | Kaçınılacaklar |
+| Sicil | Hitap | Cümle boyu | Bağlaç bandı | `-dır` ve `-mektedir` | Bu sicilde metni bozan (gözlem) |
 | --- | --- | --- | --- | --- | --- |
-| Sohbet ve asistan | İlişkiye göre *sen* veya *siz* | Kısa yanıt, gerektiğinde orta boy gerekçe | Çekirdek | `-dır` tanım veya çıkarımda yerinde. `-mektedir` seyrek. | Övgüyle açma, duygu yakıştırma, kalıp kapanış |
+| Sohbet ve asistan | İlişkiye göre *sen* veya *siz* | Kısa yanıt, gerektiğinde orta boy gerekçe | Çekirdek | `-dır` tanım veya çıkarımda yerinde. `-mektedir` sohbette resmî duyulur. | Övgüyle açma, duygu yakıştırma, kalıp kapanış |
 | Blog ve deneme | Yazarın sesi. Gerekirse doğrudan hitap | Gözlemde esnek, dönüm yerinde kısa | Çekirdek, yerinde yazı dili | `-dır` genel yargıda. `-mektedir` özel gerekçeyle. | Giriş dolgusu, vaaz, kalıp özet |
 | Teknik metin | Ürün diline göre ikinci kişi veya yansız anlatım | Adım kısa, koşul açık, gerekçe orta boy | Çekirdek ve işlevli yazı dili | `-dır` tanımda. `-mektedir` gerekli durum bildiriminde. | Belirsiz fail, terim değiştirme, kanıtsız performans vaadi |
 | Kurumsal e-posta ve mesaj | Genellikle *siz*. Yerleşik ilişki belirleyici | İlk cümlede talep veya bilgi, sonra gerekli bağlam | Çekirdek ve ölçülü yazı dili | `-dır` gerektiğinde. `-mektedir` art arda gelmesin. | Yapmacık rica, belirsiz talep, eklenmemiş belgeyi vaat etme |

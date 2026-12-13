@@ -191,7 +191,7 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 | `ta/te` biçimi bağlaçta | Yanlış | Gidip de gelmemek |
 | `yinede`, `ya da`yı bitişik yazmak | `yine de`, `ya da` ayrı | |
 | `ancak` karışıklığı | "Yalnızca" (zarf) ile "ama" (bağlaç) anlamını karıştırmak | Ancak yarın gelebilir (yalnızca) / Ancak, kabul etmedi (karşıtlık) |
-| Cümle başı `ve` | Kılavuz yasaklamıyor; gelenekte seyrek, bilinçli edebî vurgu dışında tercih edilmez | [çıkarım] |
+| Cümle başı `ve` | Kılavuz yasaklamıyor; gelenekte az görülür, bilinçli kullanıldığında vurgu ve ritim katar | [çıkarım] |
 | `Sonuç olarak`, `Bunun yanı sıra`, `Ayrıca`, `Dolayısıyla` yığılması | Üslup yorgunluğu | Çeşitle veya kaldır |
 | Soru işaretiyle biten `mı` cümlesi | `Hava karardı mı eve gideriz` zarf-fiil görevinde soru işareti konmaz | [resmî] |
 

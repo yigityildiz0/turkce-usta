@@ -52,7 +52,7 @@ Eksiltili cümle üzerine kaynaklar ayrışır (bkz. "Çelişen bulgular"): bir 
 | Olumsuz | -ma/-me, değil, yok, -sIz, ne…ne | Bugün hiçbir şey yazamadım. | Bu iş bir günde bitmez. | Sınır, ret, çürütme, kanıt yokluğu ("etki saptanmadı"). Akademik metinde sınırlılık bildirimi. |
 | Soru | -mI eki, soru zamir/sıfat/zarfları, tonlama; amaç bilgi edinme, şüphe giderme veya onaylatma | Raporu kim okudu? | Bu sonuca nasıl vardınız? | Okuru düşünmeye çağırma, bölüm açılışı ("Peki bu yöntem gerçekten işe yarıyor mu?"), röportaj, sunum akışı. |
 | Sözde (retorik) soru | Yanıt beklemeden vurgu için sorulur | Bunu kim istemez ki? | Başka ne yapabilirdim? | Vurgu, ikna, sohbet, köşe yazısı. Akademik metinde de yerini bulur; her paragrafa yayılırsa tekdüze durur (çıkarım). |
-| Ünlem | Sevinç, korku, şaşkınlık, sitem; ünlem işareti, ses tonu, "ne", "ki" | Ne güzel bir sabah! | Yeter artık! | Duygu; sohbet, edebî anlatım, mesaj. Resmî ve akademik metinde kaçınılır. |
+| Ünlem | Sevinç, korku, şaşkınlık, sitem; ünlem işareti, ses tonu, "ne", "ki" | Ne güzel bir sabah! | Yeter artık! | Duygu; sohbet, edebî anlatım, mesaj. Resmî ve akademik metinde az görülür (gözlem). |
 | Emir | Emir kipi; bazen dilek/uyarı/şikâyet de taşır | Raporu yarına kadar gönderin. | Kapıyı kapat. | Yönerge, talimat, klinik/teknik adım listesi, uyarı. Resmî yazışmada kibar kalıpla yumuşatılır ("Rica ederiz"). |
 | İstek / dilek | İstek ve dilek-şart kipi; keşke, bari, tek | Keşke daha erken başlasaydım. | Bu sınavı geçsem bari. | Duygusal ton, pişmanlık, temenni; edebî ve sohbet metni. |
 | Şart | Şart kipi (-sA), ise, -dıkça | Veri yeterliyse analizi başlatırız. | Erken çıksaydın yetişirdin. | Koşullu akıl yürütme, protokol ve karar kuralları, "eğer…o zaman" yapıları, varsayım. |

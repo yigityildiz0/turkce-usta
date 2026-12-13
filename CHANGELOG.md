@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.1.1 (2026-12-13)
+
+- Kalan yönlendirici ifadeler gözlem diline çevrildi: sicil tablosunda "Kaçınılacaklar" yerine "Bu sicilde metni bozan (gözlem)"; cümle başı *ve* ve ünlem cümlesi notları yasak değil kullanım gözlemi.
+
 ## 4.1.0 (2026-12-13)
 
 ### Added
