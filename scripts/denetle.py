@@ -410,44 +410,29 @@ def _cizgi_bulgulari(govde, sicil, ekle):
              m.start(), m.end())
 
 
-# Derlem bulguları bant seçiminde yol gösterir. Eşikler editoryaldir.
-# [Bağlaç ve tür ilişkisi](https://benjamins.com/catalog/slcs.164.09zey)
-_ISARETLI = {
-    "lakin": "lakin", "lâkin": "lakin", "zira": "zira", "gelgelelim": "gelgelelim",
-    "mamafih": "mamafih", "binaenaleyh": "binaenaleyh", "velhasıl": "velhasıl",
-    "keza": "keza", "hâlbuki": "hâlbuki", "halbuki": "hâlbuki", "kaldı ki": "kaldı ki",
-}
+# Sayı sınırı yok: yalnız aynı bağlayıcının yakın tekrarı (tekdüzelik) bildirilir.
+# Yazım birliği için eş biçimler tek ada indirilir.
+_ESBICIM = {"lâkin": "lakin", "halbuki": "hâlbuki"}
 _BAGLAC_DESENI = re.compile(
-    r"\b(?:" + "|".join(k.replace(" ", r"\s+") for k in _ISARETLI)
-    + r"|nitekim|meğerse|şöyle\s+dursun)\b"
+    r"\b(?:ama|fakat|ancak|çünkü|ayrıca|üstelik|dolayısıyla|bu\s+yüzden|bu\s+nedenle|"
+    r"oysa|lakin|lâkin|zira|hâlbuki|halbuki|gelgelelim|mamafih|binaenaleyh|velhasıl|"
+    r"keza|kaldı\s+ki|nitekim|meğerse|şöyle\s+dursun|bununla\s+birlikte|öte\s+yandan)\b"
 )
 _GECIS = re.compile(r"^[\s*_]*(?:(?:ancak|bununla\s+birlikte)(?=,)|ayrıca\b|öte\s+yandan\b|dolayısıyla\b)")
 
 
 def _baglac_bulgulari(govde, paragraflar, kelime_sayisi, ekle):
     tekrarlar = defaultdict(list)
-    isaretliler = []
     for bas, son in paragraflar:
         for m in _BAGLAC_DESENI.finditer(_tr_kucult(govde[bas:son])):
             yazim = " ".join(m[0].split())
-            ad = _ISARETLI.get(yazim, yazim)
-            konum = (bas + m.start(), bas + m.end())
-            tekrarlar[ad].append(konum)
-            if yazim in _ISARETLI:
-                isaretliler.append(konum)
+            tekrarlar[_ESBICIM.get(yazim, yazim)].append((bas + m.start(), bas + m.end()))
 
-    butce = 1 if kelime_sayisi <= 200 else 2
-    if len(isaretliler) > butce:
-        ekle("işaretli-bütçe", "Ü", f"{len(isaretliler)} işaretli geçiş var. Bu boyda metin için öneri en çok {butce}.",
-             *isaretliler[butce])
-    yazi_esigi = max(2, (kelime_sayisi + 149) // 150)
+    esik = max(2, (kelime_sayisi + 149) // 150)
     for ad, konumlar in tekrarlar.items():
-        isaretli = ad in _ISARETLI
-        esik = 1 if isaretli else yazi_esigi
         if len(konumlar) > esik:
-            kimlik = "işaretli-tekrar" if isaretli else "geçiş-tekrarı"
-            ekle(kimlik, "Ü", f"Bu geçiş {len(konumlar)} kez kullanılmış. Her tekrarın işlevini gözden geçir.",
-                 *konumlar[esik])
+            ekle("geçiş-tekrarı", "Ü", f"«{ad}» {len(konumlar)} kez kullanılmış. İlişkinin türünü adlandıran başka bir "
+                 "bağlayıcı, ek ya da cümle türü dene (references/03, 11).", *konumlar[esik])
 
     ardarda = 0
     for bas, son in paragraflar:
@@ -570,9 +555,15 @@ def _kok_bulgulari(kelimeler, ekle):
 # Bunlar olası editörlük bulgularıdır. Yapının kendisi tek başına kanıt sayılmaz.
 # [Türkçe tartışmacı metin araştırması](https://doi.org/10.47777/cankujhss.1957142)
 _ACILIS = re.compile(r"^(?:elbette!|(?:harika|çok güzel|müthiş)\s+bir soru\b|günümüzün hızla değişen dünyasında\b)")
-_KALIP = re.compile(r"\b(?:önemle belirtmek gerekir ki|şunu belirtmek gerekir ki|"
-                    r"sadece\b[^.!?…\0]{1,70}\bdeğil,\s*aynı zamanda)\b")
-_KAPANIS = re.compile(r"^(?:umarım\s+(?:bu bilgiler\s+)?faydalı olmuştur\b|başka bir sorunuz olursa\b)")
+# Katalog: references/12-yz-oruntuleri.md (S1-S6, Y7). Yeni örüntü önce oraya, sonra buraya.
+_KALIP = re.compile(r"\b(?:önemle belirtmek gerekir ki|şunu belirtmek gerekir ki|unutmamak gerekir ki|"
+                    r"sadece\b[^.!?…\0]{1,70}\bdeğil,\s*aynı zamanda|"
+                    r"bu bağlamda|söz konusu|göz önünde bulundurulduğunda|"
+                    r"(?:kritik|önemli|büyük|hayati|kilit)\s+(?:bir\s+)?rol\s+oyna\w*|"
+                    r"(?:büyük|kritik|hayati)\s+(?:bir\s+)?önem\s+taşı\w*|"
+                    r"(?:etkili|etkin|verimli)\s+bir\s+şekilde)\b")
+_KAPANIS = re.compile(r"^(?:umarım\s+(?:bu bilgiler\s+)?(?:faydalı|yardımcı)\s+olmuştur\b|başka bir sorunuz olursa\b|"
+                      r"sonuç olarak\b|özetle\b|özetlemek gerekirse\b)")
 _MAKTA = re.compile(rf"\b{_HARF}+(?:maktadır|mektedir)(?:lar|ler)?\b")
 _ULAC = re.compile(rf"\b{_HARF}{{3,}}(?:yarak|yerek|arak|erek)\b")
 _SES_KISALTMASI = re.compile(
@@ -647,6 +638,15 @@ def _cumle_bulgulari(govde, cumleler, kelimeler, sicil, ekle):
                 kisaltmalar.add(m.span())
             for a, b in sorted(kisaltmalar):
                 ekle("ses-kısaltma", "Ü", "Kısaltmanın nasıl okunacağını okuma kopyasında belirt.", bas + a, bas + b)
+
+    # Y3: tek tip cümle boyu. shortcut: eşik kalibre değil, kullanıcının kendi metinleriyle ayarlanabilir.
+    boylar = [len(s) for s in kelimeler]
+    if len(boylar) >= 6:
+        ort = sum(boylar) / len(boylar)
+        sapma = (sum((b - ort) ** 2 for b in boylar) / len(boylar)) ** 0.5
+        if ort and sapma / ort < 0.3:
+            ekle("tekdüze-boy", "Ç", f"{len(boylar)} cümlenin boyu birbirine çok yakın (ortalama {ort:.0f} kelime, "
+                 f"değişkenlik %{100 * sapma / ort:.0f}). Kısa ve uzun cümleyi karıştır.", *cumleler[0])
 
     alt_sinir = 3 if sicil in {"akademik", "resmi", "kurumsal", "teknik"} else 2
     if len(makta) >= alt_sinir and len(makta) * 2 >= len(cumleler):

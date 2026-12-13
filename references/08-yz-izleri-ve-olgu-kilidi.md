@@ -136,13 +136,13 @@ Son çift, ardışıklığın amaçlandığı bir kurgu taslağı örneğidir. O
 
 **[Varsayılan]** Model “daha zengin yaz” talimatını her paragrafta belirgin bir bağlaç, her istekte fazla kibarlık, her cümlede ayrı bir eş anlamlı kullanmak diye okuyabilir. Böylece konuşanın sesi değişir, özne kaybolur, aynı terim birkaç farklı şeymiş gibi görünür. Önce bağın neden gerekli olduğuna, sonra kelimenin anlatıcıya uyup uymadığına bak. Bir tekrar yerindeyse onu bırak. Söz varlığı için [04-soz-varligi-ve-cesitlilik.md](04-soz-varligi-ve-cesitlilik.md).
 
-| Bant | Nüans ve kullanım bütçesi |
+| Bant | Nüans |
 | --- | --- |
 | Çekirdek | Her sicilde serbest. *Ama* gündelik karşıtlığı, *çünkü* doğrudan gerekçeyi taşır. Aynı ilişki yineleniyorsa aynı kelime yine işe yarayabilir. |
 | Yazı dili | Yerinde ve ölçülü. *Fakat* yazılı resmî türlerde daha sık tercih edilebilir. Bağlacı yalnız işlevi çağırıyorsa getir. |
-| İşaretli | Yalnız sicil ve anlatıcı sesi gerektirirse. Metin genelinde en çok bir ya da iki kullanım, aynı öge en çok bir kez. Bu bir editörlük varsayılanıdır. |
+| İşaretli | Sicil, anlatıcı sesi ya da nüans istediğinde serbest. Ölçüt sayı değil, sesin tutarlılığıdır. |
 
-Derlemde bir sözcüğün sık çıkması her türde aynı doğallıkta kullanıldığını göstermez. Tek sözcük sırası ile birden çok sözcükten oluşan bağlacın sayımı aynı birim değildir. Tür farkı derlemle desteklenir. İşaretli bant ve kullanım bütçesi nitel editörlük kararlarıdır. [Karşıtlık bağlaçlarının türlere göre dağılımı](https://benjamins.com/catalog/slcs.164.09zey), [bağlaçlar ve derlem sayımları](https://dergipark.org.tr/tr/pub/ijlet/article/1428655)
+Derlemde bir sözcüğün sık çıkması her türde aynı doğallıkta kullanıldığını göstermez. Tek sözcük sırası ile birden çok sözcükten oluşan bağlacın sayımı aynı birim değildir. Tür farkı derlemle desteklenir. Bant ayrımı nitel bir değerlendirmedir, kural değildir. [Karşıtlık bağlaçlarının türlere göre dağılımı](https://benjamins.com/catalog/slcs.164.09zey), [bağlaçlar ve derlem sayımları](https://dergipark.org.tr/tr/pub/ijlet/article/1428655)
 
 - “Dosyayı tarafımıza iletme nezaketinde bulunur musunuz?” → “Dosyayı bize gönderir misiniz?” Nezaket rica biçiminde kalır.
 - “Talebinizin akıbeti henüz vuzuha kavuşmadı.” → “Talebinizin sonucu henüz belli olmadı.” Belirsizlik korunur.
@@ -200,7 +200,7 @@ Kaynağın iddiası şüpheliyse önce düzeltme ile doğrulama işini ayır. Ya
 | --- | --- |
 | Cümle boyu ve aynı giriş | Arka arkaya aynı uzunlukta veya aynı biçimde başlayan cümleleri sesli oku. Bilinçli tekrarın görevini denetle. |
 | Yüklem ve ulaç dizisi | Aynı ekin art arda gelişini incele. Kopan fail bağlantısını, zaman farkını veya okunmayan eylemi düzelt. |
-| Geçiş ve işaretli sözcük | Aynı paragrafta hangi ilişki tekrar işaretleniyor? Gereksiz bağı çıkar. Bant bütçesini bitmiş metinde kontrol et. |
+| Geçiş ve işaretli sözcük | Aynı paragrafta hangi ilişki tekrar işaretleniyor? Gereksiz bağı çıkar. Anlatıcının sesi tutarlı mı, bitmiş metinde dinle. |
 | Yazım, işaret ve veri biçimi | Eşleşen sözcüğün görevini kontrol et. TDK’ye ve gerekiyorsa şablona bak. Aynen aktarılacak bölgeyi koru. |
 | Okunabilirlik ve cümle boyu değişkenliği | Sayı varsa metnin hangi kısmından hesaplandığını belirt. Sonucu açıklayıcı bir ölçü olarak kullan. |
 

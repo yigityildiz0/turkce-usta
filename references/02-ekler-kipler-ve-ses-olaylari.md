@@ -206,7 +206,7 @@ Köşeli ayraçtaki niyet dönüşüme yetki verir. Kaynak kesin tahmin bildiriy
 | Yaklaşma `-(y)Ayaz-` | Az kalsın gerçekleşecek olay. Çoğu düz metinde işaretli. | *Merdivende düşeyazdım.* |
 | Yeterlilik `-(y)Abil-` | İmkân, izin, olasılık veya rica | *Burada bekleyebilirsiniz.* |
 
-**[Zanaat]** İşaretli değerlendirmesi burada nitelikseldir ve sözcüğe, türe, konuşucuya bağlıdır. Ölçülmüş sıklık sırası çıkarma. İşaretli biçimi yalnız anlatıcı sesi istiyorsa kullan. Türkçe Usta'nın genel bütçesi metin başına en çok bir veya iki kullanımdır. Aynı biçim yinelenmez. İzin, ricalaştırma veya ansızınlık kaynakta varsa ekleştir. *Söndü* cümlesini kendiliğinden *sönüverdi* yapma.
+**[Zanaat]** İşaretli değerlendirmesi burada nitelikseldir ve sözcüğe, türe, konuşucuya bağlıdır. Ölçülmüş sıklık sırası çıkarma. İşaretli biçimi yalnız anlatıcı sesi istiyorsa kullan. İzin, ricalaştırma veya ansızınlık kaynakta varsa ekleştir. *Söndü* cümlesini kendiliğinden *sönüverdi* yapma.
 
 - *Bir anda sönü verdi.* → *Bir anda sönüverdi.* Ansızınlık kaynakta bulunduğunda.
 - *Otobüste uyuya kaldım.* → *Otobüste uyuyakaldım.*

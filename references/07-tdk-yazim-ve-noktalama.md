@@ -140,8 +140,8 @@ Model, düzeltme işaretlerini topluca silebilir veya kökeni yabancı her kelim
 
 | Başvuru kaydı | Biçimler ve kullanım |
 |---|---|
-| Kılavuzdaki yedi kalıplaşmış örnek | `belki`, `çünkü`, `sanki`, `mademki` ve `oysaki` bitişik yazılır. Bantları için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md). |
-| Aynı kılavuz listesindeki işaretli örnekler | `hâlbuki`, `meğerki`. İlki için derlem dayanağı [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md) dosyasında, ikincisinin bandı nitelikseldir. Yalnız sicil gerektiriyorsa kullan. Metin başına toplam 1-2 işaretli kullanım ve her biçim en çok bir kez. |
+| Kılavuzdaki yedi kalıplaşmış örnek | `belki`, `çünkü`, `sanki`, `mademki` ve `oysaki` bitişik yazılır. Anlamları için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md). |
+| Aynı kılavuz listesindeki işaretli örnekler | `hâlbuki`, `meğerki`. Anlam ve kullanım için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md). Ses ve nüans istediğinde kullan. |
 | Ayrı sözlük kaydı | `illaki` GTS’de bitişik bir madde başıdır. Kılavuzdaki yedi örneğin sayımı ayrıdır. [GTS, illaki](https://sozluk.gov.tr/kelime/illaki) |
 
 - `Demekki geldin.` → `Demek ki geldin.`
@@ -279,7 +279,7 @@ Bu seçki, gündelik metinlerde ve yapay zekâ taslaklarında denetlenecek 35 bi
 
 ## 10. Anlama göre yazım
 
-Model, sesçe yakın iki sözü aynı kelimenin yazım biçimleri sanabilir. Önce cümlenin ne dediğini belirle. Belirgin veya eskimiş biçimlerin bantları aşağıda niteliksel olarak verilmiştir. **[Varsayılan]** İşaretli biçimi ancak sicil gerektiriyorsa kullan. Bir metinde en çok 1-2 işaretli kullanım yeterli ve aynı biçim yinelenmez.
+Model, sesçe yakın iki sözü aynı kelimenin yazım biçimleri sanabilir. Önce cümlenin ne dediğini belirle. Belirgin veya eskimiş biçimlerin bantları aşağıda niteliksel olarak verilmiştir. **[Zanaat]** Belirgin biçimi metnin sesi ve nüansı istediğinde kullan.
 
 | Ayrım | Bağlam |
 |---|---|

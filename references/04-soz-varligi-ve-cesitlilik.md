@@ -6,7 +6,7 @@ Bir metinde aynı sıfatlar dönüyor, kelime değiştikçe anlam kayıyor ya da
 
 - [1. Zenginlik nereden gelir](#1-zenginlik-nereden-gelir)
 - [2. Sıklık bantları](#2-sıklık-bantları)
-- [3. Belirgin kelime bütçesi](#3-belirgin-kelime-bütçesi)
+- [3. Belirgin kelimenin yeri](#3-belirgin-kelimenin-yeri)
 - [4. Tekrar yönetimi](#4-tekrar-yönetimi)
 - [5. Yakın anlam ağları](#5-yakın-anlam-ağları)
 - [6. Kof fiiller ve gri kelimeler](#6-kof-fiiller-ve-gri-kelimeler)
@@ -41,25 +41,25 @@ Türkçe Ulusal Derlemi dizininde *önemli* 96., *süreç* 262. sıradadır. Alt
 | Yazı dili | dayanak, varsayım, öngörü, değerlendirme | Akademik ve açıklayıcı yazı. Kanıtı, kabulü ve tahmini ayrı adlandır. |
 | Yazı dili | bulgu, ölçüt, gerekçe, irdelemek | Araştırma, analiz, deneme. Her gözlem bulgu, her okuma irdeleme sayılmaz. |
 
-Aşağıdaki tablo, bu biçimlerle bir metinde karşılaştığında sesini ve işlevini tanımak içindir. **Ortak bütçe** kısa metinde 0-1, uzun metinde 1-2 işaretli seçimdir. Sicil istemediğinde sayı sıfırdır. Yeni türetim örnekleri tanıma ve düzenleme içindir.
+Aşağıdaki tablo, bu biçimlerle bir metinde karşılaştığında sesini ve işlevini tanımak içindir. Sayı sınırı yoktur; ölçüt, kelimenin metne kattığı nüans ve anlatıcının sesiyle uyumudur. Yeni türetim örnekleri tanıma ve düzenleme içindir.
 
 | Nüans | İşaretli örnekler | Yeri ve sınırı |
 |---|---|---|
-| Eskicil veya çok resmî | *mütemadiyen* (sürekli), *münhasıran* (yalnızca), *müteakip* (ardından gelen) | Dönem anlatısı veya yerleşik resmî ifade. Ortak bütçe. |
-| Edebî çağrışım | *hazan* (sonbahar), *sükût* (sessizlik ya da susma), *çehre* (yüz, görünüş) | Ses veya mecaz farkı gerekiyorsa. Ortak bütçe. |
-| Bölgesel kullanım | *gari* (bağlama göre artık), *uşak* (bazı ağızlarda çocuk) | Yerleşik karakter sesi veya aktarılan söz. Ortak bütçe. |
-| Argo ve teklifsiz kullanım | *çakmak* (bir şeyi anlamak), *tüymek* (kaçıp gitmek) | Samimi diyalog. Bant, yalnız bu anlamlar için. Ortak bütçe. |
+| Eskicil veya çok resmî | *mütemadiyen* (sürekli), *münhasıran* (yalnızca), *müteakip* (ardından gelen) | Dönem anlatısı veya yerleşik resmî ifade. |
+| Edebî çağrışım | *hazan* (sonbahar), *sükût* (sessizlik ya da susma), *çehre* (yüz, görünüş) | Ses veya mecaz farkı gerekiyorsa. |
+| Bölgesel kullanım | *gari* (bağlama göre artık), *uşak* (bazı ağızlarda çocuk) | Yerleşik karakter sesi veya aktarılan söz. |
+| Argo ve teklifsiz kullanım | *çakmak* (bir şeyi anlamak), *tüymek* (kaçıp gitmek) | Samimi diyalog. Bant, yalnız bu anlamlar için. |
 | Zorlama yeni türetim | *işakışsal*, *özsezimsel* | Bu tablo için kurulmuş örnekler. Genel metinde sırasıyla iş akışı ve sezgiyle ilgili olağan yapıları dene. |
 
 - *Başvurunun gerçekleştirilmesi için arayın.* → *Başvuru yapmak için arayın.* Kısa bilgilendirmede eylem sadeleşir.
 - *Çalışma geniş kapsamlı bir inceleme sunuyor.* → *Çalışma kapsamlı bir inceleme sunuyor.* Kapsam iddiası kalır, aynı işlevi gören iki söz teke iner.
 - *Bu önemli bir fark.* → *Bu önemli bir fark.* Kaynak önemi vurguluyor ve ek açıklama vermiyorsa çekirdek seçim yerinde kalır.
 
-## 3. Belirgin kelime bütçesi
+## 3. Belirgin kelimenin yeri
 
-**[Varsayılan]** Model kısa metinde art arda iki dikkat çekici kelime seçtiğinde okur farklı tonlar duyar. Düzenlemede önce sicili belirle. Günlük mesajda, teknik yönergede ve genel seslendirmede bütçenin sıfır olması olağandır. Anlatıcının sesi gerektiriyorsa kısa metinde bir seçim yeter. Uzun metinde de çekirdekteki toplam 1-2 sınırını kullan. Bağlaçları ve içerik kelimelerini aynı bütçede say. Bölüm değiştiğinde bütçeyi baştan açma ve aynı işaretli biçimi metinde yineleme.
+**[Zanaat]** Belirgin bir kelime (eskicil, edebî, yerel, çok resmî) metne taşıdığı nüans kadar girer; sayı sınırı yoktur. Ölçüt, okurun kelimeyi anlamdan önce fark edip etmediği ve anlatıcının sesinin tutarlı kalıp kalmadığıdır. *Lakin*, *zira*, *hâlbuki*, *nitekim*, *meğer* gibi sözler ses ve nüans istediğinde serbestçe kullanılır; sırf çeşitlilik olsun diye seçilmez, sırf "fazla süslü" endişesiyle de dışlanmaz.
 
-**[Zanaat]** Kelimenin metne kattığı çağrışımı bir cümleyle söyleyebiliyorsan yerini tart. Kullanıcının verdiği anlatıcı örneği, bir karakterin yerleşik ağız özelliği veya aynen aktarılması gereken söz korunur. Dönem dili özellikle istenmişse kaynak sesini sırf bütçeye uydurmak için düzleştirme. Yeni yazılan nötr açıklamada aynı gerekçe kendiliğinden geçerli olmaz.
+**[Zanaat]** Kelimenin metne kattığı çağrışımı bir cümleyle söyleyebiliyorsan yerini tart. Kullanıcının verdiği anlatıcı örneği, bir karakterin yerleşik ağız özelliği veya aynen aktarılması gereken söz korunur. Dönem dili özellikle istenmişse kaynak sesini düzleştirme. Yeni yazılan nötr açıklamada aynı gerekçe kendiliğinden geçerli olmaz.
 
 - **Kısa iş mesajı:** *Mevcut durum itibarıyla bu işler yalnızca ekip içinde yürütülüyor.* → *Bu işleri şimdilik yalnızca ekip içinde yürütüyoruz.* Gönderenin ekip adına konuştuğu biliniyorsa eyleyen ve güncel durum korunur.
 - **Genel seslendirme:** *Yanıt hâlen mevcut değil.* → *Hâlâ yanıt yok.* Bekleyişin sürdüğü duyulur.

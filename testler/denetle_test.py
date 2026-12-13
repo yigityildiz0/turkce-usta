@@ -160,15 +160,25 @@ class DenetleTesti(unittest.TestCase):
         self.assertNotIn("cov", rapor)
         self.assertEqual(denetle.analyze_text("")["cumle_sayisi"], 0)
 
-    def test_isaretli_butce_ve_yazi_dili_tekrari(self):
-        kisa = "İş bitti, lakin kapı açık. Döneriz, zira içeride ışık var."
-        uzun = kisa + "\n\n" + " ".join(["Kıyı"] * 205)
-        self.var_yok("işaretli-bütçe", kisa, uzun)
-        self.var_yok("işaretli-tekrar", "Hâlbuki geldim. Halbuki görmedin.", "Hâlbuki geldim. Ama görmedin.")
-        self.var_yok("işaretli-tekrar", "Kaldı ki geldim. Kaldı\nki bekledim.", "Kaldı ki geldim. Zaten bekledim.")
-        self.var_yok("işaretli-bütçe", uzun + "\n\nVelhasıl eve döndük.", "Nitekim geldim. İşte buradayım.")
+    def test_isaretli_kelimede_sayi_siniri_yok_yalniz_tekrar(self):
+        # v4: işaretli kelimeye bütçe yok; yalnız aynı bağlayıcının yakın tekrarı bildirilir.
+        kisa = "İş bitti, lakin kapı açık. Döneriz, zira içeride ışık var. Hâlbuki erken."
+        self.assertFalse(self.bulgular(kisa, "işaretli-bütçe"))
+        self.assertFalse(self.bulgular(kisa, "geçiş-tekrarı"))
+        self.var_yok("geçiş-tekrarı", "Hâlbuki geldim. Halbuki görmedin. Hâlbuki bekledim.",
+                     "Hâlbuki geldim. Ama görmedin. Oysa bekledim.")
+        self.var_yok("geçiş-tekrarı", "Ama geldim. Ama bekledim. Ama geç kaldım.", "Ama geldim. Ama bekledim.")
         self.var_yok("geçiş-tekrarı", "Nitekim geldim. Nitekim gördüm. Nitekim kaldım.", "Nitekim geldim. Sonra kaldım.")
-        self.assertFalse(self.bulgular("Ama geldim. Ama bekledim. Ama geç kaldım.", "işaretli-bütçe"))
+
+    def test_v4_kalip_kapanis_ve_tekduze_boy(self):
+        self.var_yok("kalıp", "Bu özellik kritik bir rol oynamaktadır.", "Bu özellik sırayı belirler.")
+        self.var_yok("kalıp", "Veriyi etkili bir şekilde yönetir.", "Veriyi hızlı yönetir.")
+        self.var_yok("kalıp", "Bu bağlamda karar verildi.", "Bu yüzden karar verildi.")
+        self.var_yok("kalıp-kapanış", "Kılavuz hazır. Sonuç olarak her şey yolunda.", "Sonuç olarak başladık. Kılavuz hazır.")
+        tekduze = " ".join(["Bugün sabah erken saatte kalkıp kahvaltımı yaptım."] * 6)
+        karisik = ("Kalktım. Bugün sabah erken saatte kalkıp uzun uzun kahvaltı yaptım ve sonra işe gittim. "
+                   "Yoruldum. Akşam eve dönünce kitap okudum. Uyudum. Sabah yine aynı saatte kalktım ve yürüdüm.")
+        self.var_yok("tekdüze-boy", tekduze, karisik)
 
     def test_icerik_tekrari_cekimi_duraklari_ve_ozel_adlari_gorur(self):
         self.var_yok("içerik-tekrarı", "Kutuyu açtım. Bu kutunun kapağı çıktı. Masada kutular kaldı.",

@@ -1,192 +1,232 @@
-# Bağlaçlar ve geçişler
+# Türkçe Bağlaçlar (Referans Dokümanı)
 
-Paragraflar aynı sözlerle açılıyor, geçiş yapay duruyor ya da iki cümlenin bağı anlaşılmıyorsa bu dosyayı aç. Önce ilişkiyi belirle, sonra okurun o ilişkiyi duyması için gereken yapıyı seç.
+Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/Türkçeleştirme" yeteneğinin bağlaç çeşitliliği bölümünü besleyecek referans (ve / ama / çünkü üçlüsüne tek kalıp bağımlılığını kırmak için). Üç dokümanın ikincisi.
 
-## İçindekiler
+## Özet ve öneriler
 
-- [1. Geçiş hiyerarşisi](#1-geçiş-hiyerarşisi)
-- [2. Geçiş tablosu ve sıklık bantları](#2-geçiş-tablosu-ve-sıklık-bantları)
-- [3. Karşıtlık ve gerekçe](#3-karşıtlık-ve-gerekçe)
-- [4. Ekleme, açıklama, seçenek ve koşul](#4-ekleme-açıklama-seçenek-ve-koşul)
-- [5. Edatlar ve anlam tuzakları](#5-edatlar-ve-anlam-tuzakları)
-- [6. Söylem parçacıkları](#6-söylem-parçacıkları)
-- [7. Sona kayan sözler](#7-sona-kayan-sözler)
-- [8. Bağlaç denetimi](#8-bağlaç-denetimi)
+1. Bağlaç "ve, ama, çünkü" üçlüsünden çok geniş bir sınıf. Akademik sınıflamada (Korkmaz) bağlaçlar kökenine, biçimine ve işlevine göre ayrılır; cümle bağlayıcıları ayrıca açıklama, sonuç, üsteleme, sebep, zıtlık gruplarına bölünür. Aşağıdaki anlam grupları bu sınıflamadan ve TDK Sözlük'ten derlendi.
+2. TDK Sözlük'ün sözcük türü etiketi ile "bağlaç" listeleri örtüşmüyor: `ancak`, `dolayısıyla`, `öyleyse`, `bu yüzden`, `nitekim`, `ayrıca`, `üstelik` sözlükte zarf/isim/edat; `ama`, `fakat`, `lakin`, `oysa`, `zira`, `çünkü`, `madem`, `yani`, `yoksa`, `hatta`, `eğer` bağlaç. Skill'de "bağlaç" yerine "cümle bağlayıcısı" ifadesi kullan; ikisi de kapsanır.
+3. Kılavuz'un (27. baskı, TDK) açık kuralları: `ve, veya, yahut, ya…ya` önünde ve ardında virgül konmaz; tekrarlı bağlaçlar (hem…hem, ister…ister, ne…ne) önünde ve ardında virgül konmaz; bağlaç `da/de` ayrı yazılır, `ta/te` olmaz ve kesmeyle ayrılmaz; bağlaç `ki` ayrı (`belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki` bitişik).
+4. `ama / fakat / ancak` önünde virgül konup konmayacağı Kılavuz'da açıkça yok. Ders notları "ama"dan önce virgül önerir, "fakat/lakin"de zorunlu görmez; bir ikincil kaynak tersini yazıyor. Pratik öneri: iki bağımsız cümleyi bağlıyorsa virgül ya da noktalı virgül, kelime arası karşıtlıkta (ucuz ama sağlam) virgülsüz.
+5. Üslup düzeyi (resmî/günlük) sütunu kaynaklı değil, benim çıkarımımdır; TDK sözlük bu etiketi vermiyor, yalnız `lakin ► ama`, `zira ► çünkü`, `binaenaleyh ► bundan dolayı`, `mamafih ► bununla birlikte` yönlendirmesi var.
+6. Yığılma gözlemi (çıkarım): cümle başında `Ayrıca`, `Ancak`, `Sonuç olarak`, `Bunun yanı sıra`, `Dolayısıyla` yığılması. Çeşitleme için bağlaç yerine ek-fiil yapıları (-ince, -erek, -dığı için), sıralı cümle ve noktalama kullan.
+7. Em dash, noktalı virgül ve iki nokta bağlaç yerine geçebilir; kuralları "Türkçe Noktalama" dokümanında.
 
-## 1. Geçiş hiyerarşisi
+## 0. Sınıflama (Korkmaz ve Ergin; Ankara Üniversitesi ders notu özetinden)
 
-**[Varsayılan] Bağlaçsız geçiş → ulaç → parçacık → ilişkiye özgü bağlaç.** Model çoğu kez önce bir geçiş sözü seçer, sonra iki cümleyi ona uydurur. Bu sıra tersine dönünce örneğin iki olayın art arda gelmesi kolayca neden-sonuç gibi yazılır. Önce iki cümleyi yan yana oku. Okur bağı zaten kuruyorsa olduğu gibi bırak. Bir eylem ötekine zaman veya tarz bakımından bağlanıyorsa uygun bir ulaç dene. Eklenen ya da karşılaştırılan ögeyi bir parçacık gösterebiliyorsa onu kullan. Gerekçe, karşıtlık veya koşulun yönü belirsizse açık bağlacı seç. Açık bağ ilk okumada gerekiyorsa doğrudan bağlaçla başla.
+| Ölçüt | Gruplar |
+|---|---|
+| Köken (Korkmaz) | yabancı kökenli, karışık kökenli, Türkçe kökenli |
+| Biçim (Korkmaz) | tek kelime; kelime grubu; iki veya daha çok kelimenin tekrarı (ya…ya); cümle yapısında |
+| İşlev ve yer (Korkmaz) | sıralama (ama…ama, hem…hem), denkleştirme-karşılaştırma ve seçme (veya, ya…ya), pekiştirme (bile, dahi, ise), nöbetleşme (bazen…bazen, kimi…kimi), cümle bağlayıcısı |
+| Cümle bağlayıcıları, işlev (Korkmaz) | açıklama, sonuç, üsteleme, sebep, zıtlık, diğer |
+| Ergin | bağlaçlar "bağlama edatı" adıyla edatların alt grubu: sıralama, denkleştirme, karşılaştırma, cümle başı, sona gelen, kuvvetlendirme |
+| Yapı (genel) | yalın (ve, ama, da, bile, eğer, yani, hem), türemiş (üstelik, ayrıca, örneğin, kısacası), bileşik (nitekim, yoksa, oysa, öyleyse), öbekleşmiş (ya da, hem de, ister…ister, ne…ne, aksi hâlde) |
 
-| Önce | Sonra | Karar |
+Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve genellikle tümceleri bağlar; edat sözcükler arasında anlam ilgisi kurar ve öbek oluşturabilir. Bazı dilbilimciler (Ergin, Hacıeminoğlu) bağlaçları edat sayar; Banguoğlu, Korkmaz bağımsız bir tür olarak ele alır.
+
+## 1. TDK Sözlük etiketleri (erişim 2026-12-13, sozluk.gov.tr/gts)
+
+| Sözcük | Sözlükteki tür | Not |
 |---|---|---|
-| Önce kapıyı açtı. Ardından içeri girdi. | Kapıyı açıp içeri girdi. | Ulaç aynı kişinin eylem sırasını taşır. |
-| Rapor hazır. Ayrıca ekler de hazır. | Rapor hazır. Ekler de hazır. | Ekleme görevini *de* üstlenir. |
-| Taslağı okudum. Ayrıca son sayfada bir hata gördüm. | Taslağı okudum. Son sayfada bir hata gördüm. | İkinci cümle ilkini ayrıntılandırır. |
-| Vaktim yoktu. Aramamamın nedeni buydu. | Aramadım çünkü vaktim yoktu. | Gerekçe kaynakta açıkça var. |
+| ama, fakat, lakin, oysa, hâlbuki, zira, çünkü, madem, mademki, eğer, şayet, yani, yoksa, hatta, ve, veya, veyahut, yahut, ya da, ister, örneğin, mesela, bile, dahi, da, ki, gelgelelim | bağlaç | `lakin ► ama`, `zira ► çünkü`, `hâlbuki ► oysa`, `şayet ► eğer`, `örneğin/mesela ► söz gelişi` |
+| ancak | zarf ("yalnızca") | Karşıtlık bağlacı kullanımı sözlükte ayrı tanımlı değil; ders kitapları bağlaç sayar |
+| dolayısıyla, öyleyse, o hâlde, şu hâlde, bu yüzden, bu sebeple, bundan dolayı, binaenaleyh, ayrıca, nitekim, kısacası, aksine, tersine, öte yandan, mamafih, bununla birlikte, aksi hâlde | zarf | Cümle başı bağlayıcı olarak kullanılır |
+| üstelik | zarf ve isim | |
+| ile | edat | |
+| yine de, demek ki, sonuç olarak, özetle, daha doğrusu, bunun yanı sıra | sözlükte madde yok | Yaygın kullanım; bulunamadı |
 
-**[Kesin]** Ulaçla birleştirirken eylemi kimin yaptığını ve ilişkinin türünü koru. *Kapı açıldı. Çocuk içeri girdi.* cümlelerini *Kapıyı açıp içeri girdi.* diye birleştirirsen kapıyı kimin açtığını da söylemiş olursun. *-ınca* ve *-ken* farklı öznelerle kurulabilir. Her ulaç için ortak özne aramak da hatalı dönüşüme yol açar. Ulaç ve özne kapsamı için `01-cumle-ve-bilgi-yapisi.md`, olgu kilidi için `08-yz-izleri-ve-olgu-kilidi.md`.
+## 2. Anlam grupları ve kullanım
 
-## 2. Geçiş tablosu ve sıklık bantları
+Üslup düzeyi ve "ne zaman" sütunları çıkarımdır (kaynak: sözlük tanımları, ders notları, yazı pratiği). Örnekler özgündür.
 
-**[Varsayılan]** Bant, ifadenin bu işlevde metne ne kadar belirgin bir ses verdiğini gösterir. **Çekirdek** genel repertuvardır. Sicile uygunsa sıradan bir kelimeyi rahatça kullan ve gerektiğinde tekrarla. **Yazı dili** yazıda rahat işler, konuşmada da işlevi varsa kullanılır. **İşaretli** anlatıcı sesi veya belirli bir sicil istediğinde yer bulur. Kısa metinde 0-1, uzun metinde toplam en çok 1-2 işaretli seçim yap ve aynı işaretli biçimi yineleme. Bu, söz varlığıyla paylaşılan tek bütçedir. Alıntıyı veya yerleşik bir terimi bütçeye uydurmak için değiştirme.
+### 2.1 Karşıtlık / aykırılık
 
-**Dayanak.** TNC ağırlıklandırılmış madde başı sırası, TS Corpus yayımlanmış ham sayım, alt yazı listesi tam yazım biçiminin sırası, Söylem Bankası ise işlevi işaretlenmiş örneklerin sayısıdır. TNC'de *ama* 29., *ancak* 105., *çünkü* 142., *fakat* 301. sıradadır. Yazılı türleri karşılaştıran çalışmada *ama* kurguda, *fakat* daha resmî yazılarda öne çıkar. Söylem Bankası'nın raporda kullanılan sürümünde *oysa* 136, *ne var ki* 32, *dolayısıyla* 66 kez ilgili işlevde işaretlenmiştir. Bunlar aynı ölçeğin ölçümleri değildir. [TNC sıklık dizini](https://api.pageplace.de/preview/DT0400.9781317557579_A28992480/preview-9781317557579_A28992480.pdf#page=22) · [Yazılı türlerde karşıtlık bağlaçları](https://benjamins.com/catalog/slcs.164.09zey) · [Söylem Bankası sayımları, Ek A](https://www.academia.edu/16605849/The_Discourse_Structure_of_Turkish)
-
-TS Corpus tablosundaki 57.851, *bu yüzden*, *bu nedenle* ve *bu sebeple* grubunun toplamıdır. *Hatta* ile *üstelik* de birlikte sayılmıştır. *Hem... hem de* sayımı, tek başına *hem de* için kullanılamaz. Alt yazı sırası bir biçimin kaçıncı geldiğini gösterir. Örneğin *yalnız* sayımı, bağlaç dışındaki kullanımları da içerebilir. Aşağıdaki `†` işareti, o satırdaki işlev için bandın niteliksel olduğunu gösterir. Sayımla desteklenen satırlarda da bant sınırı ve son sütundaki kullanım notu editörlük değerlendirmesidir. [TS Corpus, Tablo 7](https://dergipark.org.tr/tr/download/article-file/3695296#page=16) · [Türkçe alt yazı sıklık listesi](https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/tr/tr_50k.txt) · Türkçe dil bilgisi, söylem bağları (Göksel ve Kerslake, *Turkish: A Comprehensive Grammar*, Routledge 2005)
-
-| İfade | Ne anlatır | Bant | Uygun sicil | Aşırı kullanım notu |
+| Bağlaç | Anlam inceliği | Düzey | Noktalama ve yazım | Örnek |
 |---|---|---|---|---|
-| ama | Genel karşıtlık veya çekince | Çekirdek | Her sicil | Aynı işlevde doğal kalabilir. |
-| fakat | Karşıtlık | Yazı dili | Rapor, inceleme, deneme | Her çekinceyi bununla açma. |
-| ancak | Karşıtlık, sınırlama veya koşul | Yazı dili | Teknik, kurumsal, genel yazı | Önce hangi ögeyi sınırladığını gör. |
-| yalnız | Çekince veya uyarı | Yazı dili† | Genel yazı, iş konuşması | Bant bağlaç işlevi için. |
-| oysa | Beklentiyle çelişen durum | Yazı dili | Anlatı, değerlendirme | Beklenti anlaşılabilmeli. |
-| ne var ki | Önceki yargıya pürüz | Yazı dili | Deneme, rapor | Her küçük istisnayı büyütür. |
-| yine de | Engele rağmen süren sonuç | Çekirdek† | Her sicil | Gerçek engel varsa seç. |
-| buna rağmen | Önceki engeli açıkça anımsatır | Yazı dili† | Rapor, açıklayıcı yazı | *Buna* neye dönüyor, bak. |
-| öte yandan | İkinci yön veya bakış | Yazı dili† | İnceleme, tartışma | Sıradan eklemede ağır kalır. |
-| bununla birlikte | Ekleme veya çekince | Yazı dili† | Rapor, inceleme | İki okumaya da açıksa bağı netleştir. |
-| gerçi | Bir noktayı teslim eder | Çekirdek† | Sohbet, deneme | Asıl yargı duyulmalı. |
-| lakin | Belirgin sesle karşıtlık | İşaretli | Edebî anlatı, nükteli diyalog | Ortak bütçe. Sırf çeşitlilik için seçme. |
-| hâlbuki | Gerçeği hatırlatan karşı çıkış | İşaretli | Anlatı, canlı tartışma | Ortak bütçe. Sitem duyurabilir. |
-| gelgelelim | Anlatıda işin ters yönde dönmesi | İşaretli† | Hikâye, kişisel deneme | Ortak bütçe. Dönüşü taşısın. |
-| çünkü | Önce söylenenin gerekçesi | Çekirdek | Her sicil | Gerekçeyi bir kez kur. |
-| bu yüzden | Önceki nedenden çıkan sonuç | Çekirdek† | Sohbet, genel yazı | Salt sırayı nedene çevirme. |
-| bu nedenle | Önceki gerekçeden çıkan sonuç | Yazı dili† | Rapor, açıklayıcı yazı | Uzaktaki bir nedene bırakma. |
-| dolayısıyla | Sonuç veya çıkarım | Yazı dili | Analiz, teknik metin | Öncüller sonucu taşımalı. |
-| nitekim | Önceki yargıyı destekleyen örnek | Yazı dili | Analiz, deneme | Kanıtın gücünü büyütme. |
-| demek ki | Konuşanın vardığı çıkarım | Çekirdek | Sohbet, açıklama | Kesinliği kaynak belirler. |
-| o hâlde | Öncülden çıkan adım veya yargı | Yazı dili† | Tartışma, açıklama | Öncül yoksa geçiş havada kalır. |
-| meğer / meğerse | Sonradan fark edilen durum | Çekirdek† | Anlatı, sohbet | Sırf şaşırtmak için ekleme. |
-| madem / mademki | Kabul edilen durumdan hareket | Çekirdek† | Sohbet, tartışma | Paylaşılmayan öncül dayatmacı duyulabilir. |
-| zira | Belirgin tonda gerekçe | İşaretli | Deneme, belirgin anlatıcı sesi | Ortak bütçe. Basit açıklamada ağır gelebilir. |
-| ve | Eş görevli ögeleri veya cümleleri bağlar | Çekirdek | Her sicil | Uzun eylem zincirini sesli oku. |
-| de / da | Ekleme veya pekiştirme | Çekirdek | Her sicil | Hangi ögeye bağlandığına bak. |
-| ayrıca | Bağımsız bir bilgi daha | Çekirdek | Her sicil | Her paragrafın ilk sözü olmasın. |
-| üstelik | Yargıyı güçlendiren ek bilgi | Çekirdek | Her sicil | Düz eklemeyi abartabilir. |
-| hatta | Beklentinin ötesinde bir basamak | Çekirdek† | Her sicil | Derece farkı duyulmalı. |
-| hem de | Eşlik eden ek bilgi veya pekiştirme | Çekirdek† | Sohbet, genel yazı | İkili yapıyı gereksiz uzatma. |
-| dahası | Bir sonraki, daha güçlü nokta | Yazı dili | Deneme, tartışma | Sıralamayı sürekli yükseltme. |
-| kaldı ki | Tartışmada ek gerekçe | İşaretli† | Polemik, deneme | Ortak bütçe. İkinci gerekçe gerçek olsun. |
-| aslında | Varsayımı veya ilk izlenimi düzeltir | Çekirdek | Her sicil | Her görüşü düzeltme gibi sunma. |
-| yani | Yeniden anlatır veya açar | Çekirdek† | Sohbet, genel açıklama | Aynı cümleyi öbür kelimelerle döndürme. |
-| örneğin | Bir örnek verir | Çekirdek | Her sicil | Örnek ile kanıtı ayır. |
-| ya da | Seçenek | Çekirdek† | Her sicil | Seçeneklerin kapsamını açık tut. |
-| veya | Seçenek | Çekirdek | Her sicil | Birlikte seçimi kendi başına dışlamaz. |
-| yoksa | Alternatif soru veya koşula uyulmamasının sonucu | Çekirdek† | Sohbet, yönerge | Uyarıyı gereksiz sertleştirebilir. |
-| yeter ki | Karşılanması yeterli görülen koşul | Çekirdek | Sohbet, anlatı | Sıradan olasılığa güçlü taahhüt yükler. |
-| eğer | Koşulu baştan duyurur | Çekirdek | Her sicil | Kısa koşulda ek tek başına yetebilir. |
-| diye | Amaç, aktarılan söz veya gerekçe | Çekirdek† | Sohbet, anlatı, açıklama | Korku içeriğini amaç diye okuma. |
-| meğerki | Bir hükme istisna getiren koşul | İşaretli† | Eski yazı, üslup incelemesi | Ortak bütçe. Karşılaşıldığında anlamını çöz. |
-| şöyle dursun | Derece farkı. *Yardım etmek şöyle dursun, selam bile vermedi.* | İşaretli† | Anlatı, tartışma | Ortak bütçe. İki basamak da belli olsun. |
-| için | Amaç, gerekçe veya yararlanıcı | Çekirdek | Her sicil | Hangi ilişkinin okunduğuna bak. |
-| üzere | Amaç, yaklaşan eylem veya kayıt | Yazı dili† | Duyuru, tutanak, açıklama | Kuruluşu tek anlama bağlama. |
-| ile | Birliktelik, araç veya eş görevli bağlama | Çekirdek | Her sicil | Araç ile eşliği karıştırma. |
+| ama | Genel karşıtlık, itiraz, uyarı | günlük-nötr | Bağımsız iki cümle arasında önünde virgül (uygulama); sözcük arası karşıtlıkta virgülsüz | Çok denedi, ama sonuç değişmedi. / Ucuz ama sağlam. |
+| fakat | Ama'nın yazı dili karşılığı | nötr-yazı | Virgül veya noktalı virgül; cümle başında | Plan sağlamdı; fakat zamanlama yanlıştı. |
+| lakin | Sözlük `ama`ya yönlendirir | edebî, eskimeye yatkın | Yazılışı TDK Sözlük'te `lakin` | Her şey hazırdı, lakin kimse gelmedi. |
+| ancak | Karşıtlık veya kısıtlama; resmî ve akademik metnin favorisi | resmî-akademik | Cümle başında; ardından virgül tercihe bağlı. Zarf "yalnızca" anlamıyla karıştırma | Veriler tutarlı. Ancak örneklem küçük. |
+| oysa / oysaki / hâlbuki | Beklenen ile gerçek arasında keskin aykırılık; sitemli ton | nötr-günlük | Genelde cümle başı; `oysaki`, `hâlbuki` bitişik (Kılavuz) | Herkes hazırdı. Oysa kimse haber vermemişti. |
+| ne var ki | Beklenmeyen engel, yumuşak karşıtlık | yazı dili | Ayrı yazılır; ardından virgül | Ne var ki, bütçe yetmedi. |
+| gelgelelim | Aynı anlam; anlatıcı sesi | edebî-sohbet | Bitişik; sözlükte bağlaç ve mecaz | Güzel bir fikirdi, gelgelelim kimse sahip çıkmadı. |
+| yine de | Taviz sonrası devam | nötr | Cümle başı; virgül tercihe bağlı | Yorgundu. Yine de toplantıya girdi. |
+| buna karşılık / öte yandan | İki yönlü değerlendirme | resmî-akademik | Cümle başı, ardından virgül | Yöntem hızlı. Buna karşılık maliyeti yüksek. |
+| bununla birlikte / bununla beraber / mamafih | Taviz | resmî-akademik (mamafih eskimiş) | Cümle başı, virgül | Bulgular umut verici; bununla birlikte kanıt düzeyi düşük. |
+| aksine / tersine | Önceki yargının tersi | nötr | `Aksine` önünde virgül/nokta | Ağrı azalmadı, aksine arttı. |
+| gerçi … ama; her ne kadar … -sA da | Önce kabul, sonra itiraz (taviz) | nötr; "her ne kadar" resmî | `gerçi` sözlükte zarf | Gerçi haklıydı, ama üslubu yanlıştı. |
 
-Tabloyu aynı anlama gelen kelimeleri sıraya dizmek için kullanma. İlişki zaten açıksa *Ancak yeni sürüm geç çıktı.* → *Yeni sürüm geç çıktı.* Bir sınırlama anlatılıyorsa *Ancak iki kişi geldi.* → *Yalnızca iki kişi geldi.* İlk örnekte önceki cümlenin gerçek bir karşıtlık kurmadığı, ikincisinde sınırlama okumasının amaçlandığı varsayılır.
+### 2.2 Neden
 
-## 3. Karşıtlık ve gerekçe
+| Bağlaç | İnce fark | Düzey | Noktalama ve yazım | Örnek |
+|---|---|---|---|---|
+| çünkü | Gerekçe cümlenin başı | nötr | Önünde virgül/nokta/noktalı virgül; ardında virgül yok. Bitişik yazılır | Erken yattım, çünkü sabah sınavım vardı. |
+| zira | Aynı; sözlük `çünkü`ya yönlendirir | yazı, edebî | Ayrı yazılır, ardında virgül yok | Toplantı ertelendi; zira katılım düşüktü. |
+| madem / mademki | Karşı tarafın da kabul ettiği gerekçe ("değil mi ki") | nötr | Gerekçe cümle başta, ana cümle sonra; `mademki` bitişik | Madem geldin, biraz oturalım. |
+| -dığı için, -dığından, nedeniyle, yüzünden | Bağlaçsız gerekçe; resmî dilde tercih | resmî-akademik | `yüzünden` olumsuz sonuç tonu | Sonuçlar, örneklem küçük olduğu için temkinle yorumlanmalı. |
+| ki (amaç) | Önce eylem, sonra amaç | sohbet-edebî | Ayrı yazılır | Erken çıktım ki yetişeyim. |
 
-**[Zanaat]** Model her farkı karşıtlık, her karşıtlığı da beklenti kırılması gibi anlatabilir. *Ama* geniş bir karşıtlık kurar. *Oysa* bir beklentiyle çelişen durumu öne alır. *Yine de* engel gerçekleştiği hâlde öbür sonucun gerçekleştiğini söyler. İki grubun farklı sonuçlarını yan yana koyuyorsan *ise* yeterli olabilir. *Ancak* için sözcüğün yerinden çok kapsamına bak. *Ancak iki kişi geldi.* cümlesinde sayı sınırlanır. *Gelirim ancak yarım saat kalabilirim.* cümlesinde ikinci yargı bir çekince getirir.
+### 2.3 Sonuç / çıkarım
 
-**[Kesin]** Neden-sonuç yönünü ve kanıt gücünü koru. *Çünkü* ile yargının gerekçesini ver. *Bu yüzden* ile verilen nedenden sonucu çıkar. *Nitekim* önceden söyleneni destekleyen örneğe açılır. *Demek ki* konuşanın çıkarımını, *meğer* sonradan öğrenilen veya fark edilen durumu öne çıkarır. Bir gözlem hem çıkarıma dayanak olabilir hem önceki tahmini destekleyebilir. Hangi işlevin söz konusu olduğunu paragraf belirler.
+| Bağlaç | İnce fark | Düzey | Noktalama | Örnek |
+|---|---|---|---|---|
+| bu yüzden / bu nedenle / bu sebeple | Doğrudan sonuç | nötr; "nedenle" yazı dili | Cümle başı; virgül tercihe bağlı | Yol kapandı. Bu yüzden geç kaldık. |
+| bundan dolayı / binaenaleyh | Aynı; ikincisi eski | resmî / eskimiş | | Bundan dolayı başvuru reddedildi. |
+| dolayısıyla | Dolaylı sonuç, zincir | resmî-akademik | Cümle içinde virgülle ara söz gibi | Bütçe azaldı; dolayısıyla proje yavaşladı. |
+| böylece / böylelikle | Süreç sonucu | nötr | Cümle içinde veya başta | Notları düzenledim; böylece tekrar kolaylaştı. |
+| demek ki | Gözlemden çıkarım | nötr-sohbet | Ayrı yazılır (Kılavuz: ki ayrı) | Işık yanıyor, demek ki evde. |
+| öyleyse / o hâlde / şu hâlde | Akıl yürütmede "buna göre" | nötr-yazı | `öyleyse` bitişik; `o hâlde`, `şu hâlde` ayrı (sözlük) | Herkes kabul ediyor; öyleyse oylayalım. |
+| sonuç olarak / kısacası / özetle | Özetleme, kapanış | nötr; art arda sıralanınca yapay durur | Cümle başı; virgül | Kısacası, plan işliyor. |
 
-| Önce | Sonra | Korunan ayrım |
-|---|---|---|
-| Bir grup sabah geldi. Buna rağmen öteki grup akşam geldi. | Bir grup sabah geldi, öteki grup ise akşam geldi. | Çizelgede iki zaman karşılaştırılıyor. Birinin gelişi ötekine engel oluşturmuyor. |
-| Yağmura rağmen bahçede oturduk ama. | Yağmur yağıyordu, yine de bahçede oturduk. | Engel ve gerçekleşen eylem korunuyor. Bağlamda tamamlanmamış başka bir itiraz yok. |
-| Aramadım, bu yüzden vaktim yoktu. | Aramadım çünkü vaktim yoktu. | Taslakta ters kurulan bağ, kaynaktaki gerekçeye göre düzeltildi. |
-| Küçük bir artış bekliyorduk. Dolayısıyla ölçümde küçük bir artış gördük. | Küçük bir artış bekliyorduk. Nitekim ölçümde küçük bir artış gördük. | Ölçüm beklentiyi destekliyor. Beklenti ölçümün nedeni yapılmıyor. |
+### 2.4 Ekleme / derecelendirme
 
-Son iki örnekte amaçlanan ilişki kaynaktan biliniyor. Elinde yalnız taslak varsa yönü tahmin ederek düzeltme. Belirsizlik metnin sonucu açısından önemliyse işaretle. Türkçe dil bilgisi, neden ve sonuç bağları (Göksel ve Kerslake, *Turkish: A Comprehensive Grammar*, Routledge 2005)
+| Bağlaç | İnce fark | Düzey | Noktalama ve yazım | Örnek |
+|---|---|---|---|---|
+| ve | Eş görevli sözcük/öbek/cümle | tüm | Önünde ve ardında virgül yok (Kılavuz); üç öğede son virgül yerine ve | Elma, armut ve kiraz aldım. |
+| ile | Birliktelik, araç (edat) | tüm | Ayrı veya eke bitişik (`arkadaşıyla`) | Ali ile Ayşe geldi. |
+| hem … hem (de) | İkisi birlikte, vurgu | nötr | Tekrarlı bağlaç: önünde ve ardında virgül yok | Hem çalıştı hem dinlendi. |
+| da / de | Ekleme, "ayrıca"; sözlükte bağlaç | tüm | Ayrı yazılır; ünlü uyumuna uyar; `ta/te` olmaz; kesmeyle ayrılmaz; pekiştirme `da/de`'den sonra virgül yok | Sen de gel. |
+| ayrıca | Yeni bir madde ekler | nötr-yazı | Cümle başı | Ayrıca ödeme planı sunulur. |
+| üstelik | Ekleme + şiddetlendirme | nötr-sohbet | Cümle başı | Üstelik yol da kapalıydı. |
+| hatta | Derecelendirme (bile) | nötr | Önünde virgül | Sevmedi, hatta tiksindi. |
+| dahası / bir de / kaldı ki | Fazlası; ek gerekçe | nötr-yazı | `kaldı ki` ayrı | Zamanımız yok; kaldı ki elde veri de yok. |
+| bunun yanı sıra | Paralel ek bilgi | resmî-yazı; sık kullanımı yapay | Cümle başı + virgül | Bunun yanı sıra maliyet düştü. |
 
-## 4. Ekleme, açıklama, seçenek ve koşul
+### 2.5 Seçenek / dönüşümlülük
 
-**[Zanaat]** Model eklenen her bilgiyi daha önemliymiş gibi verebilir. Eş değer bilgide *ve*, *de* veya *ayrıca* yeter. *Üstelik* ek bilgiyi bir gerekçe ya da vurgu olarak yükler. *Hatta* aynı ölçeğin üst basamağına çıkar. *Yani* ikinci söz birincinin açıklamasıysa işe yarar. *Örneğin* bir örneğe geçer. *Eğer* uzun bir koşulu okura baştan duyurabilir. *Yeter ki* koşulun karşılanmasını yeterli görür ve daha güçlü bir tutum taşır. *Yoksa* ile kurulan uyarıyı, seçenek sorusundaki *yoksa* ile karıştırma.
+| Bağlaç | İnce fark | Düzey | Noktalama ve yazım | Örnek |
+|---|---|---|---|---|
+| veya / ya da / yahut / veyahut | İki seçenek | veya: tüm; yahut/veyahut: yazı, eskimiş | Önünde ve ardında virgül yok (Kılavuz: `ve, veya, yahut`); `ya da` ayrı; `veyahut` bitişik | Salı veya çarşamba gelirim. |
+| ya … ya (da) | Ya biri ya öteki | nötr | Tekrarlı: virgül yok | Ya gel ya gitme. |
+| ister … ister | Fark etmez | nötr | Tekrarlı: virgül yok | İster kabul et ister etme. |
+| gerek … gerek | İkisi de | yazı | Tekrarlı: virgül yok | Gerek kuramda gerek uygulamada eksik var. |
+| ne … ne (de) | Olumsuz eşleme; fiil olumlu çekimlenir (ders notu: "ne…ne" olumsuz cümle kurar) | nötr | Tekrarlı: virgül yok | Ne aradı ne yazdı. |
+| bazen … bazen / kimi … kimi | Nöbetleşme | nötr | Kılavuz'da açık madde yok; tekrarlı yapıda virgülle ayırmak yaygın | Bazen yürürüm, bazen koşarım. |
+| yoksa | Aksi hâlde; seçenek sorusu | nötr | Soru içinde `yoksa` | Çabuk ol, yoksa yetişemeyiz. |
 
-| Önce | Sonra | Düzenleme nedeni |
-|---|---|---|
-| Defteri aldım. Hatta kalemi de aldım. | Defteri de kalemi de aldım. | Alışveriş listesinde ikisi eş değer. |
-| Kuşları gözledik. Yani serçelerin davranışlarını not ettik. | Kuşları gözledik. Örneğin serçelerin davranışlarını not ettik. | Serçeler kaynakta gözlemin bir örneği. |
-| Çayı yada kahveyi seç. | Çayı ya da kahveyi seç. | Seçenekler ve tek seçim isteği korunuyor. |
-| Ne arayan vardı, ne soran, ne de kapıyı çalan. | Ne arayan vardı ne soran ne de kapıyı çalan. | Tekrarlı bağlaçların virgülleri kalktı. |
+### 2.6 Koşul
 
-**[Kesin]** Bağlaç olan *de/da* ayrı yazılır ve *te/ta* biçimini almaz. *Toplantıya da geldi* ekleme, *toplantıda kaldı* bulunma bildirir. Sözü silip cümlenin ayakta kalmasına bakmak tek başına yetmez. *Masada bekledi* cümlesinden *masada* sözünü bütünüyle çıkarabilirsin, ancak *-da* o sözcüğün hâl ekidir. Bağlama ve pekiştirme görevindeki *ki* ayrıdır. Kalıplaşmış bitişik yazımlar ile ilgi eki için `07-tdk-yazim-ve-noktalama.md` dosyasına bak. *Ya da* ayrı yazılır. [TDK Yazım Kılavuzu, kelime ve ekler](https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html) · [Güncel Türkçe Sözlük, bitişik madde örneği](https://sozluk.gov.tr/gts?ara=h%C3%A2lbuki)
+| Bağlaç | İnce fark | Düzey | Noktalama | Örnek |
+|---|---|---|---|---|
+| eğer / şayet | Şartı güçlendirir; `şayet ► eğer` | eğer: tüm; şayet: resmî | Şart ekinden sonra virgül konmaz (Kılavuz) | Eğer sonuç olumluysa başlarız. |
+| -sA (şart eki) | Bağlaçsız koşul | tüm | Aynı kural | Hava güzel olursa gideriz. |
+| yeter ki | Tek koşul ("ancak şu şartla") | nötr | Ayrı yazılır | Ne istersen yap, yeter ki dürüst ol. |
+| aksi hâlde / aksi takdirde / yoksa | Koşulun olumsuzu | resmî / nötr | Cümle başı veya sonu | Belgeyi gönderin; aksi hâlde başvuru geçersiz sayılır. |
+| -dıkça, -mAdıkça | Süreklilik koşulu | nötr | | Kanıt gelmedikçe karar vermeyiz. |
 
-**[Kesin]** *Ve, veya, yahut, ya... ya* ile tekrarlı bağlaçların önüne ve arkasına sırf bağlaç oldukları için virgül koyma. Bağlama ve pekiştirme görevindeki *de/da*dan sonra, şart ekinden sonra veya tek ulaçla ana yüklem arasına otomatik virgül koyma. Art arda gelen ulaçlarda kılavuzun ayrımını izle. *Oturup, düşünüp, sonra karar verdi.* → *Oturup, düşünüp sonra karar verdi.* Öbür işaretleri de sözcük listesinden değil, cümledeki görevinden hareketle değerlendir. [TDK Yazım Kılavuzu, noktalama işaretleri](https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html)
+### 2.7 Zaman / sıra
 
-**[Varsayılan]** Yeni ve nötr bir cümlede *Ne aradı ne sordu.* düzeni güvenlidir. Yüklem biçimce olumlu olsa da yargı olumsuzdur. Olumsuz çekim de belgelenmiştir. *Ne birinci ne ikinci aday gelmedi.* yakın tarihli bir dil bilgisi çalışmasındaki olumsuz yüklemli örneğin yapısını gösterir. Yüklemin başa alındığı *Gelmedi ne birinci aday ne ikinci aday.* türü devrik örüntüler de dil bilgisi tartışmalarında yer alır. Kabul, kuruluş ve bağlama göre değişebilir. Alıntıyı ya da diyalogu mekanik biçimde düzeltme. [Belleten, tekrarlı bağlaç ve olumsuzluk](https://tdkbelleten.gov.tr/tam-metin-pdf/734/tur#page=14) · [Olumsuz çekimli örnek, SALT](https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/34.036/5766/13248#page=12)
-
-## 5. Edatlar ve anlam tuzakları
-
-**[Kesin]** Bir edatı kısaltırken atfı, kapsamı, başlangıç noktasını ve amacı koru. Model yüzeyde yakın iki sözü değiştirirken kaynağın tutumunu veya hükmün sınırını da değiştirebilir.
-
-| İfade | Ayrım | Hızlı sınama |
-|---|---|---|
-| sayesinde / yüzünden | İlki çoğu kez yararlı sonucu, ikincisi olumsuz sonucu öne alır. | *Hata sayesinde açığı bulduk.* Olumlu olan sonuçtur. İronide ton bağlamdan çıkar. |
-| için / üzere | *İçin* amaç, neden veya yararlanıcı bildirir. *Üzere* amaç, yaklaşma veya kayıt bildirebilir. | *Bitmek üzere* yakınlığı, *iade edilmek üzere* kaydı anlatır. |
-| göre | Görüş, bilgi kaynağı ya da ölçüt bildirir. | *Uzmanlara göre* görüşü atfeder. *Uzmanlarca incelendi* eyleyeni gösterir. |
-| kadar | Benzetme, ölçü, yaklaşık miktar veya sınır bildirir. | *Beş gün kadar* yaklaşık süre, *cumaya kadar* bitiş sınırıdır. |
-| beri / itibaren | *Beri* bir durumun başlangıçtan ulaştığı süreyi, *itibaren* başlangıç noktasını öne alır. | *Dünden beri kapalı.* / *Yarından itibaren kapalı olacak.* |
-| rağmen / karşın | İkisi de beklenen sonucun önüne geçen bir durumu bildirir. | *Rağmen* genel kullanımda, *karşın* yazı dilinde rahattır. |
-| ile | Araç, eşlik veya eş görevli bağlama kurar. | *Kalemle yazdı* araç, *arkadaşıyla yazdı* eşlik, *kalem ile kâğıt* bağlamadır. |
-| diye | Niyet, aktarılan söz veya kaygının içeriğini taşıyabilir. | *Yetişeyim diye erken çıktım* amaç. *Yetişemem diye korktum* kaygının içeriği. |
-
-**[Varsayılan]** *Nedeniyle* ve *-dığı için*, olumlu ya da olumsuz değerlendirme yüklemeden gerekçe vermeye elverişlidir. *Açısından* ve *bakımından* gerçek ölçütü koruyorsa kalabilir. *Hız bakımından iyi* ifadesini *çok hızlı* yaparsan hem derece hem iddia değişebilir.
-
-| Önce | Sonra | Korunan ayrım |
-|---|---|---|
-| Yardımı sayesinde değil, yardımından ötürü yetiştik. | Yardımı sayesinde yetiştik. | Taslakta gerçek bir karşıtlık yok. Yardımın olumlu etkisi korunuyor. |
-| Raporun söylediğine göre süre uzadı. | Rapora göre süre uzadı. | Bilginin dayanağı cümlede kalıyor. |
-| Toplantı bitmek üzeredir. | Toplantı bitmek üzere. | Yakın bitiş korunuyor. |
-| Hız açısından iyi bir seçenek. | Hız bakımından iyi bir seçenek. | Değerlendirmenin ölçütü ve derecesi korunuyor. |
-
-## 6. Söylem parçacıkları
-
-**[Zanaat]** Konuşma doğallığı arayan model, her cümleye dinleyiciye dönük bir söz ekleyebilir. Parçacığın yerini konuşanın tutumu belirler. *Hani* ortak hatırayı varsayar, *bari* beklentiyi düşürür, *bile* şaşırtıcı bir örneği kapsar. Bunları üslup dolgusu sayıp silmek de yanlış olabilir. Çıkarıp okuduğunda güven, sitem, şaşkınlık veya vurgu değişiyorsa parçacığı koru ya da aynı işi yapan bir kuruluş seç.
-
-| Parçacık | Kattığı anlam | Doğal kullanım | Dikkat |
+| Bağlaç | Kullanım | Düzey | Örnek |
 |---|---|---|---|
-| ya | Hatırlatma, ısrar veya endişe | *Dedim ya.* / *Ya yetişmezsek?* | İki cümlede görev farklı. |
-| ki | İtiraz, şaşırma veya pekiştirme | *Ben görmedim ki.* | Düz olumsuzlamaya tutum ekler. |
-| hani | Ortak bir anıyı çağırma veya eski sözü sorma | *Hani o küçük dükkân vardı ya...* | Dinleyicinin neyi bildiğini düşün. |
-| işte | Gösterme, sonuca varma veya kabullenme | *Aradığın dosya işte bu.* | Açılışta tek başına bilgi vermez. |
-| bari | Razı olunan en düşük beklenti | *Bir haber verseydin bari.* | Rica, siteme dönebilir. |
-| sanki | Benzetme, izlenim veya kuşku | *Sanki bir ses duydum.* | Gözlemi kesinleştirme. |
-| zaten | Önceden geçerli, bilinen ya da yeterli durum | *Bunu zaten biliyorduk.* | Okur bilmiyorsa küçümseyici duyulabilir. |
-| artık | Yeni evre, sınır veya sabırsızlık | *Artık burada çalışıyor.* | *Şimdi* her zaman aynı geçişi taşımaz. |
-| hele | Bekletme veya bir durumu özellikle ayırma | *Hele bir dinle.* | Emir kipinde ton sertleşebilir. |
-| bile | Beklentinin ucundaki örneği kapsama | *Çocuklar bile fark etti.* | *Çocuklar da* aynı vurguyu taşımaz. |
+| önce, ilk olarak, sonra, ardından, daha sonra, son olarak, nihayet | Adım ve sıra bildirir (yönerge, anlatı) | nötr | Önce formu doldurun; ardından belgeleri yükleyin. |
+| bu arada | Paralel olay | sohbet-nötr | Bu arada telefon çaldı. |
+| -ince, -ken, -dıktan sonra, -ir -mez | Zarf-fiil: bağlaçsız zaman ilişkisi | tüm | Eve gelince aradı. |
 
-- **Tanıtım yazısı:** *İşte tam da bu noktada kullanıcı bekliyor.* → *Kullanıcı bu adımda bekliyor.* Gösterilen adım bağlamda belliyse açılış dolgusu kalkar.
-- **Konuşma:** *Sanki kapı çaldı gibi geldi.* → *Kapı çaldı gibi geldi.* İzlenim sürer, iki ihtiyat işareti teke iner.
-- **Hatırlatma:** *Hani daha önce konuşmuştuk ya, onu hatırlatıyorum.* → *Daha önce konuşmuştuk ya.* Paylaşılan konuşmaya ve dinleyiciye dönük ton kalır.
+### 2.8 Açıklama / yineleme
 
-Parçacığı bir karakterin sesinden silmeden önce diyalogu oku. Resmî metinde aynı tutum açık bir atıf veya koşulla daha iyi taşınabilir. Sesli metinde ayrıntı için `06-seslendirme-ve-video-metni.md`.
+| Bağlaç | İnce fark | Düzey | Noktalama | Örnek |
+|---|---|---|---|---|
+| yani | "Demek oluyor ki"; açar | günlük-nötr | Önünde virgül/ayraç | Hastayı yarın taburcu ediyoruz, yani bugün son kontrol. |
+| şöyle ki | Açıklamaya başlar (sözlükte bağlaç) | yazı | Önünde virgül; `ki` ayrı | Durum ciddiydi, şöyle ki belgelerin yarısı eksikti. |
+| başka bir deyişle / diğer bir ifadeyle | Kendi sözünü yeniden söyler | resmî-akademik | Ara söz; virgülle | Başka bir deyişle, etki küçüktür. |
+| daha doğrusu / yahut | Düzeltme | nötr | Virgül | Üç, daha doğrusu dört kişi geldi. |
+| ki | Cümleye açıklama bağlar; sözlükte bağlaç | tüm | Ayrı yazılır; yan cümle başlatır | Anladım ki mesele zaman. |
 
-## 7. Sona kayan sözler
+### 2.9 Örnekleme
 
-**[Zanaat]** Sona kayan her söz aynı yapıyı kurmaz. *Gelecektim ama...* söylenmeyen bir çekince bırakır. *Aramadım, vaktim yoktu çünkü.* cümlesi gerekçeyi söyleyip bağlacı gerekçenin sonuna alır. *Görmedim ki.* cümlesinde son söz itirazı duyurur. *Yetişiriz herhâlde.* cümlesinin sonundaki söz bir tahmin belirtecidir. Bunları sırf devrik göründükleri için düzleştirme. Dinleyenin bağlacın neye bağlandığını ilk seferde duyup duymadığına bak. Konuşma araştırmasında *ama*nın sonda kullanımı belgelenmiştir. Aşağıdaki *çünkü* örneği konuşma ritmini göstermek için kurulmuştur. [Konuşmada bağlaç ve belirteç konumları](https://dergipark.org.tr/tr/download/article-file/1743824#page=15)
+| Bağlaç | Kullanım | Düzey | Örnek |
+|---|---|---|---|
+| örneğin / mesela / söz gelişi | Örnek getirir; sözlükte `örneğin` ve `mesela` `söz gelişi`'ne yönlendirir | örneğin: yazı; mesela: sohbet | Spor yapabilirsin; örneğin yüzme iyi gelir. |
+| nitekim | Önceki iddiayı doğrulayan olay ("gerçekten") | yazı | Nitekim üç ay sonra aynı sorun çıktı. |
+| özellikle / bilhassa | Öne çıkarma | nötr / yazı | Özellikle diz ağrısında egzersiz önemli. |
 
-| Önce | Sonra | Uygun bağlam |
+### 2.10 Vurgu / pekiştirme
+
+| Bağlaç | Kullanım | Örnek |
 |---|---|---|
-| Vaktim yoktu, aramadım çünkü. | Aramadım, vaktim yoktu çünkü. | Diyalogda önce aramama, ardından gerekçesi duyulur. |
-| Planı okudum, birkaç eksik vardı ama. | Planı okudum. Birkaç eksik vardı. | Tutanakta iki tespit açıkça kayda geçer. Bağlamda başka bir çekince yoktur. |
-| Herhâlde yetişiriz. | Yetişiriz herhâlde. | Konuşmada tahmin cümle sonunda duyulur. İki sıra da geçerlidir. |
+| bile, dahi | "Hatta … da"; beklenmedik uç | Çocuk bile anlar. |
+| zaten | Gerekçeyi pekiştirir (sözlükte zarf) | Zaten yarın tatildi. |
+| ise | Karşılaştırma/kontrast ("ben ise") | O gitti; ben ise kaldım. |
+| ki (şüphe/pekiştirme) | Cümle sonunda; ayrı yazılır (Kılavuz) | Biliyorsun ki. |
 
-## 8. Bağlaç denetimi
+## 3. Noktalama ile birlikte kullanım (özet)
 
-**[Varsayılan]** Son okumada önce paragraf başlarına, sonra birbirine yakın bağlaçlara bak. Bir bağlaç sürekli aynı yerde aynı işi yapıyorsa sorun çoğu zaman cümlenin kuruluşundadır. Derlem sayımlarından bağlaç kotası çıkarma. Tartışmacı Türkçe metinleri karşılaştıran bir araştırmada cümle başı belirteçleri ve *-arak* zincirleri YZ örneklerinde öne çıkmıştır. Tek bir metindeki tekrar, yazarı saptamaya yetmez. [Türkçe tartışmacı metin araştırması](https://dergipark.org.tr/en/pub/cankujhss/article/1957142)
-
-- **Paragraf başı.** Her açılışın bağı gerçekten işaretleyip işaretlemediğine bak. Konu önceki cümleden sürüyorsa doğrudan konuya gir.
-- **Yakın tekrar.** Aynı bağlaç aynı ilişkiyi açıkça veriyorsa kalabilir. İkinci geçiş yük taşımıyorsa çıkar. Bir yük taşıyorsa önce ilişkiyi, sonra ifadeyi değerlendir.
-- **İşaretli seçim.** Toplam bütçeyi söz varlığıyla birlikte denetle. Metnin sesi gerektirmiyorsa çekirdek biçime dön. Gerektiriyorsa aynı biçimi art arda kullanma.
-- **Son okuma.** Bağlacın çıkarıldığı ve kaldığı iki sürümü oku. Neden, koşul, atıf veya vurgu kaybolduysa onar. Sonra yazımı ve noktalama görevini denetle.
-
-| Önce | Sonra | Denetim |
+| Durum | Kural | Kaynak |
 |---|---|---|
-| Başvuru açık ama süre kısa. Süre uzayabilir ama henüz karar yok. | Başvuru açık ama süre kısa. Süre uzayabilir ama henüz karar yok. | İki gerçek çekince var. *Ama* her ikisinde de olağan. |
-| Deneme bitti. Ayrıca notları da gönderdik. Ayrıca ekleri de paylaştık. | Deneme bitti. Notları da gönderdik. Ekleri de paylaştık. | Başlangıç tekrarları kalktı. Ekleme vurgusu kaldı. |
-| Rapor kısa. Öte yandan iki tablo içeriyor. | Rapor kısa ve iki tablo içeriyor. | Taslakta tablolar kısalıkla karşıtlık kurmuyorsa iki özellik birlikte söylenebilir. |
+| ve, veya, yahut, ya…ya | Önünde ve ardında virgül konmaz | [resmî] Kılavuz, Virgül, uyarı |
+| Tekrarlı bağlaçlar (hem…hem, ister…ister, gerek…gerek, ne…ne, de…de) | Önünde ve ardında virgül konmaz | [resmî] Kılavuz |
+| Şart eki, -mI (zarf-fiil) ve pekiştirme da/de'den sonra | Virgül konmaz | [resmî] Kılavuz |
+| Sıralı cümleler | Virgülle ayrılır; içinde virgül varsa noktalı virgül | [resmî] Kılavuz |
+| Ara söz / ara cümle (ör. `dolayısıyla`, `yani`, `başka bir deyişle`) | Başına ve sonuna virgül (veya kısa çizgi) | [resmî] Kılavuz |
+| Cümle başı bağlayıcı (Ancak, Ayrıca, Bu nedenle) | Ardından virgül zorunlu değil, tercihe bağlı; tutarlı ol | [çıkarım] Kılavuz'da açık madde yok |
+| ama / fakat / lakin önünde virgül | Ders notları: ama'dan önce virgül; fakat/lakinde zorunlu değil. İkincil bir inceleme ise önünde/ardında virgül kullanılmadığını aktarıyor. Pratikte bağımsız cümleleri ayırırken virgül/noktalı virgül | [bağımsız] çelişkili, uygulama |
+| Eski Kılavuz (2000) | "ancak, ama, lâkin, fakat, çünkü" önünde noktalı virgül önerilmiş; 2005 ve sonrası baskılarda bu kullanım listelenmiyor | [bağımsız] ikincil (arama özeti), tam metin doğrulanmadı |
 
-İçerik kelimelerinin tekrarında `04-soz-varligi-ve-cesitlilik.md`, paragraf kalıbı ve kaynak sadakatinde `08-yz-izleri-ve-olgu-kilidi.md` dosyasına geç.
+## 4. Yazım denetimi (resmî, Yazım Kılavuzu 27. baskı)
+
+| Konu | Kural | Örnek |
+|---|---|---|
+| da / de bağlacı | Ayrı yazılır; ünlü uyumuna uyar; `ta/te` olmaz; kesmeyle ayrılmaz | Ayşe de geldi (Ayşe'de değil) |
+| bulunma eki -da/-de/-ta/-te | Bitişik; sert ünsüzden sonra `ta/te` | yolda, ayakta, işte |
+| ya da | Ayrı | |
+| ki bağlacı | Ayrı yazılır: bilmem ki, demek ki, kaldı ki, yeter ki | |
+| ki, bitişik kalıplar | belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki | |
+| mı/mi/mu/mü | Ayrı yazılır; sonraki ekler bitişik | Geldin mi? Gelecek misin? |
+| ile | Ayrı veya bitişik: `çiçekle, çevreyle`; ünlü sonrası araya `y` | |
+| ek-fiil (ise, idi, imiş) | Ayrı veya bitişik yazılabilir (`evse`, `yorgundu`) | |
+| Özel ad başlıklarında | ve, ile, ya, veya, yahut, ki, da, de ve soru eki küçük harfle | Suç ve Ceza |
+
+## 5. Yaygın hata ve yanlış kullanım uyarıları
+
+| Hata | Açıklama | Örnek |
+|---|---|---|
+| Her cümleyi ve/ama/çünkü ile bağlamak | Tek kalıp bağlı cümle yığılması (yapay Türkçe) | Sıralı cümle, zarf-fiil, ki'li yapı ile çeşitle |
+| `ama fakat` ardışık | İki karşıtlık bağlacını üst üste koymak gereksiz yineleme | Yalnız biri |
+| `çünkü … bu yüzden` aynı cümlede | Hem neden hem sonuç bağlacı çelişir | Biri yeter |
+| `hem … ve` | Eşleme yanlış: `hem … hem (de)` | Hem çalıştı hem de dinlendi. |
+| `ne … ne de` + olumsuz fiil | Olumsuzluk bağlaçtan gelir, fiil olumlu çekimlenir | Ne yedi ne içti. |
+| `ya … veya` karışımı | Tekrarlı `ya…ya` ve tek `veya` ayrı kullanılır | |
+| `de/da` kesmeyle yazmak | Yanlış | Ayşe de geldi |
+| `ta/te` biçimi bağlaçta | Yanlış | Gidip de gelmemek |
+| `yinede`, `ya da`yı bitişik yazmak | `yine de`, `ya da` ayrı | |
+| `ancak` karışıklığı | "Yalnızca" (zarf) ile "ama" (bağlaç) anlamını karıştırmak | Ancak yarın gelebilir (yalnızca) / Ancak, kabul etmedi (karşıtlık) |
+| Cümle başı `ve` | Kılavuz yasaklamıyor; gelenekte seyrek, bilinçli edebî vurgu dışında tercih edilmez | [çıkarım] |
+| `Sonuç olarak`, `Bunun yanı sıra`, `Ayrıca`, `Dolayısıyla` yığılması | Üslup yorgunluğu | Çeşitle veya kaldır |
+| Soru işaretiyle biten `mı` cümlesi | `Hava karardı mı eve gideriz` zarf-fiil görevinde soru işareti konmaz | [resmî] |
+
+## 6. Hızlı seçim tablosu (Türkçeleştirme için)
+
+| İhtiyaç | Tercih | Alternatif (ton) |
+|---|---|---|
+| Hafif karşıtlık | ama | fakat, yine de |
+| Resmî karşıtlık | ancak | buna karşılık, bununla birlikte, öte yandan |
+| Beklenen/gerçek çelişkisi | oysa | hâlbuki, ne var ki |
+| Gerekçe | çünkü | zira, -dığı için, madem |
+| Sonuç | bu yüzden | bu nedenle, dolayısıyla, böylece |
+| Ek bilgi | ayrıca | üstelik, hatta, dahası |
+| Örnek | örneğin | mesela, söz gelişi, nitekim |
+| Özetleme | kısacası | özetle, sonuç olarak |
+| Koşul | eğer / -sA | yeter ki, aksi hâlde |
+
+## 7. Kaynaklar (erişim 2026-12-13)
+
+| # | Kaynak | Etiket | Kullanım |
+|---|---|---|---|
+| 1 | https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html | [resmî] TDK Yazım Kılavuzu (çevrimiçi, "Deneme Sürümü" etiketli) | Virgül, bağlaç uyarıları |
+| 2 | https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html | [resmî] | da/de, ki, mı, ile, ek-fiil yazımı |
+| 3 | https://yazim.tdk.gov.tr/content/05-buyuk-harflerin-kullanildigi-yerler.html | [resmî] | Özel ad başlığında ve, ile, da küçük harf |
+| 4 | https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/ (13 Şubat 2019) ve .../baglac-olan-kinin-yazilisi/ | [resmî] | da/de, ki |
+| 5 | https://sozluk.gov.tr/gts?ara=<sözcük> (Türkçe Sözlük) | [resmî] | Sözcük türü ve yönlendirmeler |
+| 6 | Ankara Üniversitesi açık ders, TUR237 Sözcük Türleri 12. Hafta: Bağlaçlar (https://acikders.ankara.edu.tr/mod/resource/view.php?id=88502) | [bağımsız] ders notu | Korkmaz/Ergin sınıflaması, yapı |
+| 7 | Deniz ve Demir (2019), Millî Eğitim, Özel Sayı, işlevlerine göre bağlaçlar derlemesi (https://dergipark.org.tr/en/download/article-file/931223) | [bağımsız] akademik | İşlev listesi (açıklama, sonuç, pekiştirme, ekleme, olasılık, zıtlık, sebep, seçme, şart, üsteleme, zaman-sıralama en sık) |
+| 8 | https://tr.wikipedia.org/wiki/Bağlaç | [bağımsız] ansiklopedi | Yapıya göre sınıflama |
+| 9 | Arama özetleri (dergipark makaleleri, hurriyet ders notları) | [bağımsız] ikincil | ama/fakat virgül tartışması; 2000 baskısı noktalı virgül |
+
+## 8. Belirsizlikler
+
+- Üslup düzeyi (resmî/günlük) sütunu çıkarımdır; sözlük etiket vermiyor, ders notları sistematik düzey vermiyor.
+- `ama/fakat/lakin` önünde virgül: Kılavuz sessiz, kaynaklar çelişkili; belgedeki öneri uygulamadır.
+- `Ne … ne` ve `ne yazık ki` gibi kalıpların bazıları sözlükte yalnızca öbek madde; Korkmaz'ın tam sınıflama tablosuna ulaşamadım (özet aktarımdan).
+- `yine de, demek ki, sonuç olarak, özetle, daha doğrusu, bunun yanı sıra` TDK Sözlük'te madde olarak bulunamadı; kullanımları dilbilgisi pratiğinden.
+- Cümle başında `ve` için resmî kural bulunamadı.

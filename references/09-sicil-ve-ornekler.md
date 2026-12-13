@@ -27,7 +27,7 @@ Okura ve mecraya uygun bir ses seçerken, resmî belge hazırlarken veya aynı m
 | Seslendirme ve video | Bir kişiye konuşur gibi, baştan seçilen hitapla | Bir nefeste bir düşünce, kısa ve orta cümleler | Çekirdek. Yazı dili kulağa uyarsa. | `-dır` anlam veya vurgu taşıyorsa. `-mektedir` özel sicilde. | Okunmayan kısaltma, zamir belirsizliği, uzun sıfat-fiil dizisi |
 | Sosyal medya | Hesabın yerleşik sesi ve okur ilişkisi | İlk satırda haber veya fikir, devamı kısa | Çekirdek, gerektiğinde yazı dili | `-dır` tanımda olabilir. `-mektedir` genelde ağır gelir. | Tık yemi, dayanağı olmayan sıfat, istenmeyen emoji ve etiket |
 
-Bağlaç bantları sıklık sırasını her türe aynen taşımak için kullanılmaz. *Ama* çekirdek, *fakat* yazı dili bandındadır. Yazılı metinleri karşılaştıran derlem çalışması *fakat*ın daha resmî türlerde öne çıktığını gösterir. İşaretli bant nitel bir editörlük kararıdır. Yalnız sicil ve ses gerektirirse metinde bir ya da iki kullanım yeter. Aynı ögeyi tekrarlama. Bağlaç ve anlam için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md). [Bağlaçların yazılı türlere göre dağılımı](https://benjamins.com/catalog/slcs.164.09zey)
+Bağlaç bantları sıklık sırasını her türe aynen taşımak için kullanılmaz. *Ama* çekirdek, *fakat* yazı dili bandındadır. Yazılı metinleri karşılaştıran derlem çalışması *fakat*ın daha resmî türlerde öne çıktığını gösterir. İşaretli bant nitel bir değerlendirmedir, sayı sınırı yoktur; kelime taşıdığı ses ve nüans için seçilir. Bağlaç ve anlam için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md). [Bağlaçların yazılı türlere göre dağılımı](https://benjamins.com/catalog/slcs.164.09zey)
 
 **[Zanaat]** Seslendirme metnini hedef sürede, gerçek okuma temposuyla dene. Durağı anlam öbeğinden ver. Dinleyicinin ilk seferde kimin ne yaptığını ayırt edip etmediğine bak. Ekranda görünen bilgiyle sesli metnin yükünü birlikte düşün. Ses tek başına kullanılacaksa anlamı ekranda bırakma. Yazılı sayı ile okuma kopyasını gerektiğinde ayır. Ayrıntı için [06-seslendirme-ve-video-metni.md](06-seslendirme-ve-video-metni.md). [Radyo haberi yazım ilkeleri](https://megep.meb.gov.tr/mte_program_modul/moduller_pdf/radyo%20habercili%C4%9Fi.pdf#page=16), [TDK, Sayıların yazılışı](https://yazim.tdk.gov.tr/content/04-sayilarin-yazilisi.html)
 
@@ -208,11 +208,11 @@ Burada salı ve perşembe rakamla verilmiş bir tarihe bağlanmadığı için k�
 
 ### 9. Aşırı zenginleştirilmiş iş mesajı
 
-Aşağıdaki nüans tablosunda işaretli bağlaçlar, aşırı kullanımın nasıl duyulduğunu göstermek için önce sütununda yer alır. Günlük bir iş mesajında bu sicil onları çağırmıyor. Ses gerektirirse işaretli öge bütçesi metin genelinde bir ya da iki kullanım, aynı öge için en çok bir kullanımdır. Bant nitel editörlük kararıdır. [Bağlaç bantlarının dayanağı](03-baglaclar-ve-gecisler.md)
+Sorun *lakin* ya da *zira* kelimesinin kendisi değil: aynı gerekçe iki kez söyleniyor ve rica, mesajın siciline uymayan yapmacık bir kalıba bürünüyor. Bağlaçların anlamı için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md).
 
 | Bant ve bağlam | Önce | Sonra |
 | --- | --- | --- |
-| İşaretli *lakin* ve *zira*, yapmacık rica | Dosyayı gönderecektik, lakin imza tamamlanmadı. Bugün iletemiyoruz, zira imza eksik. İmza tamamlanınca dosyayı iletme nezaketini gösterebilir misiniz? | Dosyayı gönderecektik ama imza eksik olduğu için bugün gönderemiyoruz. İmza tamamlanınca dosyayı gönderir misiniz? |
+| Yinelenen gerekçe, yapmacık rica | Dosyayı gönderecektik, lakin imza tamamlanmadı. Bugün iletemiyoruz, zira imza eksik. İmza tamamlanınca dosyayı iletme nezaketini gösterebilir misiniz? | Dosyayı gönderecektik ama imza eksik olduğu için bugün gönderemiyoruz. İmza tamamlanınca dosyayı gönderir misiniz? |
 
 **Ne değişti?** Aynı gerekçe bir kez söyleniyor. Plan, bugünkü engel ve muhataptan istenen koşullu eylem korunuyor. Dosya kelimesi aynı ögeyi işaret ettiği için tekrar edebiliyor.
 
