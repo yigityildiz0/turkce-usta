@@ -400,6 +400,7 @@ flowchart LR
     P --> R12["12 YZ örüntü kataloğu"]
     P --> R08["08 Çeviri izleri<br/>ve olgu kilidi"]
     P --> R13["13 Dilden bağımsız<br/>ilkeler"]
+    X --> R14["14 E-posta hitap<br/>ve kapanış"]
     V --> R11["11 Cümle türleri"]
     V --> R03["03 Bağlaç envanteri"]
     V --> R02["02 Ekler, kipler,<br/>ses olayları"]
@@ -413,7 +414,7 @@ flowchart LR
 ```
 
 <details>
-<summary><b>13 başvuru dosyası ve hangisinin ne zaman açıldığı</b></summary>
+<summary><b>14 başvuru dosyası ve hangisinin ne zaman açıldığı</b></summary>
 
 | Dosya | Ne zaman |
 |---|---|
@@ -430,6 +431,7 @@ flowchart LR
 | [08-yz-izleri-ve-olgu-kilidi.md](references/08-yz-izleri-ve-olgu-kilidi.md) | Çeviri izleri, yapısal tuzaklar, olgu kilidi, yanlış pozitifler |
 | [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) | Sicil profilleri, resmî yazışma, önce-sonra örnekleri |
 | [13-dil-bagimsiz-ilkeler.md](references/13-dil-bagimsiz-ilkeler.md) | Karar önce yapısı, kısa bildirim biçimi, sade dil sınamaları, okunabilirlik |
+| [14-eposta-hitap-ve-kapanis.md](references/14-eposta-hitap-ve-kapanis.md) | E-posta, mesaj ya da dilekçede alıcıya göre hitap, sicil ve kapanış seçimi |
 
 </details>
 

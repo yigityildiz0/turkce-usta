@@ -1,5 +1,13 @@
 # Değişiklik günlüğü
 
+## 4.3.0 (2026-12-14)
+
+### Eklendi
+- `references/14-eposta-hitap-ve-kapanis.md`: alıcıya göre hitap, sicil ve kapanış seçimi. Alıcı sınıflama soruları, karar tablosu (arkadaş, samimi ve resmî hoca, idari birim, devlet dairesi ve dilekçe, yurt dışı akademisyen, DM), kapanış formülleri ve nüansları (Saygılarımla, Arz ederim, Rica ederim, Bilgilerinize sunarım, İyi dileklerimle, Sevgiler), hitap ve imza kuralları. Resmî kapanış hiyerarşisi Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'in ikincil özetlerine dayanır; madde numaraları teyit edilmedi.
+
+### Değişti
+- `SKILL.md` taslak adımı, e-posta, mesaj ya da dilekçede önce bu tabloyu açar.
+
 ## 4.2.0 (2026-12-14)
 
 ### Eklendi

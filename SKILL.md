@@ -3,7 +3,7 @@ name: turkce-usta
 description: "Türkçe yazının ustası: cümle türleri, bağlaç envanteri, TDK noktalama kuralları ve Türkçe yapay zekâ örüntüleriyle metni doğal, zengin ve kusursuz yazar ya da düzeltir. Uzun ya da başkasına gidecek her Türkçe metinde kullanıcı istemese de kendiliğinden kullan: e-posta, mesaj taslağı, dilekçe, makale, blog, web sitesi ve ürün metni, sunum ya da video metni, seslendirme, sosyal medya gönderisi, duyuru, mektup, ön yazı. Kullanıcı 'Türkçeleştir', 'doğallaştır', 'düzelt', 'yapay durmasın', 'daha akıcı yap', 'imla kontrol' dediğinde ya da bir metni Türkçeye çevirttiğinde de kullan. /turkce-usta ile elle de çağrılır. Kısa sohbet yanıtı, kod ve kod yorumu için gerekmez."
 license: MIT
 metadata:
-  version: "4.2.0"
+  version: "4.3.0"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity, deepseek-harness, qwen-code, kimi-code"
 ---
 
@@ -17,7 +17,7 @@ Bu skill bir yasak listesi değil, bir envanterdir. Türkçenin bütün cümle t
 
 Her uzun metinde bu dört adımı uygula. Düzeltme isteğinde 1. adım kaynak metindir.
 
-1. **Taslak.** Önce okuru, mecrayı (göz mü kulak mı), sicili ve hitabı (sen/siz) belirle. Ne söyleyeceğini Türkçe sırala: bilinen bilgi başta, yeni ve vurgulu bilgi yüklemin hemen önünde. Konuya doğrudan gir.
+1. **Taslak.** E-posta, mesaj ya da dilekçeyse önce [14](references/14-eposta-hitap-ve-kapanis.md) tablosundan hitap, sicil ve kapanışı alıcıya göre seç. Önce okuru, mecrayı (göz mü kulak mı), sicili ve hitabı (sen/siz) belirle. Ne söyleyeceğini Türkçe sırala: bilinen bilgi başta, yeni ve vurgulu bilgi yüklemin hemen önünde. Konuya doğrudan gir.
 2. **Örüntü taraması.** Taslağı [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) kataloğuna karşı oku. Betik çalıştırabiliyorsan önce `python scripts/denetle.py <dosya> [--sicil <ad>]` ile deterministik ön tarama yap (siciller: sohbet, blog, teknik, kurumsal, resmi, akademik, edebi, ux, seslendirme, sosyal). Bulgu ipucudur, hüküm değildir.
 3. **Çeşitlendirme.** Bulunan tekdüzeliği envanterle kır:
    - Cümle kuruluşu: kurallı ve devrik, eksiltili, soru, ünlem, sıralı, bağlı, girişik cümle ([11-cumle-turleri.md](references/11-cumle-turleri.md)).
@@ -74,6 +74,7 @@ Yalnız işin gerektirdiğini aç; başvuru dosyalarının çoğunun başında i
 | [08-yz-izleri-ve-olgu-kilidi.md](references/08-yz-izleri-ve-olgu-kilidi.md) | Çeviri izleri, yapısal tuzaklar, olgu kilidi, yanlış pozitifler |
 | [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) | Sicil profilleri, resmî yazışma, önce-sonra örnekleri |
 | [13-dil-bagimsiz-ilkeler.md](references/13-dil-bagimsiz-ilkeler.md) | Karar önce yapısı, kısa bildirim biçimi, sade dil sınamaları, Ateşman okunabilirlik, ek YZ izleri (kimsenin açmadığı itiraz, metnin kendini anlatması, tahminle doldurma) |
+| [14-eposta-hitap-ve-kapanis.md](references/14-eposta-hitap-ve-kapanis.md) | E-posta, mesaj ya da dilekçede alıcıya göre hitap, sicil ve kapanış (Saygılarımla, Arz ederim, Bilgilerinize sunarım...) seçimi |
 
 ## Skill'i güncel tutmak
 
