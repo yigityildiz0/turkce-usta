@@ -1,32 +1,46 @@
-# Changelog
+# Değişiklik günlüğü
+
+## 4.2.0 (2026-12-14)
+
+### Eklendi
+- `KURULUM.md`: yapay zekâ ajanına verilen kurulum talimatı. Kullanıcı depo bağlantısını ajana verip "kur" dediğinde ajan platformu belirler, paketi indirir, SHA-256 özetini doğrular ve doğru klasöre açar.
+- `scripts/paket_uret.py`: iki paket ve özet dosyası üretir. `turkce-usta.zip` komut satırı ajanları içindir. `turkce-usta-web.zip` claude.ai, ChatGPT ve Gemini (web) içindir; tek farkı `SKILL.md` açıklamasının 163 karaktere kısaltılmasıdır. Özetler `SHA256SUMS.txt` dosyasındadır.
+- `docs/deney/`: yapay zekâ ajanlarıyla yapılan "skill kapalı ve açık" deneyinin görevleri, ham çıktıları, ölçüm betiği ve sonuç tablosu.
+
+### Değişti
+- `README.md` baştan, yalnız Türkçe yazıldı: kısa bir bakış ve şema, yönlendirme tablosu, platform platform kurulum (claude.ai, ChatGPT, Gemini web ve komut satırı ajanları), yapay zekâya kurdurma istemi, çalışma mantığı, gerçek `denetle.py` çıktıları ve sorun giderme. İngilizce sürüm ve `README.tr.md` kaldırıldı.
+- `SKILL.md` içindeki `compatibility` alanı DeepSeek Harness, Qwen Code ve Kimi Code'u da kapsar. Bu üç araç belgeye göre destekleniyor, burada denenmedi.
+
+### Kaldırıldı
+- `docs/once-sonra.png` (kavram resmi). Yerini gerçek çalıştırma çıktıları aldı.
 
 ## 4.1.1 (2026-12-13)
 
-- Kalan yönlendirici ifadeler gözlem diline çevrildi: sicil tablosunda "Kaçınılacaklar" yerine "Bu sicilde metni bozan (gözlem)"; cümle başı *ve* ve ünlem cümlesi notları yasak değil kullanım gözlemi.
+- Kalan yönlendirici ifadeler gözlem diline çevrildi. Sicil tablosunda "Kaçınılacaklar" yerine "Bu sicilde metni bozan (gözlem)" yazıyor. Cümle başı *ve* ile ünlem cümlesi notları yasak değil, kullanım gözlemidir.
 
 ## 4.1.0 (2026-12-13)
 
-### Added
-- `references/13-dil-bagimsiz-ilkeler.md`: language-independent writing principles that also hold in Turkish: decision-first (BLUF) structure, short announcement format, one-read clarity checks with the Ateşman (1997) readability formula as a hint, extra AI tells (answering objections nobody raised, the text describing itself, filling gaps with guesses, hedge stacks), and method tweaks (re-scan after fixing, keep voice-carrying detail).
+### Eklendi
+- `references/13-dil-bagimsiz-ilkeler.md`: Türkçede de geçerli, dilden bağımsız yazı ilkeleri. Karar önce gelen yapı, kısa bildirim biçimi, tek okumada anlaşılırlık denetimi (ipucu olarak Ateşman 1997 okunabilirlik formülü), ek yapay zekâ izleri (kimsenin açmadığı itirazı yanıtlamak, metnin kendini anlatması, boşluğu tahminle doldurmak, kaçamak ifade yığını) ve yöntem ayarları (düzeltmeden sonra yeniden tarama, sesi taşıyan ayrıntıyı koruma).
 
 ## 4.0.0 (2026-12-13)
 
-### Changed
-- Approach is now "material, not restrictions": every connector, including rare ones (*lakin*, *zira*, *hâlbuki*), is allowed; the marked-word budget is removed from `SKILL.md` and references 02, 04, 07, 08, 09.
-- `SKILL.md` rewritten as a short four-step flow: draft, pattern scan, diversify, punctuation and TDK. Three invariants: TDK grammar and spelling, fact lock, the user's instructions and voice.
-- The skill now activates on its own for long or outgoing Turkish text (`disable-model-invocation` removed); `/turkce-usta` still works.
-- `references/03-baglaclar-ve-gecisler.md` rewritten as a connector inventory grouped by relation, with nuance and punctuation.
-- `scripts/denetle.py`: `işaretli-bütçe` and `işaretli-tekrar` removed; `geçiş-tekrarı` now covers common and rare connectors alike and reports only near repetition of the same connector.
+### Değişti
+- Yaklaşım "kısıt değil malzeme" oldu. *Lakin*, *zira*, *hâlbuki* dâhil her bağlayıcı serbesttir. İşaretli kelime bütçesi `SKILL.md` ile 02, 04, 07, 08 ve 09 numaralı başvuru dosyalarından çıkarıldı.
+- `SKILL.md` dört adımlı kısa bir akış olarak yeniden yazıldı: taslak, örüntü taraması, çeşitlendirme, noktalama ve TDK. Değişmez üç kural: TDK dil bilgisi ve yazımı, olgu kilidi, kullanıcının talimatı ve sesi.
+- Skill artık uzun ya da başkasına gidecek Türkçe metinde kendiliğinden devreye girer (`disable-model-invocation` kaldırıldı). `/turkce-usta` ile elle çağırma sürüyor.
+- `references/03-baglaclar-ve-gecisler.md`, ilişkiye göre gruplanmış, nüans ve noktalama notlu bir bağlayıcı envanteri olarak yeniden yazıldı.
+- `scripts/denetle.py`: `işaretli-bütçe` ve `işaretli-tekrar` kaldırıldı. `geçiş-tekrarı` artık yaygın ve seyrek bağlayıcıyı aynı biçimde ele alır, yalnız aynı bağlayıcının yakın tekrarını bildirir.
 
-### Added
-- `references/10-noktalama.md` (TDK punctuation), `references/11-cumle-turleri.md` (sentence types), `references/12-yz-oruntuleri.md` (living catalogue of Turkish AI patterns with evidence labels and an update method).
-- `scripts/denetle.py`: new stock-phrase patterns (*bu bağlamda*, *söz konusu*, *rol oynamak*, *önem taşımak*, *etkili bir şekilde* and others), new closing patterns (*sonuç olarak*, *özetle*), and a uniform sentence length check (`tekdüze-boy`).
-- English `README.md`, Turkish `README.tr.md`, Mermaid diagrams for the flow, the reference map and the update loop.
-- Tests for the v4 checker behaviour in `testler/denetle_test.py`.
+### Eklendi
+- `references/10-noktalama.md` (TDK noktalaması), `references/11-cumle-turleri.md` (cümle türleri), `references/12-yz-oruntuleri.md` (kanıt etiketli ve güncelleme yöntemli, yaşayan Türkçe yapay zekâ örüntüleri kataloğu).
+- `scripts/denetle.py`: yeni kalıp örüntüleri (*bu bağlamda*, *söz konusu*, *rol oynamak*, *önem taşımak*, *etkili bir şekilde* ve başkaları), yeni kapanış örüntüleri (*sonuç olarak*, *özetle*) ve tek tip cümle boyu denetimi (`tekdüze-boy`).
+- Akış, başvuru haritası ve güncelleme döngüsü için Mermaid şemaları.
+- `testler/denetle_test.py` içine v4 denetim davranışının testleri.
 
-### Moved
-- v2.2.0 evaluation data from `testler/*.json` to `docs/v3-degerlendirme-arsivi/`.
+### Taşındı
+- v2.2.0 değerlendirme verisi `testler/*.json` klasöründen `docs/v3-degerlendirme-arsivi/` klasörüne.
 
 ## 3.0.0 (2026-12-01)
 
-- Redesign: connector frequency bands with a budget for marked words, new references for vocabulary (04) and voice-over (06), accuracy review against TDK sources, new `denetle.py` checks.
+- Yeniden tasarım: bağlayıcı sıklık bantları ve işaretli kelimeler için bütçe, söz varlığı (04) ve seslendirme (06) için yeni başvuru dosyaları, TDK kaynaklarına karşı doğruluk gözden geçirmesi, yeni `denetle.py` denetimleri.

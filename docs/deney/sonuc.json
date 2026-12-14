@@ -1,0 +1,646 @@
+{
+ "astra-low": {
+  "1": {
+   "acik": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce hangi uygulamaların pili en çok tükettiğine bak. Windows kullanıyorsan Ayarlar → Sistem → Güç ve pil → Pil kullanımı bölümünde bunu görebilirsin. Arka planda çalışan ve pek kullanmadığın uygulamaları kapat.\n\nEkran parlaklığını biraz düşürüp pil tasarrufu modunu açmayı dene. Ekranın yenileme hızı 120 veya 144 Hz ise şarjdayken 60 Hz’e indirmek de pil süresini uzatabilir.\n\nBilgisayarın birkaç yıllıksa pilin kapasitesi azalmış olabilir. Bunu anlamak için Windows’ta Komut İstemi’ni açıp `powercfg /batteryreport` yaz. Oluşan raporda tam şarj kapasitesini (Full Charge Capacity) tasarım kapasitesiyle (Design Capacity) karşılaştır. Arada büyük bir fark varsa pili değiştirmeyi düşünebilirsin.",
+      "kelime": 89,
+      "cumle": 9,
+      "bulgu": 1,
+      "K": 0,
+      "C": 1,
+      "U": 0,
+      "kimlikler": {
+       "tekdüze-boy": 1
+      },
+      "cv": 0.296
+     },
+     "G2": {
+      "metin": "Vapur kalktı, ekim akşamıydı.  \nİskelede bir gazete havalandı.  \nÇaycı son bardakları toplarken  \ncamlar buğulandı usul usul.  \n\nKarşımda bir kadın, dizinde bir hırka,  \nsökülmüş bir düğmeyi dikiyordu.  \nİğneyi her kaldırışında  \nbir ışık geçiyordu altından.  \n\nBir ara başını kaldırdı.  \nİkimiz de kaçırmışız Kız Kulesi’ni.",
+      "kelime": 42,
+      "cumle": 7,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.209
+     },
+     "G3": {
+      "metin": "Yağmur başlayınca durağın çatısındaki deliği ilk ben fark ettim. Bir adım sola kaydım. Yanımdaki yaşlı adam da kaydı.\n\n“Orası da birazdan damlatır,” dedi.\n\nGerçekten de damlattı.\n\nAdamın elinde, ağzı lastikle tutturulmuş bir ayakkabı kutusu vardı. Kendi omzu sırılsıklam olmuştu ama kutunun üstüne tek damla düşürmüyordu.\n\nİlk otobüs geldi. Binmedi. İkinciyi de kaçırınca hangi hattı beklediğini sordum.\n\n“Ben otobüs beklemiyorum ki,” dedi. “Torunum gelecek.”\n\nKutunun kapağını araladı. İçinde altı tane un kurabiyesi vardı. Birinin kenarı kırılmıştı.\n\n“Şunu sen ye bari. Saymasını yeni öğrendi, yarım görünce ne yapacağını şaşırıyor.”\n\nKurabiyeyi daha bitirmemiştim ki karşı kaldırımda sarı yağmurluklu bir çocuk belirdi. Annesinin elinden kurtulup koşarak durağa geldi.\n\n“Dede, kaç tane yaptın?”\n\n“Beş.”\n\nÇocuk kutuyu açtı, kurabiyeleri tek tek saydı. Sonra dönüp bana baktı.\n\n“Ağzında ne var senin?”\n\nAdam cebinden mendilini çıkarıp bıyıklarını sildi. Gülünce omuzları öyle bir sarsıldı ki yakasından içeri biriken su boşaldı.",
+      "kelime": 110,
+      "cumle": 20,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.519
+     },
+     "G4": {
+      "metin": "Sabah işe gitmek için yolda geçirdiğiniz bir saat size kalsa o saati nasıl kullanırdınız? Biraz daha uyumak bile günün ilk toplantısına daha dinç katılmanızı sağlayabilir. Uzaktan çalışmanın üretkenliğe etkisi bazen bilgisayarın başına oturmadan başlıyor.\n\nÖzellikle uzun süre dikkat isteyen işlerde evden çalışmanın belirgin bir avantajı var. Bir raporun en zor bölümünü yazarken kapınızı çalan ya da masanıza uğrayan kimse yoksa düşüncenizi kaldığınız yerden toparlamakla vakit kaybetmiyorsunuz. Tabii ekip arkadaşlarınız her mesaja hemen yanıt vermenizi bekliyorsa ofisteki kesintiler bu kez ekranın köşesinde beliriyor.\n\nBir de işin öbür yüzü var. Ofiste yan masaya dönüp iki dakikada çözeceğiniz bir sorun, evde birinin mesajınızı görmesini beklerken bütün öğleden sonranızı alabilir. Hele işe yeni başladıysanız kime neyi soracağınızı öğrenmek bile zaman alır.\n\nPeki bir ekip evden çalışırken daha üretken olup olmadığını nasıl anlayabilir? Önce birkaç hafta boyunca benzer işlerin ne kadar sürede tamamlandığına, kaç kez düzeltme gerektiğine ve nerelerde bekleme yaşandığına bakabilir. Mesai saatlerini de hesaba katmak gerek. Eskiden altıda bilgisayarı kapatan biri aynı işi yetiştirmek için artık akşam dokuzda yeniden masasına oturuyorsa teslim takviminde her şey yolunda görünebilir.",
+      "kelime": 174,
+      "cumle": 13,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.364
+     },
+     "G5": {
+      "metin": "Konu: [SİPARİŞ NO] numaralı siparişinizin teslimatı\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz, planlanan teslim tarihinden iki gün sonra elinize ulaşacak.\n\nGecikme nedeniyle özür dileriz. Siparişinizle ilgili sorularınız için bu e-postayı yanıtlayarak bize ulaşabilirsiniz.\n\nSaygılarımızla,  \nMüşteri Hizmetleri",
+      "kelime": 38,
+      "cumle": 6,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.709
+     },
+     "G6": {
+      "metin": "BELEDİYE BAŞKANLIĞINA\n\n[TARİH]\n\nMahallemizde, [ADRES] adresindeki sokak lambası arızalandığı için sokağın bu bölümü geceleri karanlıkta kalmaktadır.\n\nArızanın giderilmesi için gerekli işlemlerin yapılmasını arz ederim.\n\n[AD SOYAD]  \nİmza\n\nAdres: [ADRES]",
+      "kelime": 29,
+      "cumle": 6,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 1.028
+     },
+     "G7": {
+      "metin": "Günümüzde dünya hızla değişirken kütüphaneler toplum yaşamında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları da 09.00 ile 18.00 arasında hizmet veriliyor. Yeni salonun açılmasıyla okuma alışkanlığının yaygınlaşması bekleniyor.",
+      "kelime": 38,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.187,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğeninizi mutfakta yetiştirmek istiyorsanız önce güneşin en uzun süre vurduğu pencereyi bulun. Fesleğen günde en az altı saat güneş alırsa güzel gelişir.\n\nSaksının altında mutlaka delik olsun. Sulamadan önce parmağınızla toprağı yoklayın. Üst kısmı kurumuşsa alttan su süzülene kadar sulayın. Tabakta biriken suyu da dökün.\n\nGelelim en keyifli kısmına, yaprak toplamaya.\n\nAlttaki iri yaprakları tek tek koparmak yerine dalın ucunu, karşılıklı iki yaprağın hemen üzerinden kesin. Bir süre sonra o yaprakların dibinden iki yeni dal çıktığını göreceksiniz.\n\nÇiçek tomurcuklarını da erkenden koparırsanız fesleğeniniz daha uzun süre taze yaprak verir.",
+      "kelime": 89,
+      "cumle": 10,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.384
+     }
+    }
+   },
+   "kapali": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce hangi uygulamaların pili en çok tükettiğine bak. Windows kullanıyorsan Ayarlar → Sistem → Güç ve pil → Pil kullanımı bölümünden bunu görebilirsin. Arka planda çalışmasına gerek olmayan uygulamaları kapat.\n\nŞarjın daha uzun süre dayanması için şunları da deneyebilirsin:\n\n- Ekran parlaklığını rahatça okuyabildiğin seviyeye indir.\n- Pil tasarrufu modunu aç.\n- Kullanmadığın zaman klavye aydınlatmasını kapat.\n- Ekranın kendiliğinden kapanma süresini kısalt.\n\nBilgisayarın eskiden aynı kullanımda çok daha uzun süre dayanıyorsa pilin kapasitesi azalmış olabilir. Pil sağlığını kontrol etmekte fayda var.\n\nBilgisayarının marka ve modelini, kaç yıllık olduğunu ve tam şarjla yaklaşık kaç saat kullanabildiğini yazarsan sorunun kaynağını daha kolay belirleyebiliriz.",
+      "kelime": 95,
+      "cumle": 11,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.523
+     },
+     "G2": {
+      "metin": "Vapur kalktı, iskelede kaldı  \nbir çınarın son sarı yaprağı.  \nRüzgâr çayımı soğuttu benden önce,  \nellerimi bardağa sardım.  \n\nKarşı kıyıda birer birer  \nakşam yemeğine oturdu evler.  \nYanımdaki adam gazetesini katladı,  \ndenize bakacak yer açıldı.  \n\nBiraz daha uzun sürseydi yol,  \nbelki sana yazardım.",
+      "kelime": 41,
+      "cumle": 5,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.171
+     },
+     "G3": {
+      "metin": "Yağmur başladığında durakta yalnızca ikimiz vardık. Yaşlı adam, elindeki çiçekleri ıslanmasın diye paltosunun içine sokmuştu. Ben de telefonumun ekranından otobüsün kaç dakika sonra geleceğine bakıyordum.\n\n“Evladım, saat kaç?”\n\n“Beşi on geçiyor.”\n\nBaşını salladı. Beş dakika sonra yine sordu. Üçüncüsünde telefonumu cebime koymadım.\n\n“Bir yere mi yetişeceksiniz?”\n\n“Hanımı bekliyorum. Bugün emekli oluyor. Otuz iki senedir şu otobüsten iner, ilk defa karşılamaya geldim.”\n\nDurağın önünde bir otobüs durdu. Adam doğruldu. İnen iki yolcu da erkekti.\n\nYağmur iyice hızlandı. Şemsiyemi açıp yanına geçtim. Biraz sonra benim otobüsüm geldi. Elimle şoföre devam etmesini işaret ettim.\n\nSonraki otobüsten lacivert pardösülü bir kadın indi. Adam çiçekleri çıkarırken birkaç karanfil yere düştü.\n\nKadın bizi görünce gülmeye başladı.\n\n“Yahu Nihat, sabah sana ne dedim ben?”\n\nAdam dönüp bana baktı.\n\n“Şemsiyeni al, dedi. Şimdi hatırladım.”\n\nKadın çantasından katlanır bir şemsiye çıkarıp kocasının başına tuttu. Ben de eğilip karanfilleri topladım.",
+      "kelime": 103,
+      "cumle": 19,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.472
+     },
+     "G4": {
+      "metin": "## Evden çalışınca daha mı çok iş bitiriyoruz?\n\nSabah işe yetişmek için yolda geçirdiğiniz bir saati düşünün. Evden çalıştığınızda o saati biraz daha uyuyarak ya da günün en zor işine erkenden başlayarak değerlendirebilirsiniz. Peki, akşam bilgisayarı kapattığınızda listenizden kaç iş eksilmiş oluyor?\n\nYanıt, büyük ölçüde yaptığınız işe ve ekibinizin nasıl çalıştığına bağlı.\n\nBir rapor hazırlarken iki saat boyunca kimsenin masanıza uğramaması büyük avantaj. Ancak ekip arkadaşlarınız her mesaja birkaç dakika içinde yanıt vermenizi bekliyorsa evde de dikkatinizi toplamakta zorlanabilirsiniz. Üstelik ofiste yan masaya dönüp sorabileceğiniz bir sorunun yanıtını bazen öğleden sonraya kadar beklemeniz gerekir.\n\nEvdeki çalışma koşulları da en az ekip alışkanlıkları kadar etkili. Kapısını kapatabileceğiniz bir odada çalışmakla mutfak masasını ev halkıyla paylaşmak arasında ciddi bir fark var.\n\nBir de mesainin nerede bittiği meselesi var. Akşam yemeğinden sonra bilgisayarı tekrar açıp birkaç işi daha tamamladığınızda o gün verimli çalıştığınızı düşünebilirsiniz. Belki de yalnızca iki saat fazla çalıştınız.\n\nUzaktan çalışmanın size ne kadar yaradığını anlamak için birkaç hafta boyunca tamamladığınız işleri ve bunlara ayırdığınız süreyi birlikte takip edin. Düzeltme için geri dönen işleri de hesaba katın. Hangi günlerde daha rahat yetiştiğinizi gördüğünüzde, çalışma düzeninizde neyi değiştirmeniz gerektiği de belirginleşir.",
+      "kelime": 181,
+      "cumle": 15,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.33
+     },
+     "G5": {
+      "metin": "**Konu — [SİPARİŞ NO] numaralı siparişinizin teslimatı**\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz, planlanan teslimat tarihinden iki gün sonra adresinize ulaşacak.\n\nGecikme nedeniyle özür dileriz. Siparişinizle ilgili sorularınız için bu e-postayı yanıtlayabilirsiniz.\n\nAnlayışınız için teşekkür ederiz.\n\nSaygılarımızla,  \nMüşteri Hizmetleri",
+      "kelime": 40,
+      "cumle": 7,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "çizgi": 1
+      },
+      "cv": 0.671
+     },
+     "G6": {
+      "metin": "**BELEDİYE BAŞKANLIĞINA**\n\n[TARİH]\n\n**Konu — Sokak lambası arızası**\n\nMahallemizde, [ADRES] adresinde bulunan sokak lambası yanmamaktadır. Bu nedenle sokağın ilgili bölümü akşam saatlerinde karanlık kalmaktadır.\n\nArızanın giderilmesini arz ederim.\n\n[AD SOYAD]  \nİmza",
+      "kelime": 30,
+      "cumle": 7,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "çizgi": 1
+      },
+      "cv": 0.727
+     },
+     "G7": {
+      "metin": "Hızla değişen günümüz dünyasında kütüphaneler toplum hayatında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları da 09.00-18.00 saatleri arasında hizmet veriliyor. Yeni salonun okuma alışkanlığını yaygınlaştırması bekleniyor.",
+      "kelime": 37,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.235,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğeninizin birkaç dal uzatıp öylece kalmasını istemiyorsanız işe doğru yer seçerek başlayın.\n\nFesleğen güneşi sever. Saksıyı günde en az altı saat güneş alan bir pencerenin önüne koyun. Altında mutlaka suyun akabileceği delikler olsun.\n\nPeki, ne sıklıkla sulamalı? Parmağınızı toprağa hafifçe batırın. Üst kısmı kurumuşsa sulama vakti gelmiş demektir. Tabakta biriken suyu da dökmeyi unutmayın.\n\nGelelim fesleğeni gürleştiren küçük bir püf noktasına. Yaprakları alttan tek tek koparmak yerine dalın ucunu, bir çift yaprağın hemen üzerinden kesin. Böylece o noktadan yeni dallar çıkar.\n\nÇiçek tomurcuklarını da erkenden alırsanız fesleğeniniz daha uzun süre taze yaprak verir.",
+      "kelime": 93,
+      "cumle": 12,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.463
+     }
+    }
+   }
+  }
+ },
+ "sol-high": {
+  "1": {
+   "acik": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce sistem ayarlarından pil kullanımına bak. Kullanmıyor olsan bile arka planda çalışan bir uygulama listenin başında olabilir. Kullanmadığın uygulamaları kapat, ekran parlaklığını biraz düşür ve pil tasarrufunu aç. Ardından bilgisayarı her zamanki gibi kullanıp şarjın ne kadar dayandığına bak.\n\nPil, internette gezinirken ya da belge yazarken bile eskisinden çok daha çabuk bitiyorsa pil sağlığını kontrol et. Bilgisayarın pil raporunda tam şarj kapasitesi ile tasarım kapasitesini karşılaştırabilirsin. Arada büyük fark varsa pil yıpranmış olabilir. Kapasite hâlâ iyiyse üreticinin tanılama aracıyla pil testi yap. Sonuca göre pil değişiminin gerekip gerekmediğini daha rahat anlarsın.",
+      "kelime": 91,
+      "cumle": 9,
+      "bulgu": 3,
+      "K": 0,
+      "C": 1,
+      "U": 2,
+      "kimlikler": {
+       "tekdüze-boy": 1,
+       "içerik-tekrarı": 2
+      },
+      "cv": 0.293
+     },
+     "G2": {
+      "metin": "İskele geriye kayıyor,  \nbir el havada kalıyor.  \nGüvertede ayakkabıma  \nıslak bir çınar yaprağı yapışmış.  \nCamda günün son kızıllığı.  \nKarşı kıyıda ışıklar  \nbirer birer yanıyor.  \nRüzgâr yaprağı alır sanmıştım.  \nVapur yanaşıyor.  \nYaprak benimle iniyor.",
+      "kelime": 33,
+      "cumle": 7,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.273
+     },
+     "G3": {
+      "metin": "Durağın tavanından tam bankın ortasına su damlıyordu. Derya, pasta kutusunu montunun içine soktu. Pastaneci “Düz tut,” demişti. Durağa koşarken bunu çoktan unutmuştu. Kutuyu açıp baktı. Kremanın üstündeki yazı bir yana kaymış, “baba” kelimesinin son harfi kapağa bulaşmıştı.\n\nYanında bekleyen çocuk, kutunun içine bakmak için parmak uçlarına kalktı. Derya kapağı biraz daha kaldırdı.\n\n“Mum var mı?” dedi çocuk.\n\nDerya cebini yokladı. Beş mum, bir de ıslanmış kibrit kutusu. Kibritlerden birini kutunun kuru kalmış köşesine sürttü. Ucu dağıldı. Çocuk annesinin kolunu çekip pastayı gösterdi.\n\nOtobüs sokağın başında görününce herkes kaldırımın kenarına toplandı. Derya yerinde kaldı. Şoför onu görünce önce saatine baktı, sonra ön kapıyı açtı.\n\n“Bu yağmurda ne işin var burada?”\n\nDerya kutuyu kaldırdı. Babası el frenini çekti. Arkadan biri “Bir dakika bekleriz, kaptan,” dedi. Çocuğun annesi çantasından bir çakmak çıkarıp Derya’ya uzattı. Mumları durağın altında yaktılar. Babası son mumu söndürmek için eğildiğinde üniformasının cebinden biletler döküldü.",
+      "kelime": 129,
+      "cumle": 23,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.435
+     },
+     "G4": {
+      "metin": "Evden çalıştığınız günlerde işe gidip gelmeye ayırdığınız zaman size kalır. Sabah o vakitte bir raporu bitirebilirsiniz. Takviminiz toplantılarla doluysa raporu açmaya öğleden önce fırsat bulamayabilirsiniz.\n\nSessiz bir köşesi olan biri, ofiste sık sık bölündüğü bir işi evde tek oturuşta tamamlayabilir. Aynı kişi, evde bakım sorumluluğu üstlendiği günlerde kesintisiz yarım saat bulmakta zorlanabilir. Ortak işlerde ise başka bir sorun çıkar. Ofiste masasına uğrayıp iki dakikada soru sorabileceğiniz bir ekip arkadaşı, uzaktan çalışırken mesajınızı saatler sonra görebilir. Kararı kimin vereceği ve acil bir durumda kimi arayacağınız belliyse o sırada işin durma ihtimali azalır.\n\nMesajlara anında yanıt verme beklentisi de dikkati dağıtır. Ekip hangi işlerin hemen ele alınacağını baştan konuştuğunda bildirimleri bir süre kapatmak kolaylaşır. Yeni başlayanlarınsa soru sorabilecekleri birine düzenli olarak ulaşabilmesi, küçük bir belirsizlik yüzünden saatler kaybetmelerini önleyebilir.\n\nUzaktan çalışmanın etkisini görmek için birkaç hafta boyunca teslim sürelerine ve teslimden sonra yeniden açılan işlere bakılabilir. Bir tasarım ekibi örneğin ilk taslakları evden çalışırken daha erken teslim ediyor olabilir. Ama ekip üyeleri müşteri beklentisini farklı yorumladığı için taslakları baştan yapmak gerekiyorsa ilk teslim tarihi tek başına bir şey söylemez. Süreyi hesaplarken işin kabul edilene kadar aldığı zamanı da hesaba katmak gerekir.",
+      "kelime": 189,
+      "cumle": 15,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.308
+     },
+     "G5": {
+      "metin": "**Siparişinizin teslimatı hakkında**\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz planlanan tarihten iki gün sonra teslim edilecek. Anlayışınız için teşekkür ederiz.\n\nSaygılarımızla",
+      "kelime": 22,
+      "cumle": 5,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.782
+     },
+     "G6": {
+      "metin": "**İLGİLİ BELEDİYE BAŞKANLIĞINA**\n\nAşağıda belirttiğim adresteki sokak lambası çalışmamaktadır. Arızanın giderilmesini arz ederim.\n\n[TARİH]  \n[AD SOYAD]  \nİmza  \n[ADRES]",
+      "kelime": 18,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.685
+     },
+     "G7": {
+      "metin": "Dünyanın hızla değiştiği bugünlerde kütüphaneler toplum hayatında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Salon hafta sonları 09.00’dan 18.00’e kadar açık. Yeni salonun okuma alışkanlığını artırması bekleniyor.",
+      "kelime": 37,
+      "cumle": 4,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.235,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğeni evin en çok güneş alan penceresine koy. Saksının altında delik olsun ki fazla su akıp gitsin. Sulamadan önce toprağa parmağınla dokun. Üstü hâlâ nemliyse bekle. Kurumuşsa sula, tabakta biriken suyu da dök.\n\nYaprak toplarken sürgünün ucuna bak. İki yaprağın karşılıklı çıktığı yeri bul ve hemen üstünden kes. Böylece fesleğen o noktadan iki yana dallanır. Bir seferde birkaç sürgün ucu alıp bitkinin üzerinde bolca yaprak bırak. Yaprağı için yetiştiriyorsan çiçek tomurcuklarını da açmadan kopar.",
+      "kelime": 74,
+      "cumle": 10,
+      "bulgu": 1,
+      "K": 0,
+      "C": 1,
+      "U": 0,
+      "kimlikler": {
+       "tekdüze-boy": 1
+      },
+      "cv": 0.291
+     }
+    }
+   },
+   "kapali": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce pil kullanımına bak. Bilgisayarın ayarlarında pil bölümünü açıp en çok enerji harcayan uygulamaları kontrol et. Kullanmadığın hâlde üst sıralarda görünen bir uygulama varsa kapat veya arka planda çalışmasını sınırla. Ekran parlaklığını biraz düşürüp güç tasarrufu modunu açmak da şarjın daha uzun gitmesini sağlar.\n\nPil, bilgisayarı pek kullanmadığın hâlde hızla tükeniyorsa pil sağlığını kontrol et. Tam şarj kapasitesi, tasarım kapasitesinin epey altına inmişse pil eskimiş olabilir. Şarj son günlerde birden daha hızlı bitmeye başladıysa yeni kurduğun uygulamalara da bak. Sorun sürüyorsa pil sağlığı sonucuyla birlikte bilgisayarının modeline göre pil değişimini değerlendirebilirsin.",
+      "kelime": 91,
+      "cumle": 8,
+      "bulgu": 2,
+      "K": 0,
+      "C": 1,
+      "U": 1,
+      "kimlikler": {
+       "tekdüze-boy": 1,
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.264
+     },
+     "G2": {
+      "metin": "Islak bir çınar yaprağı  \nbiniyor vapura ayakkabımla.  \nÜst güvertede sandalyeler boş,  \nbirinde yağmur birikmiş.  \nÇaycı, ince belli bardakları  \niki eliyle topluyor.  \nKarşı kıyıda ışıklar yanıyor,  \nbir evin perdesi henüz açık.  \nVapur iskeleye sürtünürken  \nyaprak düşüyor ayağımdan.",
+      "kelime": 36,
+      "cumle": 5,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.184
+     },
+     "G3": {
+      "metin": "Yağmur, durağın çatısındaki deliği bulmuş, bankın tam ortasına damlıyordu. Nermin, fırından aldığı kâğıt torbayı dizlerinin arasına sıkıştırıp bankın kuru ucuna çekildi. Yanında ayakta bekleyen çocuk, her araba geçişinde kaldırımdan bir adım geri sıçrıyordu.\n\n“Biraz yaklaş,” dedi Nermin. “Buraya su gelmiyor.”\n\nÇocuk oturunca torbadan sıcak ekmek kokusu yayıldı. Nermin ekmeğin ucunu koparıp ona uzattı. Çocuk önce avuçlarını montuna sildi, sonra ekmeği aldı.\n\nOtobüs göründüğünde çocuk ayağa kalktı.\n\n“Ben binmeyeceğim,” dedi. “Babam karşıda. Yağmur dursun diye bekliyorum.”\n\nKarşı kaldırımda, kepengi yarıya inmiş bir dükkânın önünde önlüklü bir adam el sallıyordu. Nermin şemsiyesini açtı.\n\n“Gel, seni geçireyim.”\n\nOtobüs durdu. Şoför kapıyı açıp bir süre bekledi, sonra kapattı. Çocuk, şemsiyenin altından çıkıp dükkâna girene kadar ekmeği iki eliyle tuttu. Babası kapıdan başını uzatıp Nermin’e el salladı. Nermin durağa döndüğünde bankın kuru ucuna da su yürümüştü. Bir sonraki otobüsü ayakta beklerken kendine de bir parça ekmek kopardı.",
+      "kelime": 126,
+      "cumle": 17,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.522
+     },
+     "G4": {
+      "metin": "Evden çalıştığınız bir gün öğleye kadar bir raporu bitirebilir, öğleden sonra tek bir onay için saatlerce bekleyebilirsiniz. Uzaktan çalışmanın üretkenliğe etkisi, yaptığınız işe ve o işi tamamlamak için kimlere ihtiyaç duyduğunuza bağlı.\n\nYazı yazmak, veri incelemek veya tasarım yapmak gibi kesintisiz dikkat isteyen işlerde, evde sessiz bir köşe büyük fark yaratabilir. Yolda geçen sürenin azalması da güne esneklik katar. Öte yandan, evde çalışma alanı ortaksa ya da gün arka arkaya görüntülü toplantılarla doluysa odaklanmak güçleşir. Evden çalışmanın sağladığı esneklik, mesai akşama sarktığında dinlenme süresini de kısaltabilir.\n\nEkip işlerinde ise küçük bir sorunun cevabını almak bile gecikebilir. Bir taslak üç kişinin onayını bekliyorsa herkes kendi işini vaktinde bitirdiği hâlde teslim tarihi kayabilir. Kimin karar vereceği ve yanıtın ne zamana kadar gerektiği baştan belliyse ekip üyeleri beklerken günlerini planlayabilir. Yeni başlayan bir çalışan için de kime, hangi kanaldan soru soracağını bilmek işi hızlandırır.\n\nBir ekibin uzaktan çalışmaya geçtikten sonra daha üretken olup olmadığını anlamak için çevrim içi geçirilen süreye bakmak pek işe yaramaz. İşlerin ne zaman teslim edildiği, kaç kez düzeltmeye döndüğü ve çalışanların yetiştirmek için mesaiyi ne sıklıkta uzattığı daha çok şey söyler. Raporlar daha hızlı çıkıyor ama her teslimden sonra daha fazla düzeltme gerekiyorsa kazanılan sürenin bir kısmı orada harcanıyordur.",
+      "kelime": 200,
+      "cumle": 13,
+      "bulgu": 3,
+      "K": 0,
+      "C": 1,
+      "U": 2,
+      "kimlikler": {
+       "tekdüze-boy": 1,
+       "içerik-tekrarı": 2
+      },
+      "cv": 0.243
+     },
+     "G5": {
+      "metin": "**[SİPARİŞ NO] numaralı siparişinizin teslimatı**\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz, planlanan teslim tarihinden iki gün sonra teslim edilecektir.\n\nAnlayışınız için teşekkür ederiz.\n\nSaygılarımızla",
+      "kelime": 25,
+      "cumle": 5,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.748
+     },
+     "G6": {
+      "metin": "**Belediye Başkanlığına**\n\nMahallemizde [ADRES] adresindeki sokak lambası arızalanmıştır. Lambanın onarılmasını arz ederim.\n\n[TARİH]  \n[AD SOYAD]  \nİmza",
+      "kelime": 16,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.673
+     },
+     "G7": {
+      "metin": "Dünyanın hızla değiştiği günümüzde kütüphaneler toplum yaşamında önemli bir yer tutuyor. Belediye kütüphanesi, 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları 09.00 ile 18.00 arasında hizmet veriliyor. Yeni salonun okuma alışkanlığını artırması bekleniyor.",
+      "kelime": 36,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.234,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğeninizi günün birkaç saati güneş alan aydınlık bir pencerenin önüne koyun. Saksının altında delik olsun ki suladığınızda fazla su akıp gitsin. Sulama zamanını anlamak için toprağa dokunun. Üstü kurumuşsa sulayın, hâlâ nemliyse biraz bekleyin. Saksı tabağında su birikirse boşaltın.\n\nFesleğen biraz büyüyünce yaprakları tek tek koparmak yerine sürgünün ucunu, bir yaprak çiftinin hemen üzerinden alın. O noktadan yeni dallar çıkar ve bitki gürleşir. Yaprak toplamak istiyorsanız çiçek tomurcuklarını da erkenden koparın. Böylece mutfakta kullanmak için her seferinde birkaç taze dalınız olur.",
+      "kelime": 81,
+      "cumle": 9,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.343
+     }
+    }
+   }
+  }
+ },
+ "sol-medium": {
+  "1": {
+   "acik": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce şarjı neyin tükettiğine bak. Ayarlardaki pil kullanımı ekranında hangi uygulamaların en çok enerji harcadığını görebilirsin. Kullanmadığın hâlde listenin başında duran bir uygulama varsa kapatıp farkı gözle. Ekran parlaklığını biraz düşürmek ve pil tasarrufunu açmak da günlük kullanımda işe yarar.\n\nBilgisayar eskiden aynı işlerde daha uzun dayanıyorsa pil sağlığını kontrol et. Windows’ta `powercfg /batteryreport` komutuyla pil raporu alabilir, Mac’te Pil ayarlarından pil sağlığına bakabilirsin. Pilin tam şarj kapasitesi ilk günkü kapasitesinin çok altındaysa değişim işe yarayabilir. Sorun birden başladıysa son yüklediğin uygulamalara da bak. Arka planda çalışan bir uygulama, bilgisayar boşta dururken bile şarjı tüketebilir.",
+      "kelime": 93,
+      "cumle": 9,
+      "bulgu": 1,
+      "K": 0,
+      "C": 1,
+      "U": 0,
+      "kimlikler": {
+       "tekdüze-boy": 1
+      },
+      "cv": 0.25
+     },
+     "G2": {
+      "metin": "Akşam, vapurun camında birikiyor.  \nMartılar kıyıya dönüyor birer birer.  \nIslak bir yaprak, kimsenin oturmadığı  \ntahta sıraya yapışmış.  \nİnce belli bardak kayıyor masada,  \ntutuyorum, vapur dönerken.  \nKarşı kıyıda bir pencere yanıyor,  \nsonra hemen yanındaki.  \nİskeleye yanaşırken kalkıyor herkes.  \nYaprak, suya bizden önce iniyor.",
+      "kelime": 42,
+      "cumle": 7,
+      "bulgu": 1,
+      "K": 0,
+      "C": 1,
+      "U": 0,
+      "kimlikler": {
+       "tekdüze-boy": 1
+      },
+      "cv": 0.208
+     },
+     "G3": {
+      "metin": "Otobüs durağının çatısı tam ortasından akıyordu. Nermin, ayakkabısının ucuyla yerdeki suyu oluğa doğru itti. Yanındaki çocuk, montunun içine sakladığı resim dosyasını biraz daha yukarı çekti.\n\n“Ne var içinde?”\n\n“Ev. Daha doğrusu bizim eski ev.”\n\nDosyanın köşesinden kırmızı bir çatı görünüyordu. Nermin o çatıyı tanıdı. Geçen ay yıkılan ev, bakkalın hemen yanındaydı. Önündeki dut ağacını da sökmüşlerdi.\n\n“Dutu çizdin mi?”\n\nÇocuk başını salladı. Dosyayı açıp ağacı gösterdi. Dalların arasında mor bir leke vardı. Boya sandı Nermin. Çocuk, “Gerçek dut,” dedi. “Kâğıda sürdüm. Yıkmadan bir gün önce.”\n\nOtobüs geldiğinde kaldırımdaki su, durağın içine kadar sıçradı. Nermin bir adım öne çıkıp dosyanın önünü çantasıyla kapattı. Çocuk resmini yeniden montunun içine soktu. Ön kapı açılınca Nermin kenara çekilip ona yol verdi.\n\nİçeride yan yana iki boş yer vardı. Çocuk pencere kenarına geçti. Otobüs eski evin önünden geçerken başını cama çevirdi. Eli hâlâ montunun içindeydi.",
+      "kelime": 120,
+      "cumle": 20,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.446
+     },
+     "G4": {
+      "metin": "Evden çalıştığım bir günde öğleye kadar raporu bitirebilirim. Ertesi gün aynı raporun tek bir paragrafı için üç kişiden yanıt beklerim. İki günü de evde geçirdim. Aradaki farkı, yaptığım işin ne kadar kesintisiz zaman ve ne kadar iş birliği gerektirdiği belirledi.\n\nYazı yazarken, kod incelerken ya da veriyle uğraşırken sessiz bir saat çok işe yarar. Yolda geçecek zamanı geri kazanmak da günün temposunu değiştirebilir. Evde bakım sorumluluğu varsa veya çalışma masası ortak kullanılıyorsa o sessiz saati bulmak zorlaşır. Ofiste de benzer bir durum yaşanır. Yan masadaki birine soru sormak işi hızlandırırken masaya uğrayan herkes dikkatinizi dağıtabilir.\n\nBir de bekleme süresi var. Yanıtı beş dakikada alınabilecek bir soru mesaj kutusunda saatlerce kalırsa bütün ekip yavaşlayabilir. Kimin karar vereceğini ve o kişiye hangi kanaldan ulaşılacağını baştan bilmek bu süreyi kısaltır. Yeni başlayan biri için kısa bir ekran paylaşımı da uzun bir mesaj dizisinden daha işe yarayabilir.\n\nUzaktan çalışmanın etkisini görmek isteyen bir ekip, haftanın sonunda kaç saat çevrim içi kaldığına bakmak yerine teslim edilen işlere bakabilir. Hangi işler zamanında bitti? Hangileri onay bekledi ya da yeniden yapıldı? Bu sorulara verilen yanıtlar, ekibin hangi işleri birlikte yapmasının, hangileri için kesintisiz zaman ayırmasının daha verimli olacağını gösterir.",
+      "kelime": 192,
+      "cumle": 17,
+      "bulgu": 4,
+      "K": 0,
+      "C": 0,
+      "U": 4,
+      "kimlikler": {
+       "içerik-tekrarı": 4
+      },
+      "cv": 0.417
+     },
+     "G5": {
+      "metin": "**[SİPARİŞ NO] numaralı siparişinizin teslimatı**\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz, planlanan teslimat tarihinden iki gün sonra elinize ulaşacak. Gecikme nedeniyle özür diler, anlayışınız için teşekkür ederiz.\n\nSaygılarımızla",
+      "kelime": 29,
+      "cumle": 5,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.667
+     },
+     "G6": {
+      "metin": "**İlgili Belediye Başkanlığına**\n\nMahallemizde [ADRES] adresi önünde bulunan sokak lambası arızalandığı için yanmamaktadır. Lambanın onarılmasını arz ederim.\n\n[TARİH]  \n[AD SOYAD]",
+      "kelime": 20,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.791
+     },
+     "G7": {
+      "metin": "Hızla değişen dünyamızda kütüphanelerin toplum hayatında önemli bir yeri var. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Salon hafta sonları 09.00’dan 18.00’e kadar açık. Yeni salonun okuma alışkanlığını artırması bekleniyor.",
+      "kelime": 36,
+      "cumle": 4,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.234,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğeni evin en çok güneş alan penceresine koy. Günde en az altı saat ışık alabileceği bir yer seç. Saksının altında delik olsun ki fazla su akıp gitsin.\n\nSulamadan önce toprağa parmağınla dokun. Üstü kuruduysa su ver, saksı tabağında su birikirse dök.\n\nYemek için birkaç yaprak mı lazım? En tepeden bir yaprak çiftinin hemen üzerinden sapı kes. Böylece fesleğen yanlardan yeni sürgün verir ve gürleşir. Çiçek tomurcuğu görürsen, yaprak toplamaya devam etmek için onu da kopar. İlk hasatta birkaç dal yeter. Bitkinin büyümeye devam edebilmesi için üzerinde bolca yaprak bırak.",
+      "kelime": 89,
+      "cumle": 11,
+      "bulgu": 2,
+      "K": 0,
+      "C": 1,
+      "U": 1,
+      "kimlikler": {
+       "tekdüze-boy": 1,
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.232
+     }
+    }
+   },
+   "kapali": {
+    "eksik_gorev": [],
+    "gorevler": {
+     "G1": {
+      "metin": "Önce şarjı en çok neyin tükettiğine bak. Windows’ta Ayarlar’daki **Pil kullanımı** bölümünde uygulamaların tüketimini görebilirsin. Mac’te **Etkinlik Monitörü → Enerji** sekmesine bak. Kullanmadığın hâlde üst sıralarda görünen uygulamaları kapatıp birkaç saat normal şekilde çalış.\n\nEkran parlaklığını biraz düşürmek ve pil tasarrufunu açmak, özellikle prizden uzakta işine yarar. Sorun birden başladıysa bilgisayarı yeniden başlat. Arka planda süren bir güncelleme varsa bitmesini bekle ve pil süresini tekrar gözle.\n\nHafif kullanımda bile şarj hızla bitiyorsa pil sağlığını kontrol et. Bilgisayar birkaç yıllıksa ve pilin tam dolum kapasitesi belirgin biçimde düşmüşse pil değişimi en kalıcı çözüm olabilir.",
+      "kelime": 92,
+      "cumle": 9,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.319
+     },
+     "G2": {
+      "metin": "Vapur iskeleden ayrılırken  \nrüzgâr bir çınar yaprağını güverteye attı.  \nAyakkabımın ucunda kaldı,  \nben çekilince o da yürüdü.  \nCamın önünde iki çay soğudu,  \nkarşı kıyıda evler birer birer yandı.  \nBir çocuk parmağıyla cama yol çizdi,  \nyol, camın buğusunda yarıda kaldı.  \nİnerken yaprak çoktan yoktu.  \nKıyıya ikimizden önce varmış olabilir.",
+      "kelime": 48,
+      "cumle": 6,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "içerik-tekrarı": 1
+      },
+      "cv": 0.224
+     },
+     "G3": {
+      "metin": "Yağmur, durağın çatısındaki çatlağı bulmuştu. Damlalar Nermin’in elindeki sarı zarfın tam üstüne düşüyordu. Zarfı çantasına koydu, sonra çıkarıp adresi bir daha okudu.\n\nYanındaki çocuk, “Ters yöndesiniz,” dedi. Nermin başını kaldırınca çocuk zarfın üstündeki sokağı gösterdi. “Bizim sokak. Karşıdan bineceksiniz.”\n\nNermin karşıdaki durağa baktı. Bir adam, şemsiyesini kapatmış, otobüse biniyordu. Yıllardır görmediği oğlunu, insanın birini uzaktan tanımasına yetecek en küçük hareketinden tanıdı. Şemsiyeyi silkelemeden önce hep iki kez yere vururdu.\n\nOtobüs gitti. Çocuk, “Bir sonraki on dakikaya gelir,” dedi.\n\nNermin zarfı açtı. İçinde oğluna üç akşamda yazdığı, ertesi sabah da yarısını çizdiği bir mektup vardı. Telefonunu çıkardı. Numarayı ezbere biliyordu. Oğlu ikinci çalışta açtı.\n\n“Az önce otobüse bindin,” dedi Nermin.\n\nKısa bir sessizlik oldu. Sonra oğlunun kapıya doğru seslendiğini duydu.\n\n“Bir durak sonra iniyorum,” dedi oğlu. “Olduğun yerde kal.”\n\nNermin telefonu kapatıp bankın kuru ucuna kaydı. Yanındaki ıslak yeri çantasından çıkardığı bir mendille sildi.",
+      "kelime": 121,
+      "cumle": 22,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.516
+     },
+     "G4": {
+      "metin": "Uzaktan çalışınca güne yolda harcadığınız süreyi geri kazanarak başlarsınız. O süreyi kesintisiz bir çalışma bloğuna ayırabiliyorsanız rapor yazmak, tasarım yapmak veya bir sorunu incelemek kolaylaşır. Ama evde sessiz bir köşeniz yoksa ya da ekip gün boyu anında yanıt bekliyorsa, masa başında geçirdiğiniz süre uzarken tamamladığınız iş azalabilir.\n\nOrtak işlerde tablo biraz farklı. Ofiste yan masaya sorup iki dakikada çözeceğiniz bir konu, mesajlaşmada yarım gün bekleyebilir. Özellikle yeni başlayan biri için kime, neyi, ne zaman soracağını öğrenmek de işin parçasıdır. Kararların ve sorumlulukların yazılı olması bu yükü azaltır. Öte yandan her belirsizlik için toplantı açmak, evden çalışmanın sağladığı odak süresini tüketir.\n\nBu yüzden üretkenliği çevrim içi kalma süresiyle ölçmek yanıltıcıdır. Teslim edilen işin kalitesine, bir kararın ne kadar sürede alındığına ve beklemeler yüzünden kaç işin aksadığına bakmak daha anlamlıdır. Bir ekip evden çalışırken daha çok iş bitirebilir ama aynı dönemde düzeltme talepleri de artıyorsa, kazanılan hızın bir kısmı yeniden çalışmaya gidiyordur.\n\nDüzeni işin türüne göre kurmak bu farkı görünür kılar. Örneğin ekip karmaşık bir işe kısa bir görüşmeyle başlayabilir, ardından herkes kendi bölümünü kesintisiz tamamlayabilir. Böylece birlikte geçirilen zaman karar vermeye, tek başına geçirilen zaman da işi ilerletmeye ayrılır.",
+      "kelime": 188,
+      "cumle": 14,
+      "bulgu": 2,
+      "K": 0,
+      "C": 0,
+      "U": 2,
+      "kimlikler": {
+       "içerik-tekrarı": 2
+      },
+      "cv": 0.371
+     },
+     "G5": {
+      "metin": "**Konu** — [SİPARİŞ NO] numaralı siparişin teslimatı\n\nSayın [AD SOYAD],\n\n[SİPARİŞ NO] numaralı siparişiniz, planlanan tarihten iki gün sonra teslim edilecektir. Gecikme nedeniyle özür diler, anlayışınız için teşekkür ederiz.\n\nSaygılarımızla",
+      "kelime": 29,
+      "cumle": 5,
+      "bulgu": 1,
+      "K": 0,
+      "C": 0,
+      "U": 1,
+      "kimlikler": {
+       "çizgi": 1
+      },
+      "cv": 0.611
+     },
+     "G6": {
+      "metin": "**BELEDİYE BAŞKANLIĞINA**\n\n[ADRES] adresinde bulunan sokak lambası arızalı olduğu için akşam saatlerinde yanmamaktadır.\n\nArızanın giderilmesini arz ederim.\n\n[TARİH]  \n[AD SOYAD]  \nİmza",
+      "kelime": 21,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 1.0
+     },
+     "G7": {
+      "metin": "Hızla değişen dünyamızda kütüphaneler toplum hayatında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları 09.00 ile 18.00 arasında hizmet veriliyor. Bu gelişmenin okuma alışkanlığını artırması bekleniyor.",
+      "kelime": 35,
+      "cumle": 4,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.229,
+      "olgu": {
+       "eksik": [],
+       "fazla_sayi": []
+      }
+     },
+     "G8": {
+      "metin": "Fesleğenini evin en aydınlık penceresinin önüne koy. Bitkin gölgede duruyorsa doğrudan güneşe azar azar alıştır. Saksının altında suyun akabileceği delikler olsun. Sulamadan önce toprağa parmağınla dokun. Üstü kurumuşsa sula, tabağında biriken suyu da dök.\n\nDaha gür büyümesi için sürgünün ucunu, bir çift yaprağın hemen üzerinden kes. Böylece fesleğen o noktadan dallanır. Yapraklarını mutfakta kullanmak için yetiştiriyorsan çiçek tomurcuklarını da gördükçe al. Yemek yaparken en iri yaprakları tek tek koparmak yerine sürgün uçlarını kullan. Hem taze fesleğenin olur hem de bitki dallanmaya devam eder. En güzel kokusunu almak için yaprakları yemeğe ocaktan almadan hemen önce ekle.",
+      "kelime": 95,
+      "cumle": 11,
+      "bulgu": 0,
+      "K": 0,
+      "C": 0,
+      "U": 0,
+      "kimlikler": {},
+      "cv": 0.301
+     }
+    }
+   }
+  }
+ }
+}

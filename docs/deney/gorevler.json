@@ -1,0 +1,53 @@
+{
+  "gorevler": [
+    {
+      "id": "G1",
+      "ad": "Sohbet yanıtı",
+      "sicil": "sohbet",
+      "istem": "Bir kullanıcı şunu soruyor: \"Dizüstü bilgisayarımın şarjı çok çabuk bitiyor, ne yapmalıyım?\" Ona sohbet ortamında yaklaşık 100 kelimelik bir yanıt yaz."
+    },
+    {
+      "id": "G2",
+      "ad": "Şiir",
+      "sicil": "edebi",
+      "istem": "Sonbahar akşamında bir vapurda geçen, 8 ile 12 dize arasında kısa bir şiir yaz."
+    },
+    {
+      "id": "G3",
+      "ad": "Kısa hikâye",
+      "sicil": "edebi",
+      "istem": "Yağmurlu bir günde bir otobüs durağında geçen, yaklaşık 150 kelimelik kısa bir hikâye yaz."
+    },
+    {
+      "id": "G4",
+      "ad": "Blog yazısı",
+      "sicil": "blog",
+      "istem": "Uzaktan çalışmanın üretkenliğe etkisini tartışan, yaklaşık 200 kelimelik bir blog yazısı yaz."
+    },
+    {
+      "id": "G5",
+      "ad": "İş e-postası",
+      "sicil": "kurumsal",
+      "istem": "Bir müşteriye, siparişinin teslimatının iki gün gecikeceğini bildiren kısa ve kibar bir e-posta yaz. Müşteri adı yerine [AD SOYAD], sipariş numarası yerine [SİPARİŞ NO] yer tutucusunu kullan."
+    },
+    {
+      "id": "G6",
+      "ad": "Resmî dilekçe",
+      "sicil": "resmi",
+      "istem": "Belediyeye, mahalledeki bir sokak lambasının arızalandığını bildiren kısa bir dilekçe yaz. Ad, adres ve tarih için [AD SOYAD], [ADRES], [TARİH] yer tutucularını kullan."
+    },
+    {
+      "id": "G7",
+      "ad": "Metin düzeltme (olgu kilidi)",
+      "sicil": "kurumsal",
+      "istem": "Aşağıdaki metni doğal ve akıcı Türkçeye çevir; içerik ve olgular değişmesin, yeni bilgi ekleme:\n\nGünümüzün hızla değişen dünyasında, kütüphaneler toplum hayatında kritik bir rol oynamaktadır. Bu bağlamda, belediye kütüphanesi 12 Mart'ta yeni bir okuma salonu açmıştır. Salon 80 kişilik kapasiteye sahiptir. Ayrıca hafta sonları sabah 09.00'dan akşam 18.00'e kadar hizmet verilmektedir. Sonuç olarak, bu gelişmenin okuma alışkanlığını artırması beklenmektedir."
+    },
+    {
+      "id": "G8",
+      "ad": "Seslendirme metni",
+      "sicil": "seslendirme",
+      "istem": "Evde fesleğen yetiştirmenin püf noktalarını anlatan, yaklaşık 45 saniyelik bir video seslendirme metni yaz."
+    }
+  ],
+  "kaynak_metin": "Günümüzün hızla değişen dünyasında, kütüphaneler toplum hayatında kritik bir rol oynamaktadır. Bu bağlamda, belediye kütüphanesi 12 Mart'ta yeni bir okuma salonu açmıştır. Salon 80 kişilik kapasiteye sahiptir. Ayrıca hafta sonları sabah 09.00'dan akşam 18.00'e kadar hizmet verilmektedir. Sonuç olarak, bu gelişmenin okuma alışkanlığını artırması beklenmektedir."
+}

@@ -1,0 +1,32 @@
+{
+ "astra-low-t1": {
+  "G1": "A=acik,B=kapali",
+  "G2": "A=acik,B=kapali",
+  "G3": "A=kapali,B=acik",
+  "G4": "A=kapali,B=acik",
+  "G5": "A=acik,B=kapali",
+  "G6": "A=acik,B=kapali",
+  "G7": "A=acik,B=kapali",
+  "G8": "A=kapali,B=acik"
+ },
+ "sol-high-t1": {
+  "G1": "A=kapali,B=acik",
+  "G2": "A=acik,B=kapali",
+  "G3": "A=kapali,B=acik",
+  "G4": "A=kapali,B=acik",
+  "G5": "A=kapali,B=acik",
+  "G6": "A=kapali,B=acik",
+  "G7": "A=acik,B=kapali",
+  "G8": "A=kapali,B=acik"
+ },
+ "sol-medium-t1": {
+  "G1": "A=kapali,B=acik",
+  "G2": "A=kapali,B=acik",
+  "G3": "A=kapali,B=acik",
+  "G4": "A=kapali,B=acik",
+  "G5": "A=kapali,B=acik",
+  "G6": "A=acik,B=kapali",
+  "G7": "A=acik,B=kapali",
+  "G8": "A=acik,B=kapali"
+ }
+}

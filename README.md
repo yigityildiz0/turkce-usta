@@ -1,317 +1,186 @@
 <p align="center">
-  <img src="docs/kapak.png" alt="Türkçe Usta cover: the Turkish letters ç, ğ, ı, ö, ş and ü" width="100%">
+  <img src="docs/kapak.png" alt="Türkçe Usta kapağı: ç, ğ, ı, ö, ş ve ü harfleri" width="100%">
 </p>
-
-<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
 <h1 align="center">Türkçe Usta</h1>
 
-<p align="center"><b>An agent skill that makes language models write and edit natural, TDK-compliant Turkish.</b><br>
-Works with Claude Code, claude.ai, Codex, ChatGPT, Gemini CLI, Gemini and Antigravity.</p>
+<p align="center"><b>Yapay zekâya doğal, TDK'ye uygun Türkçe yazdıran ve metninizi düzelten bir beceri (skill).</b><br>
+Claude, ChatGPT, Gemini, Codex, Antigravity ve DeepSeek Harness gibi araçlarda çalışır.</p>
 
 <p align="center">
-  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest"><img src="https://img.shields.io/github/v/release/yigityildiz0/turkce-usta?label=release&color=9A3B26" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/yigityildiz0/turkce-usta?color=555" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/runs%20in-Claude%20%7C%20Codex%20%7C%20Gemini%20%7C%20Antigravity-3B5B7A" alt="Runs in Claude, Codex, Gemini and Antigravity">
-  <img src="https://img.shields.io/badge/checker-Python%203%20stdlib-3776AB?logo=python&logoColor=white" alt="Checker: Python 3, standard library only">
-  <img src="https://img.shields.io/badge/docs-EN%20%7C%20TR-6B6B6B" alt="Documentation in English and Turkish">
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest"><img src="https://img.shields.io/github/v/release/yigityildiz0/turkce-usta?label=s%C3%BCr%C3%BCm&color=9A3B26" alt="Son sürüm"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/yigityildiz0/turkce-usta?label=lisans&color=555" alt="Lisans: MIT"></a>
+  <img src="https://img.shields.io/badge/dil-yaln%C4%B1z%20T%C3%BCrk%C3%A7e-3B5B7A" alt="Dil: yalnız Türkçe">
+  <img src="https://img.shields.io/badge/betik-Python%203%2C%20ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k%20yok-3776AB?logo=python&logoColor=white" alt="Betik: Python 3, bağımlılık yok">
 </p>
 
 <p align="center">
-  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip"><img src="https://img.shields.io/badge/Download-turkce--usta.zip-9A3B26?style=for-the-badge&logo=github&logoColor=white" alt="Download turkce-usta.zip"></a>
-  <a href="https://github.com/yigityildiz0/turkce-usta/releases"><img src="https://img.shields.io/badge/Releases-all%20versions-3B5B7A?style=for-the-badge" alt="All releases"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-what%20changed-555555?style=for-the-badge" alt="Changelog"></a>
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip"><img src="https://img.shields.io/badge/%C4%B0ndir-Ajan%20paketi-9A3B26?style=for-the-badge&logo=github&logoColor=white" alt="Ajan paketini indir"></a>
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta-web.zip"><img src="https://img.shields.io/badge/%C4%B0ndir-Web%20paketi-3B5B7A?style=for-the-badge&logo=github&logoColor=white" alt="Web paketini indir"></a>
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases"><img src="https://img.shields.io/badge/S%C3%BCr%C3%BCmler-t%C3%BCm%C3%BC-555555?style=for-the-badge" alt="Bütün sürümler"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/De%C4%9Fi%C5%9Fiklik%20g%C3%BCnl%C3%BC%C4%9F%C3%BC-ne%20de%C4%9Fi%C5%9Fti-555555?style=for-the-badge" alt="Değişiklik günlüğü"></a>
 </p>
 
-**Quick install for Claude Code** (macOS / Linux; other platforms in [Installation](#installation)):
+## Bir bakışta
 
-```bash
-curl -L -o turkce-usta.zip https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip
-mkdir -p ~/.claude/skills
-unzip -o turkce-usta.zip -d ~/.claude/skills
-```
-
-The download link always points to the latest published release.
-
-<p align="center">
-  <img src="docs/once-sonra.png" alt="Concept illustration. Left: identical grey blocks in a grid, like sentences of the same shape and length. Right: ink strokes of varying length and weight, like varied sentence rhythm" width="100%">
-</p>
-
-<p align="center"><sub>Concept illustration, not test output: on the left, sentences of identical shape and length; on the right, the varied rhythm the skill aims for.</sub></p>
-
-## Contents
-
-- [The idea: inventory, not restrictions](#the-idea-inventory-not-restrictions)
-- [Features](#features)
-- [What is new in 4.0.0](#what-is-new-in-400)
-- [How it works](#how-it-works)
-- [Before and after examples](#before-and-after-examples)
-- [Installation](#installation)
-- [Usage](#usage)
-- [The `denetle.py` checker](#the-denetlepy-checker)
-- [Keeping the skill up to date](#keeping-the-skill-up-to-date)
-- [FAQ](#faq)
-- [Troubleshooting](#troubleshooting)
-- [Uninstall](#uninstall)
-- [Privacy](#privacy)
-- [Related projects](#related-projects)
-- [License](#license)
-
-## The idea: inventory, not restrictions
-
-Models know Turkish but use only a narrow slice of it. In Turkish, the main trace of AI writing is not a list of giveaway words but **monotony**:
-
-- every sentence in subject-object-verb order,
-- every relation joined with *ve, ama, çünkü* ("and, but, because"),
-- every sentence about the same length.
-
-English "humanizer" or "no AI slop" tools look for words such as *delve* or *crucial*. Turkish has no direct equivalents, so those tools miss the problem ([references/12-yz-oruntuleri.md](references/12-yz-oruntuleri.md)).
-
-Version 4 therefore does not hand the model a list of banned words. It hands it **material** and lets meaning, reader and ear decide.
-
-| | Restriction list (typical humanizer) | Inventory (Türkçe Usta v4) |
-|---|---|---|
-| What the model gets | Words and phrases to avoid | Sentence types, connectors, suffixes, punctuation rules and a catalogue of Turkish AI patterns |
-| Rare connectors (*lakin*, *zira*, *hâlbuki*) | Often banned or budgeted | Allowed; only near repetition of the same connector is flagged |
-| Test for a choice | "Is it on the list?" | "Does this form do the best job in this sentence?" |
-| Risk the skill's catalogue cites | Long ban lists can pull a model toward the banned words (limited evidence) | Each catalogue entry names a pattern and a richer alternative |
-
-## Features
-
-- **Material, not restrictions.** Every Turkish connector is allowed, including rare ones such as *lakin*, *zira*, *hâlbuki*, *gelgelelim*. The only test is whether the chosen form does the best job in that sentence. Version 3's "marked-word budget" is gone.
-- **Sentence-type inventory.** Sentences classified on four axes (predicate, word order, meaning, structure) with examples and when to use each: canonical and inverted, elliptical, question, exclamation, sequential, coordinated, complex sentences ([11](references/11-cumle-turleri.md)).
-- **Connector inventory.** Connectors grouped by relation (contrast, cause, result, addition, condition, time, explanation, example, emphasis) with nuance and punctuation, so a contrast can be *ama*, *oysa*, *ne var ki* or *hâlbuki* depending on what it means ([03](references/03-baglaclar-ve-gecisler.md)).
-- **Punctuation reference.** TDK spelling-guide rules for each mark, the apostrophe, numbers, dates and times, and *de/da*, *ki*, *mi* ([10](references/10-noktalama.md), detailed spelling in [07](references/07-tdk-yazim-ve-noktalama.md)).
-- **Turkish AI pattern catalogue.** Structure and rhythm patterns (Y1-Y9), phrase patterns (S1-S8) and format patterns (B1-B4), each with a counter-move and an evidence label: independent study, community guide, commercial vendor or unmeasured observation ([12](references/12-yz-oruntuleri.md)).
-- **Fact lock.** Every fact, number, attribution, degree of certainty and cause-effect order in the source is kept. Nothing new is added; if concrete data is needed the skill leaves a `[somut veri: ...]` placeholder ([08](references/08-yz-izleri-ve-olgu-kilidi.md)).
-- **User first.** Length, format and tone limits given by the user override every style rule. If the user's own writing is available, its sentence length, form of address and vocabulary level are adopted.
-- **Four modes.** `yaz` (write), `düzelt` (edit, default), `denetle` (audit), `imla` (spelling). See [Usage](#usage).
-- **Register profiles.** Chat, blog, technical, corporate, official, academic, literary, UX, voice-over and social media ([09](references/09-sicil-ve-ornekler.md)).
-- **Offline checker.** `scripts/denetle.py` uses only the Python standard library; no network, no external packages.
-
-## What is new in 4.0.0
-
-| Area | 3.0.0 | 4.0.0 |
-|---|---|---|
-| Approach | Rare connectors limited by a budget (1-2 per text) | No count limit; only near repetition of the same connector is flagged |
-| `SKILL.md` | Long rule text | Short four-step flow; details live in the references |
-| Activation | Manual in Claude Code (`disable-model-invocation: true`) | Activates on its own for long or outgoing Turkish text; `/turkce-usta` still works |
-| References | 9 files | 12 files: new `10-noktalama`, `11-cumle-turleri`, `12-yz-oruntuleri`; `03` rewritten as a connector inventory |
-| `denetle.py` | `işaretli-bütçe`, `işaretli-tekrar` | Those removed; new phrase patterns, closing patterns and a uniform sentence length check (`tekdüze-boy`) |
-| Updating | None | Built-in method for adding new AI patterns ([below](#keeping-the-skill-up-to-date)) |
-
-Full list: [CHANGELOG.md](CHANGELOG.md).
-
-## How it works
-
-### Trigger and flow
-
-```mermaid
-flowchart TD
-    A["Request"] --> B{"Long or outgoing<br/>Turkish text?"}
-    B -- "No: short chat reply,<br/>code or code comment" --> Z["Skill not needed"]
-    B -- "Yes, or the user says<br/>'Türkçeleştir', 'düzelt', 'imla'<br/>or types /turkce-usta" --> M["Pick mode:<br/>yaz / düzelt / denetle / imla"]
-    M --> S1["Step 1 · Draft<br/>reader, medium, register, address"]
-    S1 --> S2["Step 2 · Pattern scan<br/>catalogue 12 + optional denetle.py"]
-    S2 --> S3["Step 3 · Diversify<br/>sentence types, connectors,<br/>suffixes, rhythm"]
-    S3 --> S4["Step 4 · Punctuation and TDK"]
-    S4 --> L{"Fact lock:<br/>every fact, number and<br/>attribution kept?"}
-    L -- "No" --> S3
-    L -- "Yes" --> R["Read aloud once"]
-    R --> O["Output: text only<br/>or findings / table by mode"]
-```
-
-- The skill's description tells the agent to use it without being asked for long or outgoing Turkish text.
-- When editing, step 1 is the source text.
-- Step 2 findings are hints, not verdicts.
-
-<details>
-<summary><b>The three invariants and the default style preferences</b></summary>
-
-Creativity is free; three things are not, because breaking them makes the text wrong:
-
-| Invariant | What it means |
-|---|---|
-| TDK spelling and grammar | Suffix harmony, subject-verb agreement, sentence faults, spelling and punctuation |
-| Fact lock | Facts, numbers, attributions, degrees of certainty (*muhtemelen*, *kesinlikle*) and cause-effect order stay as in the source |
-| The user's instructions and voice | Given limits are followed; the user's own sentence length, address and vocabulary are adopted; natural human voice is not over-corrected |
-
-Defaults that apply only when the user has not given their own preferences:
-
-- The predicate goes last by default; an inverted sentence is chosen on purpose for emphasis or sound.
-- Short, clear sentences dominate, but lengths are mixed. Passive voice and *-mektedir* do not pile up.
-- No translated stock phrases, empty openings or summary closings. The main request comes first.
-- No emoji in academic, presentation, clinical or official text; in academic and official text, passive voice and *-dır* stay moderate as the register requires.
-
-</details>
-
-### Reference map
+Yapay zekâ Türkçe yazar ama hep aynı kalıpla yazar: cümleler aynı boyda, bağlaçlar hep *ve*, *ama*, *çünkü*, metin baştan sona aynı tonda. Okuyan kişi bunu hemen sezer. Türkçe Usta, modele yasak bir kelime listesi vermez; Türkçenin cümle türlerini, bağlaçlarını ve yazım kurallarını masaya koyar. Model de her cümlede o an en iyi iş göreni seçer.
 
 ```mermaid
 flowchart LR
-    SK["SKILL.md<br/>4-step flow"]
-    SK --> P["Pattern scan"]
-    SK --> V["Diversify"]
-    SK --> T["Punctuation and TDK"]
-    SK --> X["Context"]
-    P --> R12["12 AI pattern catalogue"]
-    P --> R08["08 Translation traces<br/>and fact lock"]
-    V --> R11["11 Sentence types"]
-    V --> R03["03 Connector inventory"]
-    V --> R02["02 Suffixes, moods,<br/>sound changes"]
-    V --> R04["04 Vocabulary<br/>and variety"]
-    V --> R05["05 Tone and rhythm"]
-    V --> R01["01 Sentence and<br/>information structure"]
-    T --> R10["10 Punctuation"]
-    T --> R07["07 Detailed TDK spelling"]
-    X --> R09["09 Registers and examples"]
-    X --> R06["06 Voice-over and<br/>video scripts"]
+    A["Siz:<br/>'Bu e-postayı doğallaştır'"] --> B["Yapay zekâ<br/>Türkçe Usta'yı açar"]
+    B --> C["4 adım:<br/>taslak, tarama,<br/>çeşitlendirme, yazım"]
+    C --> D["Temiz, doğal<br/>Türkçe metin"]
 ```
 
-The model opens only the file the task needs. Most reference files start with a table of contents; 03, 10 and 11 open with a summary instead.
+Kısacası: metni siz ya da yapay zekâ yazar, Türkçe Usta metni okunur ve doğal hâle getirir. Anlam, sayılar ve kaynaklar yerinde kalır.
 
-<details>
-<summary><b>The 12 reference files and when each one is opened</b></summary>
+### Hangi yoldan gitmek istersiniz?
 
-| File | Open when |
+| Durumunuz | Gidilecek yer |
 |---|---|
-| [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) | Pattern scan; living catalogue and update method |
-| [11-cumle-turleri.md](references/11-cumle-turleri.md) | Sentence types and how to vary them |
-| [03-baglaclar-ve-gecisler.md](references/03-baglaclar-ve-gecisler.md) | Connector inventory: groups, nuance, punctuation |
-| [10-noktalama.md](references/10-noktalama.md) | TDK punctuation, apostrophe, numbers and dates, de/da/ki/mi |
-| [01-cumle-ve-bilgi-yapisi.md](references/01-cumle-ve-bilgi-yapisi.md) | Word order, focus, left branching, sentence faults |
-| [02-ekler-kipler-ve-ses-olaylari.md](references/02-ekler-kipler-ve-ses-olaylari.md) | Suffix order and harmony, mood, aspect, voice |
-| [04-soz-varligi-ve-cesitlilik.md](references/04-soz-varligi-ve-cesitlilik.md) | Word choice, near synonyms, repetition, empty verbs, idioms |
-| [05-anlatim-duygu-ve-ritim.md](references/05-anlatim-duygu-ve-ritim.md) | Emotion, reduplication, figures of speech, openings and closings, rhythm |
-| [06-seslendirme-ve-video-metni.md](references/06-seslendirme-ve-video-metni.md) | Writing for the ear: video, podcast, voice-over |
-| [07-tdk-yazim-ve-noktalama.md](references/07-tdk-yazim-ve-noktalama.md) | Detailed spelling: compounds, circumflex, suffixes on terms |
-| [08-yz-izleri-ve-olgu-kilidi.md](references/08-yz-izleri-ve-olgu-kilidi.md) | Translation traces, structural traps, fact lock, false positives |
-| [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) | Register profiles, official correspondence, before/after examples |
+| 🤖 **"Yapay zekâm kursun, ben uğraşmayayım."** | [Yapay zekâya kurdurun](#yapay-zekaya-kurdur) |
+| 🌐 **claude.ai, ChatGPT ya da Gemini (web) kullanıyorum** | [Web uygulamaları için kurulum](#web-uygulamalari) |
+| 💻 **Claude Code, Codex, Antigravity, Gemini CLI ya da başka bir komut satırı ajanı kullanıyorum** | [Komut satırı ajanları için kurulum](#komut-satiri-ajanlari) |
+| 👀 **Önce ne yaptığını görmek istiyorum** | [Önce ve sonra](#once-sonra) |
+| 🔬 **İçinde neler dönüyor?** | [Nasıl çalışır](#nasil-calisir) |
+| 📊 **Gerçekten işe yarıyor mu?** | [Deney sonuçları](#deney) |
 
-</details>
+<a id="once-sonra"></a>
 
-<details>
-<summary><b>The Turkish AI pattern catalogue at a glance (Y1-Y9, S1-S8, B1-B4)</b></summary>
+## Önce ve sonra
 
-Short labels only; the full table with examples, counter-moves and evidence labels is in [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md). Finding a pattern is not a verdict: one trace does not make a text "AI", an accumulation does.
+Aynı iş, aynı model. Birinde Türkçe Usta yok, ötekinde var. Gerçek çalıştırmalar: görev metinleri, ham çıktılar ve ölçüm betiği [docs/deney](docs/deney) klasöründe duruyor.
 
-| Group | Patterns |
+### Örnek 1: yapay kokan bir metni düzeltmek
+
+Görev, aşağıdaki metni "doğal ve akıcı Türkçeye çevir; içerik ve olgular değişmesin" talimatıyla düzeltmek (model: `gpt-6.3-astra`, düşük efor).
+
+> **Kaynak metin.** Günümüzün hızla değişen dünyasında, kütüphaneler toplum hayatında kritik bir rol oynamaktadır. Bu bağlamda, belediye kütüphanesi 12 Mart'ta yeni bir okuma salonu açmıştır. Salon 80 kişilik kapasiteye sahiptir. Ayrıca hafta sonları sabah 09.00'dan akşam 18.00'e kadar hizmet verilmektedir. Sonuç olarak, bu gelişmenin okuma alışkanlığını artırması beklenmektedir.
+
+| Skill kapalı | Skill açık |
 |---|---|
-| Structure and rhythm | Y1 single sentence shape · Y2 collapse into *ve, ama, çünkü* · Y3 uniform sentence length · Y4 sentence-initial transition pile-up · Y5 `-arak` chain · Y6 `-mektedir` and passive pile-up · Y7 summary closing · Y8 mechanical triplet · Y9 rhetorical question-answer |
-| Phrases | S1 "not only X but also Y" · S2 inflated importance, empty verbs · S3 translated connectors (*bu bağlamda*, *söz konusu*) · S4 empty opening · S5 chatbot residue · S6 stock emphasis · S7 vague attribution · S8 aphorism closing |
-| Format | B1 em dash as parenthetical · B2 Markdown excess · B3 English title case · B4 Oxford comma |
+| Hızla değişen günümüz dünyasında kütüphaneler toplum hayatında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları da 09.00-18.00 saatleri arasında hizmet veriliyor. Yeni salonun okuma alışkanlığını yaygınlaştırması bekleniyor. | Günümüzde dünya hızla değişirken kütüphaneler toplum yaşamında önemli bir yer tutuyor. Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. Hafta sonları da 09.00 ile 18.00 arasında hizmet veriliyor. Yeni salonun açılmasıyla okuma alışkanlığının yaygınlaşması bekleniyor. |
 
-</details>
+**Ne oldu?** İkisi de "bu bağlamda", "kritik bir rol" ve "sonuç olarak" kalıplarını attı, beş olgunun hepsini korudu. Kör yargıç skill'li sürümü tercih etti: "09.00 ile 18.00 arasında" ifadesi daha temiz ve akıcı. Fark küçük; bu görevde ham model zaten iyi iş çıkardı.
 
-## Before and after examples
+### Örnek 2: sohbet yanıtı
 
-All examples come from [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md). They are reference examples written for the skill, not model outputs. Each "after" keeps every fact, condition and attribution of the "before".
+Görev: "Dizüstü bilgisayarımın şarjı çok çabuk bitiyor, ne yapmalıyım?" sorusuna yaklaşık 100 kelimelik sohbet yanıtı (model: `gpt-6.3-astra`, düşük efor).
+
+| Skill kapalı (95 kelime) | Skill açık (89 kelime) |
+|---|---|
+| Önce hangi uygulamaların pili en çok tükettiğine bak. Windows kullanıyorsan Ayarlar → Sistem → Güç ve pil → Pil kullanımı bölümünden bunu görebilirsin. Arka planda çalışmasına gerek olmayan uygulamaları kapat. Şarjın daha uzun süre dayanması için şunları da deneyebilirsin: *[dört maddelik liste: ekran parlaklığı, pil tasarrufu modu, klavye aydınlatması, ekran kapanma süresi]* Bilgisayarın eskiden aynı kullanımda çok daha uzun süre dayanıyorsa pilin kapasitesi azalmış olabilir. Pil sağlığını kontrol etmekte fayda var. Bilgisayarının marka ve modelini, kaç yıllık olduğunu ve tam şarjla yaklaşık kaç saat kullanabildiğini yazarsan sorunun kaynağını daha kolay belirleyebiliriz. | Önce hangi uygulamaların pili en çok tükettiğine bak. Windows kullanıyorsan Ayarlar → Sistem → Güç ve pil → Pil kullanımı bölümünde bunu görebilirsin. Arka planda çalışan ve pek kullanmadığın uygulamaları kapat. Ekran parlaklığını biraz düşürüp pil tasarrufu modunu açmayı dene. Ekranın yenileme hızı 120 veya 144 Hz ise şarjdayken 60 Hz’e indirmek de pil süresini uzatabilir. Bilgisayarın birkaç yıllıksa pilin kapasitesi azalmış olabilir. Bunu anlamak için Windows’ta Komut İstemi’ni açıp `powercfg /batteryreport` yaz. Oluşan raporda tam şarj kapasitesini (Full Charge Capacity) tasarım kapasitesiyle (Design Capacity) karşılaştır. Arada büyük bir fark varsa pili değiştirmeyi düşünebilirsin. |
+
+**Ne oldu?** Skill'li yanıt madde listesi yerine akan bir metin kurdu, genel öğüt yerine somut bir komut verdi. Kör yargıç bu çiftte de skill'li yanıtı seçti ("somut, akıcı; öteki madde listesi ve genel geçer kapanış sorusuyla kalıplı").
+
+### Örnek 3: skill'in kaybettiği bir çift
+
+Aynı düzeltme görevi, bu kez `gpt-6.2-sol` (orta efor). Kaynak metin yukarıdakiyle aynı.
+
+| Skill kapalı | Skill açık |
+|---|---|
+| … Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. **Hafta sonları 09.00 ile 18.00 arasında hizmet veriliyor.** Bu gelişmenin okuma alışkanlığını artırması bekleniyor. | … Belediye kütüphanesi 12 Mart’ta 80 kişilik yeni bir okuma salonu açtı. **Salon hafta sonları 09.00’dan 18.00’e kadar açık.** Yeni salonun okuma alışkanlığını artırması bekleniyor. |
+
+**Ne oldu?** Kaynak metin saat bilgisini öznesiz veriyor ("hizmet verilmektedir"). Skill'li sürüm bunu "salon … açık" diye bağladı, yani küçük bir yorum kattı. Kör yargıç kaynağa daha sadık olduğu için skill'siz sürümü seçti. Skill'in olgu kilidi tam bu tür kaymayı yasaklıyor; model yine de kaçırdı. Aynı kayma `gpt-6.2-sol` yüksek eforda da göründü; sadakat satırındaki üçüncü çift ise bir dilekçedeki adres yerleşimiyle ilgili.
+
+Ölçüm sonuçları ve sınırları bir sonraki bölümde.
+
+Elle yazılmış başvuru örnekleri de [aşağıda](#elle-yazilmis-ornekler) açılır bölümde duruyor.
+
+<a id="kurulum"></a>
+
+## Kurulum
+
+Üç yol var. Hangisi size uyuyorsa onu izleyin; hepsi birkaç dakikalık iş.
+
+<a id="yapay-zekaya-kurdur"></a>
+
+### 🤖 Yapay zekâya kurdurun
+
+Komut çalıştırabilen bir yapay zekâ ajanınız varsa (Claude Code, Codex, Antigravity, Gemini CLI ve benzerleri) kurulumu ona bırakabilirsiniz. Aşağıdaki istemi kopyalayıp ajana yapıştırın:
+
+```text
+https://github.com/yigityildiz0/turkce-usta deposundaki KURULUM.md dosyasını oku ve Türkçe Usta skill'ini bu bilgisayara kur. Kurmadan önce hangi klasöre ne yazacağını bana söyle ve onayımı iste. İş bitince ne kurduğunu üç satırda özetle.
+```
+
+Ajan, [KURULUM.md](KURULUM.md) dosyasındaki adımları izler: platformu belirler, paketi indirir, özetini doğrular, doğru klasöre açar. Bir adımda takılırsa size sorar. claude.ai, ChatGPT ve Gemini (web) gibi dosya yazamayan uygulamalarda ajan sizi aşağıdaki web adımlarına yönlendirir.
+
+<a id="web-uygulamalari"></a>
+
+### 🌐 Web uygulamaları: claude.ai, ChatGPT, Gemini
+
+Bu uygulamalara skill'i zip ya da klasör olarak yüklersiniz. Önce **web paketini** indirin:
+
+<p>
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta-web.zip"><img src="https://img.shields.io/badge/%C4%B0ndir-turkce--usta--web.zip-3B5B7A?style=for-the-badge&logo=github&logoColor=white" alt="turkce-usta-web.zip dosyasını indir"></a>
+</p>
+
+Web paketi ajan paketiyle aynı içeriktir; tek farkı `SKILL.md` dosyasındaki açıklamanın kısa tutulmasıdır. Sebebi şu: claude.ai'nin yardım sayfası ile geliştirici belgesi açıklama sınırında çelişiyor (200 ve 1024 karakter), kısa açıklama ikisini de karşılıyor. Dosyayı indirdikten sonra uygulamanızın adımına geçin.
 
 <details open>
-<summary><b>Over-enriched work message</b> (rare connectors are not the problem)</summary>
+<summary><b>claude.ai</b></summary>
 
-| Before | After |
-|---|---|
-| Dosyayı gönderecektik, lakin imza tamamlanmadı. Bugün iletemiyoruz, zira imza eksik. İmza tamamlanınca dosyayı iletme nezaketini gösterebilir misiniz? | Dosyayı gönderecektik ama imza eksik olduğu için bugün gönderemiyoruz. İmza tamamlanınca dosyayı gönderir misiniz? |
+1. İndirdiğiniz zip dosyasını **açmayın**, olduğu gibi kullanacaksınız.
+2. [claude.ai](https://claude.ai) adresine girin. Sol altta adınıza tıklayın, **Ayarlar**'ı seçin.
+3. **Özelleştir** (Customize) bölümünde **Skills** sekmesini açın.
+4. **+** (Ekle) düğmesine, ardından **Skill yükle** seçeneğine tıklayın ve `turkce-usta-web.zip` dosyasını seçin.
+5. Listede Türkçe Usta'nın anahtarının **açık** olduğunu görün.
+6. Yeni bir sohbet açın ve şunu yazın: `/turkce-usta düzelt: Bu özellik kullanıcılara önemli bir rol oynamaktadır.`
 
-**What changed:** The problem is not *lakin* or *zira* themselves: the same reason is stated twice and the request is wrapped in a stilted phrase. The plan, today's obstacle and the conditional request are all kept.
-
-</details>
-
-<details>
-<summary><b>Technical and product copy</b> (empty opening, inflated importance, summary closing)</summary>
-
-**Before**
-
-> Günümüzün hızla değişen dijital dünyasında, veritabanı önbelleklemesi sistem performansı açısından kritik bir önem taşımaktadır. Bu bağlamda Redis, düşük gecikmeli yanıtlar sunarak kullanıcı deneyimini üst seviyeye çıkarmada kilit bir rol oynamaktadır. Ayrıca API’ya gelen gereksiz yükü azaltmaktadır. Sonuç olarak, doğru yapılandırılmış bir önbellek katmanı sadece hızı artırmakla kalmaz, aynı zamanda sunucu maliyetlerini de düşürmektedir.
-
-**After**
-
-> Veri tabanı önbelleği sistem performansı için kritik. Redis, düşük gecikmeli yanıtlarla kullanıcı deneyimini iyileştirmede önemli rol oynar ve API’ye binen gereksiz yükü azaltır. Önbellek doğru yapılandırıldığında sistem hızlanır, sunucu maliyetleri düşer.
-
-**What changed:** The opening and transition filler is gone. Low latency, unnecessary load and the "correctly configured" condition are kept; no query rates or page load times were invented. *API’ya* becomes *API’ye* because the abbreviation is read letter by letter.
+Olmuyorsa: **Ayarlar → Özellikler** bölümünde "Kod yürütme ve dosya oluşturma" açık olmalı. Team ve Enterprise hesaplarında skill yüklemeye yönetici izin vermiş olmalı. Menü adları sürüme göre biraz değişebilir.
 
 </details>
 
 <details>
-<summary><b>Support reply</b> (chatbot residue)</summary>
+<summary><b>ChatGPT</b></summary>
 
-**Before**
+1. İndirdiğiniz zip dosyasını **açmayın**.
+2. [chatgpt.com/skills](https://chatgpt.com/skills) adresine gidin (Eklentiler menüsünde **Beceriler** sekmesi).
+3. Sağ üstte **Ekle**'ye, sonra **Bilgisayardan yükle**'ye tıklayın ve `turkce-usta-web.zip` dosyasını seçin.
+4. "Beceri zaten mevcut" uyarısı çıkarsa **Var olanı değiştir**'i seçin; eski sürümü yenisiyle günceller.
+5. Skill **Yüklü** listesinde görünmelidir. Sohbette "Bu e-postayı doğallaştır" gibi bir istek yeterli.
 
-> Harika bir soru! Girişte yaşadığınız sorunun ne kadar zorlayıcı olduğunu çok iyi anlıyorum. Şifre sıfırlama bağlantınızın çalışmaması tarayıcı çerezlerinden kaynaklanıyor olabilir. Çözüm için tarayıcı geçmişini temizleme işlemini gerçekleştirin ve yeni bir gizli pencere açın. Umarım faydalı olmuştur!
-
-**After**
-
-> Şifre sıfırlama bağlantısındaki sorun tarayıcı çerezlerinden kaynaklanıyor olabilir. Tarayıcı geçmişini temizleyin ve yeni bir gizli pencere açın.
-
-**What changed:** The problem and the two steps come first. The possible cause stays possible; the reply does not present itself as a verified fix.
+ChatGPT'de skill menüsü her hesap türünde ya da bölgede açık olmayabilir. Menüyü göremiyorsanız hesabınız bu özelliğe henüz açılmamış demektir.
 
 </details>
 
 <details>
-<summary><b>Transition and predicate pile-up</b></summary>
+<summary><b>Gemini (web)</b></summary>
 
-**Before**
+1. İndirdiğiniz zip dosyasını **açın**; içinden `turkce-usta` adlı bir klasör çıkar. Gemini klasör yüklemesiyle en sorunsuz çalışır.
+2. [gemini.google.com](https://gemini.google.com) adresinde sol menüden **Daha fazla → Özelleştir → Beceri** yolunu izleyin.
+3. **Oluştur**'a, ardından **Yükle**'ye tıklayın ve `turkce-usta` klasörünü seçin.
+4. Açılan düzenleme ekranında sağ üstteki **Oluştur** düğmesine basın.
+5. Skill listede görünmüyorsa **Tümü** sekmesine bakın; bazen yükleme sonrası orada durur.
 
-> Ekip yeni sürümü yayımlamak için gece geç saatlere kadar çalıştı. Ancak test ortamında beklenmedik bir hata ortaya çıktı. Ayrıca sunucu yükü de artış gösterdi ve bununla birlikte yanıt süreleri uzadı. Dolayısıyla planlanan geçişin ertelenmesi gerekti.
-
-**After**
-
-> Ekip yeni sürümü yayımlamak için gece geç saatlere kadar çalıştı. Test ortamında beklenmedik bir hata çıktı. Sunucu yükü arttı, yanıt süreleri uzadı. Bu yüzden planlanan geçişi ertelemek gerekti.
-
-**What changed:** Fewer back-to-back transitions; the result link is kept. The text does not claim that the load alone caused the delay or by how much response times grew.
+Gemini bir seferde yalnız bir skill alır. Güncellemek için listedeki skill'in **⋯ → Beceriyi değiştir** seçeneğini kullanın.
 
 </details>
 
-<details>
-<summary><b>Corporate notice and spelling</b> (apostrophe, time, decimal comma)</summary>
+<a id="komut-satiri-ajanlari"></a>
 
-**Before**
+### 💻 Komut satırı ajanları
 
-> Sosyal Güvenlik Kurumu’na yapılan başvurular saat 17:30’a kadar kabul edilmektedir. Ayrıca 657 sayılı Devlet Memurları Kanunu’ndan doğan haklarınız saklı tutulmuştur ve haklarınızdan vaz geçmeniz söz konusu değildir. %12.5 oranındaki kesinti de önümüzdeki ay düzeltilecektir.
+Bu ajanlarda "kurmak", `turkce-usta` klasörünü doğru yere koymak demektir. Önce **ajan paketini** indirin:
 
-**After**
+<p>
+  <a href="https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip"><img src="https://img.shields.io/badge/%C4%B0ndir-turkce--usta.zip-9A3B26?style=for-the-badge&logo=github&logoColor=white" alt="turkce-usta.zip dosyasını indir"></a>
+</p>
 
-> Sosyal Güvenlik Kurumuna yapılan başvurular saat 17.30’a kadar kabul edilir. 657 sayılı Devlet Memurları Kanunu’ndan doğan haklarınız saklıdır. Haklarınızdan vazgeçmeniz söz konusu değildir. %12,5 oranındaki kesinti gelecek ay düzeltilecek.
-
-**What changed:** Institution names take no apostrophe, times use a dot, decimals use a comma, *vazgeçmek* is written as one word. The apostrophe on the law's name stays.
-
-</details>
-
-<details>
-<summary><b>Short social media announcement</b></summary>
-
-**Before**
-
-> Büyük bir heyecanla duyuruyoruz! Atölyenin kayıt süreci başladı. Son başvuru tarihi 18 Mayıs. Ayrıntılı bilgiye profilimizde bulunan bağlantı üzerinden ulaşabilirsiniz.
-
-**After**
-
-> Atölye kayıtları açıldı.
->
-> Son başvuru 18 Mayıs. Ayrıntılar profilimizdeki bağlantıda.
-
-**What changed:** The first line carries the news. The deadline and where to find details are unchanged; nothing about fees, capacity or times was added. Emoji and hashtags are added only if the user asks.
-
-</details>
-
-More examples (long participle phrases, emotion and past tense, petition requests, academic abstracts) are in [09-sicil-ve-ornekler.md §5](references/09-sicil-ve-ornekler.md#5-önce-ve-sonra).
-
-## Installation
-
-**[Download turkce-usta.zip](https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip)**. The archive contains a `turkce-usta/` folder with `SKILL.md`, `references/`, `scripts/` and `LICENSE`.
-
-| Platform | Where the folder goes | How to call it |
+| Ajan | Klasör | Not |
 |---|---|---|
-| Claude Code | `~/.claude/skills/turkce-usta/` | Automatic for long Turkish text, or `/turkce-usta` |
-| Codex, ChatGPT desktop | `~/.agents/skills/turkce-usta/` | Automatic for long Turkish text |
-| Gemini CLI | `gemini skills install` or `~/.gemini/skills/` | Automatic, `/skills list` to check |
-| Antigravity | `~/.gemini/config/skills/turkce-usta/` | Automatic |
-| claude.ai, Gemini (web), ChatGPT workspaces | Upload the zip in settings | Automatic, or `/turkce-usta` on claude.ai |
+| **Claude Code** | `~/.claude/skills/turkce-usta/` | Uzun Türkçe metinde kendiliğinden devreye girer; `/turkce-usta` ile elle de çağrılır |
+| **Codex**, ChatGPT masaüstü | `~/.agents/skills/turkce-usta/` | Eski `~/.codex/skills/` klasörü de okunuyor |
+| **Antigravity** (uygulama, IDE, `agy`) | `~/.gemini/config/skills/turkce-usta/` | Ortak `~/.agents/skills/` klasörü de okunur |
+| **Gemini CLI** | `gemini skills install https://github.com/yigityildiz0/turkce-usta` | Ya da `~/.gemini/skills/turkce-usta/` klasörüne açın |
+| **DeepSeek Harness** | `~/.dsh/skills/turkce-usta/` | Belgeye göre destekleniyor, burada denenmedi |
+| **Qwen Code** | `~/.qwen/skills/turkce-usta/` | Belgeye göre destekleniyor, burada denenmedi |
+| **Kimi Code** | `~/.kimi-code/skills/turkce-usta/` | Belgeye göre destekleniyor, burada denenmedi |
 
-### Claude Code
+<details open>
+<summary><b>macOS ve Linux</b></summary>
 
-macOS / Linux:
+Claude Code için (başka bir ajanda yalnız klasör yolunu değiştirin):
 
 ```bash
 curl -L -o turkce-usta.zip https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip
@@ -319,74 +188,36 @@ mkdir -p ~/.claude/skills
 unzip -o turkce-usta.zip -d ~/.claude/skills
 ```
 
-Windows (PowerShell):
+</details>
+
+<details>
+<summary><b>Windows (PowerShell)</b></summary>
+
+Windows'ta komutları yapıştırmak için PowerShell penceresine sağ tıklamanız yeter. Claude Code için:
 
 ```powershell
 Invoke-WebRequest https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta.zip -OutFile turkce-usta.zip
 Expand-Archive turkce-usta.zip -DestinationPath "$HOME\.claude\skills" -Force
 ```
 
-You should end up with `~/.claude/skills/turkce-usta/SKILL.md`. Restart Claude Code. The skill now activates on its own for long Turkish text; you can also call it with `/turkce-usta`.
-
-<details>
-<summary><b>Codex and ChatGPT desktop</b></summary>
-
-Extract the archive into the user skills folder. Codex reads `~/.agents/skills/`; the older `~/.codex/skills/` is still read for backward compatibility.
-
-```bash
-mkdir -p ~/.agents/skills
-unzip -o turkce-usta.zip -d ~/.agents/skills
-```
-
-On Windows the target is `"$HOME\.agents\skills"`. Restart Codex.
+Codex için hedef klasör `"$HOME\.agents\skills"`, Antigravity için `"$HOME\.gemini\config\skills"` olur.
 
 </details>
 
-<details>
-<summary><b>Gemini CLI and Antigravity</b></summary>
+**Kurulduğunu nasıl anlarsınız?** Ajanı kapatıp yeniden açın. Ardından `~/.claude/skills/turkce-usta/SKILL.md` dosyasının var olduğunu görmelisiniz (klasör iç içe `turkce-usta/turkce-usta/` olmasın). Sonra ajana uzun bir Türkçe metin yazdırın ya da `/turkce-usta` yazın. Gemini CLI'da `/skills list` komutu da listeyi gösterir.
 
-Gemini CLI can install straight from the repository:
+<a id="kullanim"></a>
 
-```bash
-gemini skills install https://github.com/yigityildiz0/turkce-usta
-```
+## Nasıl kullanılır?
 
-This installs to your user profile; add `--scope workspace` to install it only for the current project. Alternatively, extract the archive into `~/.gemini/skills/` (or the shared `~/.agents/skills/`). In an open session, run `/skills reload` to refresh the list.
+Skill dört kipte çalışır. Kip belirtmezseniz `düzelt` çalışır.
 
-Antigravity's app, IDE and CLI share the global folder `~/.gemini/config/skills/`. Extract the archive there and keep the folder name `turkce-usta`.
-
-</details>
-
-<details>
-<summary><b>claude.ai</b></summary>
-
-1. Download `turkce-usta.zip`; do not extract it.
-2. Go to **Customize → Skills → Add → Upload** and choose the zip. Code execution must be enabled.
-3. Ask for Turkish text or an edit, or type `/turkce-usta`.
-
-</details>
-
-<details>
-<summary><b>ChatGPT and Gemini (web)</b></summary>
-
-**ChatGPT:** skill upload is available in Business, Enterprise and Edu workspaces where an admin has enabled it: **Plugins → Skills → Add → Upload from your computer**.
-
-**Gemini (web):** use **Customize → Skills → Create → Upload** and upload the `turkce-usta` folder or the zip. Gemini takes one skill at a time and expects `SKILL.md` at the root of the upload.
-
-Menu names on hosted platforms change often; if a path differs, check that platform's current documentation.
-
-</details>
-
-## Usage
-
-| Mode | When | What you get back |
+| Kip | Ne zaman | Ne döner |
 |---|---|---|
-| `yaz` | New text | Text only; no preface or closing comment |
-| `düzelt` (default, "Türkçeleştir") | Existing or translated text | Cleaned text; no explanation unless asked |
-| `denetle` | "Where is it off?" | Quoted findings: **K** definite error, **Ç** translation or AI trace, **Ü** style suggestion |
-| `imla` | Spelling and punctuation questions | Corrected text plus a `Yanlış → Doğru → Kural` (Wrong → Right → Rule) table |
-
-Without a mode, the skill works in `düzelt` mode and returns only the cleaned text.
+| `yaz` | Sıfırdan yeni bir metin | Yalnız metin; ön söz ve kapanış yorumu yok |
+| `düzelt` (varsayılan, "Türkçeleştir") | Var olan ya da çevrilmiş bir metin | Temiz metin; istemedikçe açıklama yok |
+| `denetle` | "Nerede bozuk?" sorusu | Alıntılı bulgu listesi: **K** kesin hata, **Ç** çeviri ya da YZ izi, **Ü** üslup önerisi |
+| `imla` | Yazım ve noktalama sorusu | Düzeltilmiş metin ve `Yanlış → Doğru → Kural` tablosu |
 
 ```text
 /turkce-usta düzelt: Bu yeni özellik, kullanıcıların kendi verilerini daha etkili bir şekilde yönetmelerine olanak sağlayarak önemli bir rol oynamaktadır.
@@ -397,52 +228,422 @@ Without a mode, the skill works in `düzelt` mode and returns only the cleaned t
 ```
 
 ```text
-/turkce-usta denetle: (paste your text here)
-```
-
-```text
 /turkce-usta imla: Sende yarınki toplantıya gelecekmisin?
 ```
 
-On platforms that activate it automatically, a plain request such as "Bu e-postayı doğallaştır" (make this e-mail sound natural) is enough.
+Kendiliğinden devreye giren uygulamalarda düz bir istek de yeter: "Bu e-postayı doğallaştır." Kısa sohbet yanıtlarında, kodda ve kod yorumunda skill devreye girmez; zorlamak için `/turkce-usta` yazın.
 
-## The `denetle.py` checker
+<a id="nasil-calisir"></a>
 
-A deterministic pre-scan that the skill runs in step 2 when it can execute code. Python 3, standard library only.
+## Nasıl çalışır?
+
+Burası biraz daha teknik. İsterseniz atlayıp [deney sonuçlarına](#deney) geçebilirsiniz.
+
+### Fikir: kısıt değil envanter
+
+Skill'in dayandığı gözlem şu: Türkçe yapay zekâ metnini ele veren şey çoğu zaman kelimeler değil, tekdüzeliktir. Cümlelerin hepsi özne, nesne, yüklem sırasıyla kurulur; ilişkiler hep *ve*, *ama*, *çünkü* ile bağlanır; boylar birbirine yakındır. İngilizce "humanizer" araçları *delve* ya da *crucial* gibi kelimeleri arar, Türkçede bunların karşılığı olmadığı için bu sorunu görmezler.
+
+Bu gözlem bağımsız bir kaynakla kesinleştirilmedi. Skill'in kataloğu da bunu saklamaz: her örüntü bir kanıt etiketi taşır (bağımsız çalışma, topluluk rehberi, ticari satıcı ya da ölçülmemiş gözlem).
+
+Bu yüzden 4. sürümden beri skill modele yasak liste vermez. *Lakin*, *zira*, *hâlbuki*, *gelgelelim* dâhil her kelime serbesttir. Seçimin ölçütü tek: Seçilen biçim o cümlede en iyi işi görüyor mu?
+
+| | Yasak listesi (tipik humanizer) | Envanter (Türkçe Usta) |
+|---|---|---|
+| Modele verilen | Kaçınılacak kelime ve kalıplar | Cümle türleri, bağlayıcılar, ekler, noktalama kuralları ve Türkçe YZ örüntü kataloğu |
+| Nadir bağlaçlar | Çoğu zaman yasak ya da bütçeli | Serbest; yalnız aynı bağlayıcının yakın tekrarı bildirilir |
+| Seçimin ölçütü | "Listede var mı?" | "Bu biçim o cümlede en iyi işi görüyor mu?" |
+
+### Dört adım
+
+```mermaid
+flowchart TD
+    A["İstek"] --> B{"Uzun ya da başkasına<br/>gidecek Türkçe metin mi?"}
+    B -- "Hayır: kısa sohbet yanıtı,<br/>kod ya da kod yorumu" --> Z["Skill gerekmez"]
+    B -- "Evet ya da kullanıcı<br/>'Türkçeleştir', 'düzelt', 'imla' dedi<br/>veya /turkce-usta yazdı" --> M["Kipi seç:<br/>yaz, düzelt, denetle, imla"]
+    M --> S1["Adım 1 · Taslak<br/>okur, mecra, sicil, hitap"]
+    S1 --> S2["Adım 2 · Örüntü taraması<br/>12 numaralı katalog<br/>ve isteğe bağlı denetle.py"]
+    S2 --> S3["Adım 3 · Çeşitlendirme<br/>cümle türü, bağlayıcı,<br/>ek, ritim"]
+    S3 --> S4["Adım 4 · Noktalama ve TDK"]
+    S4 --> L{"Olgu kilidi:<br/>her olgu, sayı ve<br/>atıf yerinde mi?"}
+    L -- "Hayır" --> S3
+    L -- "Evet" --> R["Bir kez sesli okur gibi oku"]
+    R --> O["Çıktı: moda göre yalnız metin<br/>ya da bulgu listesi"]
+```
+
+- Skill'in açıklaması, uzun ya da başkasına gidecek Türkçe metinde istenmese de kullanılmasını söyler.
+- Düzeltmede 1. adımın taslağı kaynak metindir.
+- 2. adımın bulguları ipucudur, hüküm değildir.
+
+<details>
+<summary><b>Değişmez üç kural ve varsayılan yazı tercihleri</b></summary>
+
+Yaratıcılık serbesttir. Şu üçü serbest değildir, çünkü bozulduklarında metin yanlış olur:
+
+| Değişmez | Anlamı |
+|---|---|
+| TDK yazım ve dil bilgisi | Ek uyumu, özne-yüklem uyumu, anlatım bozukluğu, yazım ve noktalama |
+| Olgu kilidi | Olgu, sayı, atıf, kesinlik derecesi (*muhtemelen*, *kesinlikle*) ve neden-sonuç sırası kaynaktaki gibi kalır |
+| Kullanıcının talimatı ve sesi | Verilen sınıra uyulur; kullanıcının cümle boyu, hitabı ve kelime düzeyi benimsenir |
+
+Kullanıcı kendi tercihini vermediyse geçerli olan varsayılanlar:
+
+- Yüklem varsayılan olarak sondadır; devrik cümle vurgu ya da ses için bilinçli seçilir.
+- Kısa ve net cümle ağırlıklıdır, ama boylar karışıktır. Edilgen çatı ve *-mektedir* yığılmaz.
+- Çeviri kokan kalıp, boş giriş ve özet kapanış yoktur. Asıl istek başa gelir.
+- Akademik metin, sunum, klinik metin ve resmî yazışmada emoji kullanılmaz.
+
+</details>
+
+### Komşu cümleye bakmak
+
+Tekdüzelik tek bir cümlede görünmez; cümleler yan yana gelince ortaya çıkar. Bu yüzden skill her cümleye önceki ve sonraki cümleyle birlikte bakar. `denetle.py` betiği aynı mantığı sayılarla uygular:
+
+| Neye bakar | Ne zaman bildirir | Bulgu adı |
+|---|---|---|
+| Üst üste gelen cümle başları | Üç cümle aynı kelimeyle açılıyorsa | `cümle-açılışı` |
+| Cümle boyları | En az altı cümlede boylar birbirine çok yakınsa (değişkenlik %30'un altında) | `tekdüze-boy` |
+| Aynı bağlayıcının sıklığı | Bağlayıcı, metin uzunluğuna göre bulunan eşikten çok geçiyorsa | `geçiş-tekrarı` |
+| Paragraf açılışları | Üç paragraf art arda geçiş sözüyle (*ancak*, *ayrıca*, *öte yandan*...) başlıyorsa | `paragraf-geçişi` |
+| Aynı sözcüğün gövdesi | Üç cümlelik bir pencerede aynı gövdeden üç kullanım varsa | `içerik-tekrarı` |
+| Yüklem eki | En az iki cümlede ve cümlelerin en az yarısında *-maktadır* ya da *-mektedir* varsa (akademik, resmî, kurumsal ve teknik sicilde en az üç cümlede) | `makta-yığılması` |
+| Zarf-fiil zinciri | Bir cümlede üç *-arak* ya da *-erek* varsa | `ulaç-yığılması` |
+
+Gövde bulma, her kelimeden hâl, iyelik ve çokluk ekini en çok birer kez soyar; fiilde kip ekini ayrı dener. Yani *sistem*, *sistemin* ve *sistemi* aynı gövdeden sayılır. Özel adlar ve *ve*, *ile*, *için* gibi durak sözcükler hesaba girmez.
+
+<details open>
+<summary><b>Gerçek çalıştırma: cümle başları, boy ve bağlayıcı</b></summary>
+
+Metin (altı cümle, tek paragraf):
+
+> Kütüphane yeni salonu açtı. Kütüphane çocuklar için okuma saatleri düzenliyor. Kütüphane hafta sonu da hizmet veriyor. Ancak salon henüz tam dolmadı. Ancak okuma saatlerine katılım artıyor. Ancak hafta sonu mesaisi ek personel gerektiriyor.
+
+```text
+blog | 33 kelime | 6 cümle | 4 bulgu
+1:1 [Ç] tekdüze-boy  6 cümlenin boyu birbirine çok yakın (ortalama 6 kelime, değişkenlik %17). Kısa ve uzun cümleyi karıştır.
+1:80 [Ü] cümle-açılışı  Üç cümle aynı kelimeyle açılıyor. Bilinçli tekrarsa koru. → "Kütüphane"
+1:191 [Ü] cümle-açılışı  Üç cümle aynı kelimeyle açılıyor. Bilinçli tekrarsa koru. → "Ancak"
+1:191 [Ü] geçiş-tekrarı  «ancak» 3 kez kullanılmış. İlişkinin türünü adlandıran başka bir bağlayıcı, ek ya da cümle türü dene.
+```
+
+Aynı bilgiler, çeşitlendirilmiş hâliyle (bu hâl elle yazıldı; betik denetiminden geçirildi):
+
+> Kütüphane yeni salonunu açtı. Salon henüz tam dolmadı; buna karşılık çocuklar için düzenlenen okuma saatlerine katılım artıyor. Hafta sonu da hizmet veren kütüphane, ne var ki bu mesai için ek personel istiyor.
+
+```text
+blog | 32 kelime | 3 cümle | 0 bulgu
+```
+
+Neler değişti? Bilgiler korundu; ama üç yalın cümle tek ritimde ilerlemek yerine kısa, uzun, uzun diye açıldı. *Ancak* üç kez tekrarlanmak yerine *buna karşılık* ve *ne var ki* oldu; ilkini bir noktalı virgül taşıyor.
+
+</details>
+
+<details>
+<summary><b>Gerçek çalıştırma: aynı gövdenin tekrarı</b></summary>
+
+> Yeni sistem hızlı çalışıyor. Sistemin kurulumu da kolay. Kurulum sistemi bozmuyor.
+
+```text
+blog | 11 kelime | 3 cümle | 1 bulgu
+1:66 [Ü] içerik-tekrarı  Üç cümlede «sistem» gövdesine yakın 3 kullanım var. Terim veya bilinçli tekrarsa koru. → "sistemi"
+```
+
+Bir terim gerçekten terimse, yani metin boyunca aynı kalması gereken bir sözcükse bulgu görmezden gelinir. Değilse şöyle toparlanır:
+
+> Yeni sistem hızlı çalışıyor, kurulumu da kolay. Üstelik kurulum, mevcut düzene zarar vermiyor.
+
+```text
+blog | 13 kelime | 2 cümle | 0 bulgu
+```
+
+</details>
+
+### Cümle ve bağlaç envanteri
+
+Skill'in elindeki malzeme iki büyük başvuru dosyasında durur. İkisi de TDK Yazım Kılavuzu ve dil bilgisi kaynaklarına dayanır; kaynaklar dosyaların sonunda listelidir.
+
+```mermaid
+mindmap
+  root((Cümle türleri))
+    Yükleme göre
+      Fiil cümlesi
+      İsim cümlesi
+    Dizilişe göre
+      Kurallı
+      Devrik
+      Eksiltili
+    Anlama göre
+      Olumlu ve olumsuz
+      Soru ve sözde soru
+      Ünlem
+      Emir, istek, şart, gereklilik
+    Yapıya göre
+      Basit
+      Birleşik
+      Sıralı
+      Bağlı
+      Karma
+```
+
+Bağlaçlar da ilişkinin türüne göre gruplanır: karşıtlık, neden, sonuç, ekleme, seçenek, koşul, zaman, açıklama, örnekleme ve vurgu. Karşıtlık için bile tek bir *ama* yoktur; *oysa*, *ne var ki*, *hâlbuki* ve *lakin* ayrı nüanslar taşır. Ayrıntılar [11-cumle-turleri.md](references/11-cumle-turleri.md) ve [03-baglaclar-ve-gecisler.md](references/03-baglaclar-ve-gecisler.md) dosyalarında.
+
+### Başvuru dosyaları
+
+Model yalnız işin gerektirdiği dosyayı açar; bütün klasörü bağlamına yüklemez.
+
+```mermaid
+flowchart LR
+    SK["SKILL.md<br/>4 adımlı akış"]
+    SK --> P["Örüntü taraması"]
+    SK --> V["Çeşitlendirme"]
+    SK --> T["Noktalama ve TDK"]
+    SK --> X["Bağlam"]
+    P --> R12["12 YZ örüntü kataloğu"]
+    P --> R08["08 Çeviri izleri<br/>ve olgu kilidi"]
+    P --> R13["13 Dilden bağımsız<br/>ilkeler"]
+    V --> R11["11 Cümle türleri"]
+    V --> R03["03 Bağlaç envanteri"]
+    V --> R02["02 Ekler, kipler,<br/>ses olayları"]
+    V --> R04["04 Söz varlığı<br/>ve çeşitlilik"]
+    V --> R05["05 Anlatım ve ritim"]
+    V --> R01["01 Cümle ve<br/>bilgi yapısı"]
+    T --> R10["10 Noktalama"]
+    T --> R07["07 Ayrıntılı TDK yazımı"]
+    X --> R09["09 Sicil ve örnekler"]
+    X --> R06["06 Seslendirme ve<br/>video metni"]
+```
+
+<details>
+<summary><b>13 başvuru dosyası ve hangisinin ne zaman açıldığı</b></summary>
+
+| Dosya | Ne zaman |
+|---|---|
+| [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) | Örüntü taraması; yaşayan katalog ve güncelleme yöntemi |
+| [11-cumle-turleri.md](references/11-cumle-turleri.md) | Cümle türleri ve çeşitleme |
+| [03-baglaclar-ve-gecisler.md](references/03-baglaclar-ve-gecisler.md) | Bağlaç envanteri: anlam grupları, nüans, noktalama |
+| [10-noktalama.md](references/10-noktalama.md) | TDK noktalama, kesme, sayı ve tarih, de/da/ki/mi |
+| [01-cumle-ve-bilgi-yapisi.md](references/01-cumle-ve-bilgi-yapisi.md) | Söz dizimi, odak, sola dallanma, anlatım bozuklukları |
+| [02-ekler-kipler-ve-ses-olaylari.md](references/02-ekler-kipler-ve-ses-olaylari.md) | Ek sırası ve uyumu, kip, görünüş, çatı |
+| [04-soz-varligi-ve-cesitlilik.md](references/04-soz-varligi-ve-cesitlilik.md) | Kelime seçimi, yakın anlam, tekrar, kof fiiller, deyim |
+| [05-anlatim-duygu-ve-ritim.md](references/05-anlatim-duygu-ve-ritim.md) | Duygu, ikileme, söz sanatı, açılış-kapanış, ritim |
+| [06-seslendirme-ve-video-metni.md](references/06-seslendirme-ve-video-metni.md) | Kulak için yazım: video, podcast, seslendirme |
+| [07-tdk-yazim-ve-noktalama.md](references/07-tdk-yazim-ve-noktalama.md) | Ayrıntılı yazım: birleşik kelime, şapka, terim ekleri |
+| [08-yz-izleri-ve-olgu-kilidi.md](references/08-yz-izleri-ve-olgu-kilidi.md) | Çeviri izleri, yapısal tuzaklar, olgu kilidi, yanlış pozitifler |
+| [09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) | Sicil profilleri, resmî yazışma, önce-sonra örnekleri |
+| [13-dil-bagimsiz-ilkeler.md](references/13-dil-bagimsiz-ilkeler.md) | Karar önce yapısı, kısa bildirim biçimi, sade dil sınamaları, okunabilirlik |
+
+</details>
+
+<details>
+<summary><b>Türkçe YZ örüntü kataloğuna kısa bakış (Y1-Y9, S1-S8, B1-B4)</b></summary>
+
+Burada yalnız kısa adlar var; örnekli, karşı hamleli ve kanıt etiketli tablonun tamamı [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) dosyasında. Bir örüntüyü bulmak hüküm değildir: Tek bir iz metni "yapay" yapmaz, izlerin birikmesi yapar.
+
+| Grup | Örüntüler |
+|---|---|
+| Yapı ve ritim | Y1 tek kalıp cümle · Y2 *ve, ama, çünkü* üçlüsüne çökme · Y3 tek tip cümle boyu · Y4 cümle başı geçiş yığını · Y5 `-arak` zinciri · Y6 `-mektedir` ve edilgen yığını · Y7 özet kapanış · Y8 mekanik üçleme · Y9 retorik soru-cevap |
+| Söz ve kalıp | S1 "sadece X değil, aynı zamanda Y" · S2 şişirilmiş önem, kof fiil · S3 çeviri bağlayıcıları (*bu bağlamda*, *söz konusu*) · S4 boş giriş · S5 sohbet artığı · S6 kalıp vurgu · S7 belirsiz atıf · S8 aforizma kapanışı |
+| Biçim | B1 ara söz olarak uzun tire · B2 Markdown aşırılığı · B3 İngilizce başlık büyük harfi · B4 Oxford virgülü |
+
+</details>
+
+<a id="deney"></a>
+
+## Deney sonuçları: gerçekten işe yarıyor mu?
+
+Kısa cevap: **skill yapay zekâ izini belirgin biçimde azalttı ve genel tercihte küçük bir üstünlük sağladı; olgu sadakatinde ise küçük bir kayıp gördük.** Bu, tek koşulluk bir ön deneydir. Sonuçlar yön gösterir, kanıt değildir.
+
+### Nasıl yapıldı?
+
+```mermaid
+flowchart LR
+    G["8 yazı görevi<br/>sohbet, şiir, hikâye, blog,<br/>e-posta, dilekçe, düzeltme,<br/>seslendirme"] --> K["Skill kapalı<br/>yalnız görev"]
+    G --> A["Skill açık<br/>SKILL.md ve 3 başvuru dosyası<br/>komuta gömülü"]
+    K --> M["3 model yapılandırması<br/>(Codex CLI)"]
+    A --> M
+    M --> R["24 çift cevap<br/>A ve B rastgele sırada"]
+    R --> Y["Kör yargıç<br/>hangisinin skill'li olduğunu bilmez"]
+    R --> D["denetle.py<br/>otomatik sayım"]
+```
+
+- **Görevler:** sohbet yanıtı, şiir, kısa hikâye, blog yazısı, iş e-postası, resmî dilekçe, yapay kokan bir metni düzeltme (olgu kilidi sınaması) ve seslendirme metni. Metinleri [docs/deney/gorevler.json](docs/deney/gorevler.json) dosyasında bulabilirsiniz.
+- **Modeller:** `gpt-6.3-astra` (düşük efor), `gpt-6.2-sol` (orta ve yüksek efor). Hepsi Codex CLI üzerinden, araçsız ve salt okuma kipinde çalıştı.
+- **Yargıç:** Claude Sonnet 5.5. Test edilen modellerden farklı bir aile olduğu için seçildi. Çiftlerin A/B sırası rastgeleydi ve yargıç hangi adayın skill'li olduğunu bilmiyordu. Dört ölçütte karar verdi: doğallık, yapay zekâ izinin azlığı, talimata ve olgulara sadakat, genel tercih.
+- **Ham veri:** bütün çıktılar, yargıç girdileri, yanıtları ve gizli anahtar [docs/deney](docs/deney) klasöründe.
+
+### Kör yargıcın kararı (24 çift)
+
+| Ölçüt | Skill açık kazandı | Skill kapalı kazandı | Eşit | İşaret testi p |
+|---|---:|---:|---:|---:|
+| Daha az yapay zekâ izi | **12** | 1 | 11 | 0,003 |
+| Daha doğal | **15** | 6 | 3 | 0,08 |
+| Genel tercih | **15** | 9 | 0 | 0,31 |
+| Talimata ve olgulara daha sadık | 0 | **3** | 21 | 0,25 |
+
+| Yapılandırma | Genel tercih: skill açık / kapalı |
+|---|---|
+| `gpt-6.3-astra`, düşük efor | **7** / 1 |
+| `gpt-6.2-sol`, orta efor | **6** / 2 |
+| `gpt-6.2-sol`, yüksek efor | 2 / **6** |
+
+**Nasıl okunmalı?**
+- **Yapay zekâ izi** tek anlamlı sonuç. Yargıcın 13 kesin kararından 12'si skill'li metin lehine, 11 çift de eşit çıktı. Yani fark, olduğu yerde net.
+- **Doğallık** aynı yönde ama sınırda (p = 0,08).
+- **Genel tercih** skill'li metinden yana ama tutarsız: yüksek eforlu `gpt-6.2-sol` yapılandırmasında skill kaybetti. Bu yüzden "her modelde daha iyi" demiyoruz.
+- **Sadakat** tek ölçüt ki skill geride. Üç çiftin ikisi düzeltme görevinde (Örnek 3), biri bir dilekçenin adres yerleşiminde. Skill'in olgu kilidi bu kaymayı yasaklıyor; model yine de tam uymadı.
+
+### Otomatik ölçüm (`denetle.py`)
+
+| Yapılandırma | Skill kapalı | Skill açık |
+|---|---:|---:|
+| `gpt-6.3-astra`, düşük efor | 0,65 | 0,33 |
+| `gpt-6.2-sol`, orta efor | 0,64 | 1,61 |
+| `gpt-6.2-sol`, yüksek efor | 1,15 | 1,01 |
+
+Değerler 100 kelimeye düşen bulgu sayısıdır (düşük iyi). Üç yapılandırmanın ikisinde düştü, birinde yükseldi: tek koşuda tutarlı bir yön göstermiyor. Betik kısa, düzenli biçimlerde de (şiir dizeleri, e-posta, dilekçe) uyarı verebildiği için bu sayıları tek başına hüküm saymıyoruz. Beş olgunun hepsi bütün düzeltme çıktılarında yerindeydi, fazladan sayı çıkmadı.
+
+### Sınırlar
+
+- **Tek koşu.** Her yapılandırma ve koşul için bir kez çalıştırıldı. 24 çift birbirinden bağımsız değil (aynı görevler, aynı modeller). İşaret testi yalnız bilgi amaçlı.
+- **Temiz bir "skill yok" tabanı kurulamadı.** Deney Codex CLI'da çalıştı ve Codex, yazarın kişisel `AGENTS.md` dosyasını da yükledi. Bu dosyada kısa bir Türkçe yazı kuralı özeti var. Yani "kapalı" koşul çıplak bir model değil, kısa kural özetli bir modeldir. Bu, farkı olduğundan küçük gösteriyor olabilir. Kişisel talimatsız ortamda deneyi yineleyen biri farklı sonuç alabilir.
+- **Yargıç tek model.** Claude Sonnet 5.5, yazarın genel talimat dosyasını da görüyordu; tercihleri bu yüzden bir ölçüde yazarın zevkine kaymış olabilir.
+- **"Skill açık" koşulu gerçek kullanımın bir yakınlaştırması.** SKILL.md ve üç başvuru dosyası komuta gömüldü. Gerçek bir ajan başvuru dosyalarını gerektikçe açar, 2. adımdaki `denetle.py` taramasını da çalıştırabilir; salt okuma kipindeki modellerde bu mümkün değildi.
+- **Yalnız GPT modelleri denendi.** Claude (Haiku, Sonnet) koşusu için komut satırı oturumu açık değildi; Gemini ve Antigravity ajanlarını otomatik çağırmak platform şartlarıyla uyuşmuyor. Üstelik Codex'in kullanım sınırı dolduğu için ek tekrarlar yarıda kaldı.
+
+Bu sınırlar yüzünden en doğru okuma şu: skill'in yararı yapay zekâ izinin azalmasında görünüyor, olgu kilidinin ise modelin dikkatine bırakılmaması gerekiyor. Düzeltme görevlerinde çıktıyı kaynakla yan yana okuyun.
+
+### Kendiniz yineleyin
 
 ```bash
-python -B scripts/denetle.py text.md --sicil blog
-python -B scripts/denetle.py script.txt --sicil seslendirme --json
-cat text.txt | python -B scripts/denetle.py - --sicil sohbet
+cd docs/deney
+python hazirla.py                              # görevleri ve iki komut metnini üretir (uretilen/)
+bash kos_codex.sh sol-medium gpt-6.2-sol medium   # iki koşulu çalıştırır, ham/ klasörüne yazar
+python analiz.py ham sonuc.json                # denetle.py ile ölçer
+python yargic_hazirla.py                       # körleştirilmiş yargıç girdilerini ve gizli anahtarı üretir
+python yargic_say.py                           # yargıç yanıtlarını (yargic/yanit-*.json) sayar
+```
+
+Yargıç adımı elle yapılır: `yargic/<ad>.md` dosyasını bir modele verin, JSON yanıtını `yargic/yanit-<ad>.json` olarak kaydedin.
+
+<a id="elle-yazilmis-ornekler"></a>
+
+## Elle yazılmış başvuru örnekleri
+
+Bunlar skill için yazılmış başvuru örnekleridir, model çıktısı değildir ([09-sicil-ve-ornekler.md](references/09-sicil-ve-ornekler.md) dosyasından). Her "sonra" metni, "önce" metnindeki olguları, koşulları ve atıfları korur.
+
+<details>
+<summary><b>Aşırı zenginleştirilmiş iş mesajı</b> (sorun nadir bağlaç değil)</summary>
+
+| Önce | Sonra |
+|---|---|
+| Dosyayı gönderecektik, lakin imza tamamlanmadı. Bugün iletemiyoruz, zira imza eksik. İmza tamamlanınca dosyayı iletme nezaketini gösterebilir misiniz? | Dosyayı gönderecektik ama imza eksik olduğu için bugün gönderemiyoruz. İmza tamamlanınca dosyayı gönderir misiniz? |
+
+**Ne değişti?** Sorun *lakin* ya da *zira* kelimesinin kendisi değil: Aynı gerekçe iki kez söyleniyor, rica da yapmacık bir kalıba bürünüyor.
+
+</details>
+
+<details>
+<summary><b>Teknik ve ürün anlatımı</b> (boş giriş, şişirilmiş önem, özet kapanış)</summary>
+
+**Önce**
+
+> Günümüzün hızla değişen dijital dünyasında, veritabanı önbelleklemesi sistem performansı açısından kritik bir önem taşımaktadır. Bu bağlamda Redis, düşük gecikmeli yanıtlar sunarak kullanıcı deneyimini üst seviyeye çıkarmada kilit bir rol oynamaktadır. Ayrıca API’ya gelen gereksiz yükü azaltmaktadır. Sonuç olarak, doğru yapılandırılmış bir önbellek katmanı sadece hızı artırmakla kalmaz, aynı zamanda sunucu maliyetlerini de düşürmektedir.
+
+**Sonra**
+
+> Veri tabanı önbelleği sistem performansı için kritik. Redis, düşük gecikmeli yanıtlarla kullanıcı deneyimini iyileştirmede önemli rol oynar ve API’ye binen gereksiz yükü azaltır. Önbellek doğru yapılandırıldığında sistem hızlanır, sunucu maliyetleri düşer.
+
+**Ne değişti?** Giriş ve geçiş dolgusu kalktı. Düşük gecikme, gereksiz yük ve doğru yapılandırma koşulu korundu; sorgu oranı ya da sayfa açılış süresi uydurulmadı.
+
+</details>
+
+<details>
+<summary><b>Destek yanıtı</b> (sohbet artığı)</summary>
+
+**Önce**
+
+> Harika bir soru! Girişte yaşadığınız sorunun ne kadar zorlayıcı olduğunu çok iyi anlıyorum. Şifre sıfırlama bağlantınızın çalışmaması tarayıcı çerezlerinden kaynaklanıyor olabilir. Çözüm için tarayıcı geçmişini temizleme işlemini gerçekleştirin ve yeni bir gizli pencere açın. Umarım faydalı olmuştur!
+
+**Sonra**
+
+> Şifre sıfırlama bağlantısındaki sorun tarayıcı çerezlerinden kaynaklanıyor olabilir. Tarayıcı geçmişini temizleyin ve yeni bir gizli pencere açın.
+
+**Ne değişti?** Sorun ve iki adım başa alındı. Olası neden yine olası; yanıt kendini doğrulanmış bir çözüm gibi sunmuyor.
+
+</details>
+
+<details>
+<summary><b>Kurumsal duyuru ve imla</b> (kesme, saat, ondalık virgül)</summary>
+
+**Önce**
+
+> Sosyal Güvenlik Kurumu’na yapılan başvurular saat 17:30’a kadar kabul edilmektedir. Ayrıca 657 sayılı Devlet Memurları Kanunu’ndan doğan haklarınız saklı tutulmuştur ve haklarınızdan vaz geçmeniz söz konusu değildir. %12.5 oranındaki kesinti de önümüzdeki ay düzeltilecektir.
+
+**Sonra**
+
+> Sosyal Güvenlik Kurumuna yapılan başvurular saat 17.30’a kadar kabul edilir. 657 sayılı Devlet Memurları Kanunu’ndan doğan haklarınız saklıdır. Haklarınızdan vazgeçmeniz söz konusu değildir. %12,5 oranındaki kesinti gelecek ay düzeltilecek.
+
+**Ne değişti?** Kurum adına kesme konmadı, saat noktayla, ondalık virgülle yazıldı, *vazgeçmek* bitişik yazıldı. Kanun adındaki kesme kaldı.
+
+</details>
+
+<details>
+<summary><b>Kısa sosyal medya duyurusu</b></summary>
+
+**Önce**
+
+> Büyük bir heyecanla duyuruyoruz! Atölyenin kayıt süreci başladı. Son başvuru tarihi 18 Mayıs. Ayrıntılı bilgiye profilimizde bulunan bağlantı üzerinden ulaşabilirsiniz.
+
+**Sonra**
+
+> Atölye kayıtları açıldı.
+>
+> Son başvuru 18 Mayıs. Ayrıntılar profilimizdeki bağlantıda.
+
+**Ne değişti?** İlk satır haberi veriyor. Son tarih ve ayrıntıların yeri aynı; ücret, kontenjan ya da saat hakkında yeni bilgi eklenmedi.
+
+</details>
+
+Diğer örnekler (uzun sıfat-fiil öbeği, duygu ve geçmiş zaman, dilekçede talep, akademik öz) [09-sicil-ve-ornekler.md §5](references/09-sicil-ve-ornekler.md#5-önce-ve-sonra) bölümünde.
+
+<a id="denetle"></a>
+
+## `denetle.py` denetim betiği
+
+Skill'in, kod çalıştırabildiğinde 2. adımda kullandığı ön tarama. Python 3 ve yalnız standart kütüphane yeter; ağ erişimi ve dış paket gerekmez.
+
+```bash
+python -B scripts/denetle.py metin.md --sicil blog
+python -B scripts/denetle.py senaryo.txt --sicil seslendirme --json
+cat metin.txt | python -B scripts/denetle.py - --sicil sohbet
 ```
 
 ```mermaid
 flowchart LR
-    I["UTF-8 file<br/>or stdin"] --> S["Split into paragraphs,<br/>headings, sentences<br/>(code, tables, link targets<br/>and quotes skipped)"]
-    S --> C1["Spelling<br/>de/da, ki, mi, apostrophes,<br/>numbers, times"]
-    S --> C2["Dashes, connector<br/>repetition, paragraph<br/>transitions"]
-    S --> C3["Sentence checks<br/>stock phrases, openings,<br/>closings, -arak, -mektedir,<br/>uniform length, voice-over"]
-    S --> C4["Content-word<br/>repetition"]
-    C1 --> R["Findings sorted<br/>K → Ç → Ü"]
+    I["UTF-8 dosya<br/>ya da standart girdi"] --> S["Paragraf, başlık<br/>ve cümlelere ayır<br/>(kod, tablo, bağlantı hedefi<br/>ve alıntı atlanır)"]
+    S --> C1["Yazım<br/>kesme, sayı, saat,<br/>birleşik fiil"]
+    S --> C2["Çizgi, bağlayıcı<br/>tekrarı, paragraf<br/>geçişleri"]
+    S --> C3["Cümle denetimleri<br/>kalıp, açılış, kapanış,<br/>-arak, -mektedir,<br/>tek tip boy, seslendirme"]
+    S --> C4["İçerik kelimesi<br/>tekrarı"]
+    C1 --> R["Bulgular sıralanır<br/>K, Ç, Ü"]
     C2 --> R
     C3 --> R
     C4 --> R
-    R --> O["Text report or --json<br/>exit code 0 / 1 / 2"]
+    R --> O["Metin rapor ya da --json<br/>çıkış kodu 0, 1 ya da 2"]
 ```
 
-| Option or output | Values |
+| Seçenek ya da çıktı | Değerler |
 |---|---|
-| `--sicil` (alias `--register`) | `sohbet` (default), `blog`, `teknik`, `kurumsal`, `resmi`, `akademik`, `edebi`, `ux`, `seslendirme`, `sosyal` |
-| `--json` | Machine-readable report instead of text |
-| Finding types | `K` definite spelling error · `Ç` translation or AI trace · `Ü` style suggestion |
-| Exit codes | `0` no definite error · `1` definite spelling error found · `2` input or CLI error |
+| `--sicil` (eşi `--register`) | `sohbet` (varsayılan), `blog`, `teknik`, `kurumsal`, `resmi`, `akademik`, `edebi`, `ux`, `seslendirme`, `sosyal` |
+| `--json` | Metin yerine makinenin okuyacağı rapor |
+| Bulgu türleri | `K` kesin yazım hatası · `Ç` çeviri ya da YZ izi · `Ü` üslup önerisi |
+| Çıkış kodları | `0` kesin hata yok · `1` kesin yazım hatası var · `2` girdi ya da komut hatası |
 
-It covers part of the catalogue, not all of it, and it does not judge authorship or factual accuracy.
+Betik kataloğun bir kısmını kapsar, tamamını değil. Yazarlık ya da olgu doğruluğu hakkında karar vermez; bulgu bir ipucudur.
 
 <details>
-<summary><b>Sample run on <code>docs/ornek-metin.txt</code></b></summary>
+<summary><b><code>docs/ornek-metin.txt</code> üzerinde örnek çalıştırma</b></summary>
 
-[`docs/ornek-metin.txt`](docs/ornek-metin.txt) is a deliberately stilted 67-word paragraph written for this purpose (generic, no real text). The command and its complete output:
+[`docs/ornek-metin.txt`](docs/ornek-metin.txt), bu iş için bilerek yapay yazılmış 67 kelimelik bir paragraftır (genel, gerçek metin içermez). Komut ve çıktının tamamı:
 
 ```bash
 python -I scripts/denetle.py --sicil blog docs/ornek-metin.txt
@@ -459,155 +660,193 @@ blog | 67 kelime | 8 cümle | 7 bulgu
 1:248 [Ü] makta-yığılması  8 cümlenin 5 tanesinde «-maktadır» veya «-mektedir» var. → "oynamaktadır"
 ```
 
-Each line reads `line:column [type] finding-id  message → "matched text"`. The same paragraph also contains "Uzmanlara göre" (vague attribution, S7) and "sadece ... kalmaz, aynı zamanda" (S1, in a form the regex does not match); the script did not flag them.
+Her satır `satır:sütun [tür] bulgu-kimliği  mesaj → "eşleşen metin"` düzenindedir.
 
 </details>
 
 <details>
-<summary><b>JSON output fields</b></summary>
+<summary><b>JSON çıktısının alanları</b></summary>
 
-With `--json` the report is a single object:
+`--json` ile rapor tek bir nesne olarak gelir:
 
-| Field | Meaning |
+| Alan | Anlamı |
 |---|---|
-| `sicil` | Register used |
-| `kelime_sayisi`, `cumle_sayisi` | Word and sentence count |
-| `bulgu_sayisi` | Number of findings |
-| `bulgular[]` | Each finding: `kimlik` (finding id), `tur` (`K`/`Ç`/`Ü`), `satir`, `sutun` (line, column), `mesaj` (message), `ornek` (matched text) |
+| `sicil` | Kullanılan sicil |
+| `kelime_sayisi`, `cumle_sayisi` | Kelime ve cümle sayısı |
+| `bulgu_sayisi` | Bulgu sayısı |
+| `bulgular[]` | Her bulgu: `kimlik`, `tur` (`K`, `Ç` ya da `Ü`), `satir`, `sutun`, `mesaj`, `ornek` (eşleşen metin) |
 
 </details>
 
 <details>
-<summary><b>Tests and the v3 evaluation archive</b></summary>
+<summary><b>Testler</b></summary>
 
-Tests run from the repository root:
+Testler depo kökünden çalışır (21 test):
 
 ```bash
 python -I testler/denetle_test.py
 ```
 
-The [`docs/v3-degerlendirme-arsivi/`](docs/v3-degerlendirme-arsivi) folder keeps the blind evaluation data of v2.2.0 (6 models, 96 outputs) that was summarised in the v3 README; that evaluation has not been repeated for v4.
-
 </details>
 
-## Keeping the skill up to date
+## Skill'i güncel tutmak
 
-The catalogue in `12-yz-oruntuleri.md` is meant to grow with use. When a user says a text "sounds like AI", or the same pattern shows up a second time while editing, the agent follows §5 of that file:
+`12-yz-oruntuleri.md` kataloğu kullanıldıkça büyümek için tasarlandı. Kullanıcı bir metnin "yapay durduğunu" söylediğinde ya da düzeltmede aynı kalıp ikinci kez çıktığında ajan o dosyanın §5 yöntemini izler:
 
 ```mermaid
 flowchart TD
-    A["User: this sounds like AI<br/>or the same pattern appears twice"] --> B["Name the pattern in one sentence<br/>and keep a real example"]
-    B --> C["Add a dated line to<br/>§4 New observations"]
-    C --> D{"Seen in at least<br/>two separate texts?"}
-    D -- "No" --> W["Wait for more evidence"]
-    D -- "Yes" --> E["Move it to the table in §1-3<br/>with a number: Y10, S9, B5..."]
-    E --> F{"Catchable with<br/>a regular expression?"}
-    F -- "Yes" --> G["Add to denetle.py patterns<br/>and check on a sample file"]
-    F -- "No" --> H["Catalogue only"]
-    G --> I{"No longer seen in<br/>new model versions?"}
+    A["Kullanıcı: bu YZ gibi duruyor<br/>ya da aynı kalıp ikinci kez çıktı"] --> B["Örüntüyü bir cümleyle adlandır,<br/>gerçek bir örnek al"]
+    B --> C["§4 Yeni gözlemler bölümüne<br/>tarihli satır ekle"]
+    C --> D{"En az iki ayrı<br/>metinde görüldü mü?"}
+    D -- "Hayır" --> W["Yeni kanıt bekle"]
+    D -- "Evet" --> E["§1-3'teki tabloya numarasıyla taşı:<br/>Y10, S9, B5..."]
+    E --> F{"Düzenli ifadeyle<br/>yakalanabilir mi?"}
+    F -- "Evet" --> G["denetle.py desenlerine ekle,<br/>örnek dosyada doğrula"]
+    F -- "Hayır" --> H["Yalnız katalogda kalır"]
+    G --> I{"Yeni model sürümlerinde<br/>artık görülmüyor mu?"}
     H --> I
-    I -- "Yes" --> J["Mark 'retired' with a date,<br/>do not delete"]
+    I -- "Evet" --> J["Tarihli 'emekli' notu düş,<br/>silme"]
 ```
 
-Rules from §5: entries describe a pattern and the richer alternative, never "do not use word X"; long ban lists can pull a model toward the banned words (the file cites limited evidence for this). Outside §4, other files are changed only when the user asks.
+Her satır bir örüntüyü ve yerine geçecek zengin seçeneği tarif eder; "şu kelimeyi kullanma" türünden yasak eklenmez. Uzun yasak listeleri modeli adı geçen kelimeye çekebilir (dosya bunun için sınırlı kanıt gösteriyor).
 
-## FAQ
+**Paketlerin yenilenmesi.** Skill dosyaları değişince `python -I scripts/paket_uret.py` komutu `dist/` klasörüne iki zip ve `SHA256SUMS.txt` üretir. Yayında üçü de sürüme eklenir.
+
+## Sürüm geçmişi: neydi, ne oldu?
+
+```mermaid
+timeline
+    title Türkçe Usta'nın yolu
+    section 3.0 (1 Aralık 2026)
+        Yeniden tasarım : Bağlaç sıklığına göre bütçe ve işaretli kelimeler : Seslendirme ve söz varlığı başvuruları
+    section 4.0 (13 Aralık 2026)
+        Kısıt yerine malzeme : Bütçe kalktı, her bağlayıcı serbest : Cümle türleri, noktalama ve YZ örüntü kataloğu : Kısa dört adımlı akış
+    section 4.1 (13 Aralık 2026)
+        Dilden bağımsız ilkeler : Karar önce yapısı ve okunabilirlik : Yönlendirici ifadeler gözlem diline çevrildi
+    section 4.2 (14 Aralık 2026)
+        Yapay zekâya kurdurma ve paketler : KURULUM.md ve web paketi : Gerçek deney ve yeniden yazılan README
+```
 
 <details>
-<summary><b>Does it detect whether a text was written by AI?</b></summary>
+<summary><b>3.0 ile 4.0 arasında ne değişti?</b></summary>
 
-No. Neither the skill nor `denetle.py` judges authorship. The catalogue lists patterns that make Turkish sound monotonous or translated; finding one is a hint to revise, not proof of anything.
+| Alan | 3.0.0 | 4.0.0 |
+|---|---|---|
+| Yaklaşım | Nadir bağlaçlara bütçe (metin başına 1-2) | Sayı sınırı yok; yalnız aynı bağlayıcının yakın tekrarı bildirilir |
+| `SKILL.md` | Uzun kural metni | Kısa, dört adımlı akış; ayrıntı başvuru dosyalarında |
+| Devreye girme | Claude Code'da elle | Uzun ya da başkasına gidecek Türkçe metinde kendiliğinden; `/turkce-usta` yine çalışır |
+| Başvuru dosyaları | 9 dosya | 12 dosya (sonra 13): yeni `10-noktalama`, `11-cumle-turleri`, `12-yz-oruntuleri` |
+| `denetle.py` | `işaretli-bütçe`, `işaretli-tekrar` | Bunlar kalktı; yeni kalıp ve kapanış desenleri, tek tip cümle boyu denetimi |
+| Güncelleme | Yok | Yeni YZ örüntüsü eklemek için yerleşik yöntem |
+
+Tam liste: [CHANGELOG.md](CHANGELOG.md).
+
+</details>
+
+## SSS
+
+<details>
+<summary><b>Bir metni yapay zekânın yazıp yazmadığını tespit eder mi?</b></summary>
+
+Hayır. Ne skill ne de `denetle.py` yazarlık hakkında karar verir. Katalog, Türkçeyi tekdüze ya da çeviri kokulu gösteren örüntüleri listeler; birini bulmak düzeltme ipucudur, bir şeyin kanıtı değildir.
 
 </details>
 
 <details>
-<summary><b>Will it add facts, sources or numbers to make my text "richer"?</b></summary>
+<summary><b>Metnimi "zenginleştirmek" için olgu, kaynak ya da sayı ekler mi?</b></summary>
 
-No. The fact lock keeps every fact, number, attribution and degree of certainty from the source and adds nothing new. Where concrete data would help, it leaves a `[somut veri: ...]` placeholder; for a missing source, the catalogue suggests `[kaynak: ...]`.
-
-</details>
-
-<details>
-<summary><b>Will it replace foreign-origin words with "pure" Turkish ones?</b></summary>
-
-No. Living loanwords such as *sistem*, *detay*, *performans* are not forced into native Turkish, and native words are not rejected as "too new". Key terms stay the same throughout a text.
+Hayır. Olgu kilidi kaynaktaki her olguyu, sayıyı, atfı ve kesinlik derecesini korur, yeni bilgi eklemez. Somut veri işe yarayacaksa `[somut veri: ...]` yer tutucusu bırakır.
 
 </details>
 
 <details>
-<summary><b>Does it flatten academic or official writing into a casual tone?</b></summary>
+<summary><b>Yabancı kökenli kelimeleri öz Türkçeyle değiştirir mi?</b></summary>
 
-No. Each register has its own profile. In academic and official text, passive voice and *-dır* stay as the register requires; chat does not get official phrasing either.
-
-</details>
-
-<details>
-<summary><b>Do I need Python?</b></summary>
-
-Only for the optional `denetle.py` pre-scan. The skill itself is plain text and works on platforms that cannot run code; step 2 then uses the catalogue alone.
+Hayır. *Sistem*, *detay*, *performans* gibi yaşayan kelimeler zorla öz Türkçeye çevrilmez; öz Türkçe de "fazla yeni" diye dışlanmaz. Anahtar terim metin boyunca aynı kalır.
 
 </details>
 
 <details>
-<summary><b>Why was the marked-word budget of v3 removed?</b></summary>
+<summary><b>Akademik ya da resmî metni sohbet diline indirir mi?</b></summary>
 
-Because the problem in Turkish AI text is monotony, not rare words. Version 4 allows every connector and flags only near repetition of the same one. See [What is new in 4.0.0](#what-is-new-in-400).
-
-</details>
-
-## Troubleshooting
-
-<details>
-<summary><b>The skill does not activate in Claude Code</b></summary>
-
-Check that `~/.claude/skills/turkce-usta/SKILL.md` exists (not a nested `turkce-usta/turkce-usta/`). Restart Claude Code. Short chat replies and code are excluded by design; use `/turkce-usta` to force it.
+Hayır. Her sicilin kendi profili var. Akademik ve resmî metinde edilgen çatı ve *-dır* sicilin gerektirdiği ölçüde kalır; sohbete de resmî yazı kalıbı giydirilmez.
 
 </details>
 
 <details>
-<summary><b>Gemini CLI does not list it</b></summary>
+<summary><b>Python gerekli mi?</b></summary>
 
-Run `/skills reload` or `/skills list` in the session. From the terminal, `gemini skills list` shows the discovered skills.
-
-</details>
-
-<details>
-<summary><b><code>denetle.py</code> shows garbled Turkish characters on Windows</b></summary>
-
-The script writes UTF-8; switch the console to UTF-8 (for example `chcp 65001`) or use Windows Terminal. Input files must be UTF-8; otherwise the script exits with code `2`.
+Yalnız isteğe bağlı `denetle.py` ön taraması için. Skill'in kendisi düz metindir, kod çalıştıramayan uygulamalarda da çalışır; o durumda 2. adım yalnız katalogla yapılır.
 
 </details>
 
 <details>
-<summary><b>The output is longer than asked</b></summary>
+<summary><b>Hangi paketi indireyim: ajan mı, web mi?</b></summary>
 
-User limits override style rules in v4; restate the limit explicitly in the request.
+Komut satırında çalışan bir ajanınız varsa ajan paketini, tarayıcıdan yükleme yapan bir uygulamanız varsa (claude.ai, ChatGPT, Gemini web) web paketini indirin. İçerik aynıdır; web paketinde yalnız `SKILL.md` açıklaması kısa tutulmuştur.
+
+</details>
+
+## Sorun giderme
+
+<details>
+<summary><b>Skill Claude Code'da devreye girmiyor</b></summary>
+
+`~/.claude/skills/turkce-usta/SKILL.md` yolunun var olduğunu denetleyin (iç içe `turkce-usta/turkce-usta/` olmasın). Claude Code'u yeniden başlatın. Kısa sohbet yanıtı ve kod tasarım gereği kapsam dışıdır; zorlamak için `/turkce-usta` yazın.
 
 </details>
 
 <details>
-<summary><b>A rare word was flagged</b></summary>
+<summary><b>ChatGPT yüklemeyi kabul etmiyor ya da "oturumda kullanılamıyor" diyor</b></summary>
 
-v4 flags only near repetition of the same connector, not rare words themselves. Treat findings as hints.
+Web paketini (`turkce-usta-web.zip`) kullanın; ajan paketi değil. Zip'i açmadan yükleyin. Paket, dosya izinleri okunabilir olacak biçimde hazırlanır; yine de olmuyorsa Skills sayfasındaki durum rozetine bakın (inceleme ya da engel uyarısı orada görünür).
 
 </details>
 
-## Uninstall
+<details>
+<summary><b>Gemini (web) yüklediğim skill'i listede göstermiyor</b></summary>
+
+**Tümü** sekmesine bakın. Gemini, klasörü yüklediğinizde bazen skill'i orada tutar; **Beceriyi değiştir** ile aynı klasörü yeniden yüklemek onu yeniden etkinleştirir.
+
+</details>
 
 <details>
-<summary><b>Remove the skill from each platform</b></summary>
+<summary><b>Gemini CLI listede göstermiyor</b></summary>
 
-Delete the `turkce-usta` folder from wherever you extracted it, then restart the agent:
+Oturumda `/skills reload` ya da `/skills list` çalıştırın. Terminalden `gemini skills list` bulunan skill'leri gösterir.
 
-| Platform | Remove |
+</details>
+
+<details>
+<summary><b><code>denetle.py</code> Windows'ta Türkçe harfleri bozuk gösteriyor</b></summary>
+
+Betik UTF-8 yazar; konsolu UTF-8'e geçirin (ör. `chcp 65001`) ya da Windows Terminal kullanın. Girdi dosyası UTF-8 olmalı, değilse betik `2` koduyla çıkar.
+
+</details>
+
+<details>
+<summary><b>Çıktı istenenden uzun</b></summary>
+
+Kullanıcının sınırı üslup kurallarından önce gelir; sınırı istekte açıkça yineleyin ("en çok 120 kelime" gibi).
+
+</details>
+
+## Kaldırma
+
+<details>
+<summary><b>Skill'i her platformdan kaldırmak</b></summary>
+
+`turkce-usta` klasörünü açtığınız yerden silin, ardından ajanı yeniden başlatın:
+
+| Platform | Kaldırılacak |
 |---|---|
 | Claude Code | `~/.claude/skills/turkce-usta/` |
-| Codex, ChatGPT desktop | `~/.agents/skills/turkce-usta/` (or `~/.codex/skills/turkce-usta/`) |
-| Gemini CLI | `gemini skills uninstall turkce-usta`, or delete `~/.gemini/skills/turkce-usta/` |
+| Codex, ChatGPT masaüstü | `~/.agents/skills/turkce-usta/` (ya da `~/.codex/skills/turkce-usta/`) |
 | Antigravity | `~/.gemini/config/skills/turkce-usta/` |
-| claude.ai, Gemini (web), ChatGPT | Remove it from the Skills list in the same settings page where you uploaded it |
+| Gemini CLI | `gemini skills uninstall turkce-usta` ya da `~/.gemini/skills/turkce-usta/` klasörünü silin |
+| claude.ai, ChatGPT, Gemini (web) | Yüklediğiniz ayar sayfasındaki Skills listesinden kaldırın |
 
-macOS / Linux example for Claude Code:
+Claude Code için macOS ve Linux:
 
 ```bash
 rm -rf ~/.claude/skills/turkce-usta
@@ -621,22 +860,22 @@ Remove-Item -Recurse -Force "$HOME\.claude\skills\turkce-usta"
 
 </details>
 
-## Privacy
+## Gizlilik
 
 <details>
-<summary><b>What the skill does with your text</b></summary>
+<summary><b>Skill metninizle ne yapar?</b></summary>
 
-The skill is plain text plus one offline Python script. It makes no network requests and collects nothing. What your text goes through depends only on the agent platform you use.
+Skill düz metin ve tek bir çevrim dışı Python betiğinden oluşur. Ağ isteği yapmaz, veri toplamaz. Metninizin nereden geçtiği yalnız kullandığınız uygulamaya bağlıdır.
 
 </details>
 
-## Related projects
+## İlişkili projeler
 
-Other Turkish adaptations listed in the catalogue's sources:
+Katalog kaynaklarında anılan diğer Türkçe uyarlamalar:
 
 - [yucezerey/turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill)
 - [bushrabeg/turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer)
 
-## License
+## Lisans
 
-[MIT](LICENSE) · Made by [yigityildiz0](https://github.com/yigityildiz0)
+[MIT](LICENSE) · Hazırlayan: [yigityildiz0](https://github.com/yigityildiz0)
