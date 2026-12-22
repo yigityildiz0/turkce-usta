@@ -195,15 +195,15 @@ Kapanma nedeni, gün, iki ayrı saat ve aynı gün teslim almanın koşulu korun
 
 **Önce**
 
-> Kütüphaneden ödünç alınan bir kitabın iade tarihi yaklaştığında, kütüphane hesabı üzerinden süre uzatma işleminin yapılması mümkündür. Ancak bu işlemden önce, kitabın başka bir okur tarafından ayrılıp ayrılmadığının kontrol edilmesi gerekmektedir. Bunun için hesabınızı açarak ödünç aldığınız kitapların listesine ulaşabilirsiniz. İlgili kitabın yanındaki rezervasyon bilgisi, başka bir okurun kitabı ayırtıp ayırtmadığını göstermektedir. Kitap ayrılmışsa süre uzatılamaz ve kitap mevcut iade tarihinde geri verilmelidir. Kitap ayrılmamışsa süreyi uzatabilirsiniz. Uzatma işlemi tamamlandığında yeni iade tarihi yine aynı listede görüntülenir.
+> Bir belgenin kâğıdın iki yüzüne yazdırılması istendiğinde, yazdırma penceresindeki ayarlar üzerinden çift taraflı baskı işleminin yapılması mümkündür. Ancak bu işlemden önce, yazıcının otomatik çift taraflı baskıyı destekleyip desteklemediğinin kontrol edilmesi gerekmektedir. Bunun için yazdırma penceresini açarak yazıcınızın adını seçebilir ve seçenek listesine ulaşabilirsiniz. Listede “Çift taraflı” satırının bulunması, işlemin yazıcı tarafından yapılacağını göstermektedir. Satır bulunmuyorsa önce tek sayılı sayfalar yazdırılmalı, kâğıtlar çevrilerek tepsiye yeniden yerleştirilmeli, ardından çift sayılı sayfalar yazdırılmalıdır. İşlem tamamlandığında sayfa sırası ilk yapraktan kontrol edilmelidir.
 
 **Sonra**
 
-> Kütüphane kitabının süresini uzatabilir misiniz? Önce kütüphane hesabınızı açın. Ödünç aldığınız kitapların listesine gidin ve süresini uzatmak istediğiniz kitabı bulun. Kitabın yanındaki rezervasyon bilgisine bakın. Orada kitabı başka bir okurun ayırtıp ayırtmadığını görebilirsiniz.
+> Belgeyi kâğıdın iki yüzüne yazdırabilir misiniz? Önce yazdırma penceresini açın. Yazıcınızın adını seçin ve seçenek listesine bakın. Listede “Çift taraflı” satırı varsa işi yazıcı kendisi yapar. Satırı seçip yazdırın.
 >
-> Başka biri ayırtmışsa süreyi uzatamazsınız. Kitabı mevcut iade tarihinde geri verin. Ayırtan yoksa iade tarihi yaklaşınca süreyi hesabınızdan uzatabilirsiniz. Yeni iade tarihi, uzatmayı tamamladığınızda yine aynı listede görünür.
+> Satır yoksa işi siz iki turda yaparsınız. Önce tek sayılı sayfaları yazdırın. Kâğıtları çevirip tepsiye yeniden koyun, sonra çift sayılı sayfaları yazdırın. Bitince ilk yaprağa bakıp sayfa sırasını kontrol edin.
 
-İkinci metin 62 kelime. Örnek plan, dakikada 90 kelime varsayımıyla yaklaşık 41 saniye söz ve rezervasyon alanını göstermek için yaklaşık 4 saniye sessiz görüntü ayırır. Satırlar seslendirilerek süre ölçülmedi. İki sürüm de aynı kuralları taşıyor. Başka bir okurun rezervasyonu uzatmayı engelliyor. Uzatma tamamlanınca yeni tarih aynı listede görünüyor.
+İkinci metin 59 kelime. Örnek plan, dakikada 90 kelime varsayımıyla yaklaşık 39 saniye söz ve seçenek listesini göstermek için yaklaşık 6 saniye sessiz görüntü ayırır. Satırlar seslendirilerek süre ölçülmedi. İki sürüm de aynı kuralları taşıyor. “Çift taraflı” satırı varsa işi yazıcı yapıyor. Yoksa tek ve çift sayılı sayfalar ayrı ayrı yazdırılıyor, arada kâğıtlar çevriliyor.
 
 ### c. Üç kanca çifti
 
@@ -217,14 +217,14 @@ Kapanma nedeni, gün, iki ayrı saat ve aynı gün teslim almanın koşulu korun
 
 ### d. Merak uyandıran kısa video: verilen bilgilerden yazım
 
-**Verilen bilgiler:** Ahtapotun üç kalbi var. İkisi kanı solungaçlara pompalar, üçüncüsü vücudun geri kalanına. Ahtapot yüzerken bu üçüncü kalp durur. Bu yüzden yüzmek ahtapotu çok yorar; çoğu zaman sürünerek ilerler.
+**Verilen bilgiler:** Gökkuşağı aslında tam bir daire. Yer, dairenin alt kısmını kapattığı için yerden yalnız yay görünür. Uçaktan bakınca dairenin tamamı görülebilir. Gökkuşağını yerden görmek için güneş arkada, yağmur karşıda olmalı.
 
 **Yapay zekâ kokulu sürüm**
 
-> Merhaba arkadaşlar! Bugün sizlerle inanılmaz bir konuyu keşfedeceğiz. Ahtapotlar, doğanın en büyüleyici canlılarından biri olarak dikkat çekmektedir. Ahtapotlar üç kalbe sahiptir. Bu kalplerden ikisi solungaçlara kan pompalamaktadır. Ancak üçüncü kalp, vücudun geri kalanına kan pompalama görevini üstlenmektedir. Ayrıca ahtapot yüzerken bu kalp durmaktadır. Dolayısıyla ahtapotlar yüzmek yerine sürünmeyi tercih etmektedir. Doğa gerçekten muhteşem, değil mi?
+> Merhaba arkadaşlar! Bugün sizlerle inanılmaz bir konuyu keşfedeceğiz. Gökkuşağı, doğanın en büyüleyici olaylarından biri olarak dikkat çekmektedir. İşin ilginç yanı şu: Gökkuşağı aslında tam bir dairedir. Ancak yer, dairenin alt kısmını kapatmaktadır. Peki dairenin tamamını görmek mümkün mü? Evet, uçaktan bakıldığında mümkündür. Ayrıca gökkuşağını görmek için güneşin arkada, yağmurun karşıda olması gerekmektedir. Bir dahaki sefere gökkuşağı gördüğünüzde bu bilgi aklınıza gelsin!
 
 **Usta sürüm**
 
-> Bir ahtapotun kaç kalbi var, hiç düşündün mü? Bir değil, tam üç. İkisi kanı solungaçlara pompalıyor. Üçüncüsü bütün vücudu besliyor. İşin tuhafı da burada başlıyor: Ahtapot yüzerken bu üçüncü kalp duruyor. Yüzmek onu bu yüzden çok yoruyor. Bir dahaki sefere denizin dibinde sürünen bir ahtapot görürsen nedenini artık biliyorsun.
+> Gökkuşağının alt kısmı nerede, hiç düşündün mü? Yerinde duruyor. Gökkuşağı tam bir daire, yer alt kısmını örttüğü için sana yalnız yukarıdaki yay kalıyor. Uçaktan bakan biri dairenin tamamını görebiliyor. Yerden yakalamak istiyorsan güneşi arkana, yağmuru karşına al.
 
-**Ne değişti:** Selam kalıbının yerini soru kancası aldı. *Ancak*, *Ayrıca*, *Dolayısıyla* açılışları ve *-mektedir* yığını gitti; ilk sürümdeki *Ancak* aslında hiçbir karşıtlık kurmuyordu. *Üç kalbe sahiptir* yerine *kaç kalbi var* geldi. Hitap baştan sona *sen*. Uzun ve kısa cümleler karışık, son cümle tek bir düşünce bırakıyor. Dört bilginin hepsi yerinde ve yeni olgu eklenmedi: Kapanış, ahtapotun neden süründüğünü yeniden söylemekle yetiniyor, *kalbini dinlendiriyor* gibi kaynakta olmayan bir yorum katmıyor. Etkiyi sıra, soru ve ritim taşıyor.
+**Ne değişti:** Selam kalıbının yerini dinleyicinin gerçekten merak edebileceği bir soru aldı. *Ancak* ve *Ayrıca* açılışları, *-mektedir* yığını, *İşin ilginç yanı şu* duyurusu gitti. Ara soruyu metin kendi sorup hemen kendi yanıtlıyordu, yerine bilginin kendisi geldi. Hitap baştan sona *sen*. Öneriye *istiyorsan* koşuluyla geçildi. Son cümle son bilgi, *bir dahaki sefere* kapanışına gerek kalmadı. Dört bilginin hepsi yerinde, *görebiliyor* sözündeki ihtimal korundu ve yeni olgu eklenmedi. Türün öteki notları için [15 §4](15-tur-notlari.md#4-seslendirme).

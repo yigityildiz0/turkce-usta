@@ -46,7 +46,7 @@ Gemini CLI'da `gemini skills install` komutu özet doğrulamasını yapmaz; bu k
 Bu uygulamalara dosya yazamazsın. Kullanıcıya şunu söyle: `turkce-usta-web.zip` dosyasını indirmesi gerekiyor.
 
 - İndirme bağlantısı: `https://github.com/yigityildiz0/turkce-usta/releases/latest/download/turkce-usta-web.zip`
-- Menü adlarını ve tıklama sırasını yazan ayrıntılı tarif için bu depodaki `README.md` dosyasının "Hangi uygulamayı kullanıyorsun?" bölümüne yönlendir: `https://github.com/yigityildiz0/turkce-usta#kurulum`
+- Menü adlarını ve tıklama sırasını yazan ayrıntılı tarif için bu depodaki `README.md` dosyasının "Kurulum" bölümüne yönlendir: `https://github.com/yigityildiz0/turkce-usta#kurulum`
 
 Web paketi, açık standardın istediği biçimdedir ve SKILL.md açıklaması 200 karakteri aşmaz; içerik ajan paketiyle aynıdır.
 

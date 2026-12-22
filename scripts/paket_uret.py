@@ -16,7 +16,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 KOK = Path(__file__).resolve().parent.parent
-DAHIL = ["SKILL.md", "LICENSE", "scripts/denetle.py"]
+DAHIL = ["SKILL.md", "LICENSE", "GUNCELLEME.md", "scripts/denetle.py"]
 WEB_ACIKLAMA = (
     "Türkçe metni doğal ve TDK'ye uygun yazar ya da düzeltir. E-posta, makale, dilekçe, sunum ve "
     "seslendirme gibi uzun ya da başkasına gidecek Türkçe metinlerde kullan."

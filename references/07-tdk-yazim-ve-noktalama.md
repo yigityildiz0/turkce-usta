@@ -1,6 +1,6 @@
 # TDK yazım ve noktalama
 
-Yazımı denetlerken, bir ekin hangi biçimde geleceğini araştırırken veya noktalama kararını gerekçelendirirken bu dosyayı aç. Genel Türkçe metin için TDK’nin 2026 baskısını esas alan çevrim içi kılavuzuna, kelime düzeyindeki kararlar için Güncel Türkçe Sözlük’e başvur. [TDK Yazım Kılavuzu](https://yazim.tdk.gov.tr/content) · [Güncel Türkçe Sözlük](https://sozluk.gov.tr/)
+Yazımı denetlerken, bir ekin hangi biçimde geleceğini araştırırken veya noktalama kararını gerekçelendirirken bu dosyayı aç. Kurallar TDK’nin çevrim içi Yazım Kılavuzu’ndan alındı. Kılavuzun sunuşu 27. baskıyı anlatır, sitenin dizini 2026’da güncellenmiştir ve sayfa “Deneme Sürümü” etiketi taşır (denetim: 22.12.2026). Kelimenin kendisi için Güncel Türkçe Sözlük’e bak. [TDK Yazım Kılavuzu](https://yazim.tdk.gov.tr/content) · [Güncel Türkçe Sözlük](https://sozluk.gov.tr/)
 
 ## İçindekiler
 
@@ -54,6 +54,9 @@ Model, İngilizce virgülleri Türkçeye taşıyabilir veya nefes alınan her ye
 - `Notları; masaya bıraktım.` → `Notları masaya bıraktım.`
 - `Sepette elma, armut, kiraz, tezgahta domates, biber, patlıcan vardı.` → `Sepette elma, armut, kiraz; tezgâhta domates, biber, patlıcan vardı.`
 - `Oda; dar, karanlık, soğuktu.` → `Oda dar, karanlık, soğuktu.` İki biçim de geçerli. Virgüllerin görevi açıksa sade dizim yeterli.
+- `Plan sağlamdı; uygulama zayıftı.` → `Plan sağlamdı, uygulama zayıftı.` İki yanda da virgül yok, noktalı virgülün ayıracağı bir şey de yok.
+
+**[Varsayılan]** Kuşkudaysan nokta koy. Noktalı virgül, Türkçe tartışma metinlerinde insanların %15’inde, yapay zekâ çıktılarının %77’sinde görülmüş. [Kocagül 2026](https://doi.org/10.47777/cankujhss.1957142)
 
 ### İki nokta, tırnak ve üç nokta
 
@@ -70,6 +73,18 @@ Model, İngilizce virgülleri Türkçeye taşıyabilir veya nefes alınan her ye
 - `Bunu kim bıraktı?...` → `Bunu kim bıraktı?..`
 - `Ne güzel bir ses!...` → `Ne güzel bir ses!..`
 
+### Nokta, soru, ünlem ve ayraç
+
+| **[Kesin]** Durum | Yazım |
+|---|---|
+| Nokta alan kısaltma | `Dr.`, `Prof.`, `vb.`, `s.`; ölçü birimi ve büyük harfli kısaltma noktasız: `kg`, `cm`, `TBMM` (`T.C.` ayrıksıdır) |
+| Sıra bildiren sayı dizisi | Nokta yalnız sonuncuya: `3, 4 ve 7. maddeler` |
+| Sıralı soru | İşaret yalnız sonda: `Yakından mı, uzaktan mı?` |
+| Zaman bildiren `mı/mi` | Soru işareti almaz: `Hava karardı mı eve döneriz.` |
+| Kuşkulu bilgi, alay | Ayraç içinde: `1496 (?)`, `çok akıllı (!)` |
+| Alıntıya eklenen açıklama | Köşeli ayraç: `“O gün [salı] gelmedi.”` |
+| `ve/veya` | Kılavuzda yok. Birini seç ya da `A, B ya da ikisi` yaz. **[Varsayılan]** |
+
 ### Kısa çizgi ve konuşma çizgisi
 
 **[Kesin]** Kısa çizgi aralıkta veya iki uç arasındaki bağı gösterirken boşluksuz yazılır. Satır sonunda hece sınırında bölme, kök ve ek gösterimi, ara sözün iki yanını ayırma da kılavuzdaki görevlerindendir. Yaklaşık sayı sözle tekrarlandığında araya çizgi girmez. TDK’nin **uzun çizgi** dediği im, satır başındaki konuşmada ve oyunlarda konuşanın adından sonra kullanılabilir. Tırnakla verilen konuşmada tırnak yeterlidir. [TDK, kısa ve uzun çizgi](https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html)
@@ -80,6 +95,17 @@ Model, İngilizce virgülleri Türkçeye taşıyabilir veya nefes alınan her ye
 - `Üç-beş kişi geldi.` → `Üç beş kişi geldi.`
 - `Toplantı -kısa sürecek- çevrim içi.` → `Toplantı (kısa sürecek) çevrim içi.` İki dizim de ara sözü gösterir.
 
+### Kılavuzun kendi içinde çeliştiği yerler
+
+Bağımsız bir inceleme noktalama bölümünde 35 sorunlu madde saymış. Aşağıdaki seçimler **[Varsayılan]**dır; metin boyunca aynı kal. [Sülükçü 2018](https://dergipark.org.tr/tr/download/article-file/483057)
+
+| Çelişki | Seçim |
+|---|---|
+| Aktarılan konuşmadan önce virgül mü, iki nokta mı | İki nokta |
+| Hitaptan sonra virgül mü, ünlem mi | Mektupta virgül, seslenmede ünlem |
+| Ulaçtan sonra virgül yasağı ile anlam karışması | Karışıyorsa cümleyi yeniden kur, olmuyorsa virgül koy |
+| Tırnaksız aktarım | Aynen aktarım tırnaklı, dolaylı aktarım tırnaksız |
+
 ## 3. Kesme işareti
 
 Model, özel ad gördüğünde her eki ayırabilir veya kurumun adıyla kısaltmasını aynı biçimde çekebilir. Ekin bağlandığı birimi belirle. `Başkan` kişiyi, `Başkanlık` kurumu gösterebilir.
@@ -87,6 +113,7 @@ Model, özel ad gördüğünde her eki ayırabilir veya kurumun adıyla kısaltm
 | **[Kesin]** durum | Yazım |
 |---|---|
 | Özel ada gelen iyelik, durum ve bildirme eki | `Ankara’da`, `Zonguldak’ı`, `İzmir’dir` |
+| Kişi adını izleyen saygı ve ünvan sözüne gelen ek | `Nihat Bey’e`, `Ayşe Hanım’dan` |
 | Kurum, kuruluş, kurul, iş yeri, birleşim ve oturum adı | `Türk Dil Kurumuna`, `Yürütme Kurulundan`, `2’nci Oturumunda` |
 | Kurum kuralının açık istisnası | `Avrupa Birliği’ne`, `Avrupa Birliği’nde` |
 | Ünvanla bir kişi kastedildiğinde | `Türk Dil Kurumu Başkanı’na` |

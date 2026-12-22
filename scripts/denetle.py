@@ -250,6 +250,7 @@ _YAZIM = {
     "nesilden nesle": "nesilden nesile", "tabiki": "tabii ki",
     "demekki": "demek ki", "bilmemki": "bilmem ki", "iyiki": "iyi ki",
     "gidip te": "gidip de", "gelip te": "gelip de",
+    "no'lu": "No.lu", "nolu": "No.lu",
     "geldinmi": "geldin mi", "gittinmi": "gittin mi", "yaptınmı": "yaptın mı",
     "olurmu": "olur mu", "görecekmisin": "görecek misin",
 }
@@ -300,6 +301,19 @@ _KISALTMA_ADLARI = {_tr_kucult(ad): ad for ad in _KISALTMA_OKUNUSU}
 _KISALTMA_EKI = re.compile(
     r"\b(" + "|".join(_KISALTMA_ADLARI) + rf")'({_HARF}+)\b"
 )
+# [TDK, büyük harfler](https://yazim.tdk.gov.tr/content/05-buyuk-harflerin-kullanildigi-yerler.html)
+_TARIH = re.compile(
+    r"(?<![\w.,])\d{1,2}\s+(ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)\s+[12]\d{3}"
+    r"(?:\s+(pazartesi|salı|çarşamba|perşembe|cuma|cumartesi|pazar)(?!\s+gün(?:ler|k))\b)?"
+)
+# Yalnız ilk harfi büyük adlar. Kısaltma (ABD'li) ve sayı (2000'li) kesmeyi korur.
+_YAPIM_KESMESI = re.compile(
+    r"\b(?:[A-ZÇĞİÖŞÜ][a-zçğıöşüâîû]+['’]l(?:[ıiuü]|[ae]r)(?:\b|(?=[ıiuündklt]))"
+    r"|(?:Türk|İngiliz|Alman|Fransız|Rus|Arap|İspanyol|İtalyan|Japon|Çin|Kürt|Fars|Yunan)[çc][ea]['’])[a-zçğıöşü]*"
+)
+_VE_VIRGULU = re.compile(r",\s+ve\b")
+# Noktalı virgül iç virgüllü öbekleri ayırır; tek başına duran bağ sözünü ayırmaz.
+_BAG_NOKTALI = re.compile(r"\b(?:bu\s+(?:nedenle|sebeple|yüzden|bağlamda|doğrultuda)|buna\s+göre|dolayısıyla|ayrıca|örneğin)\s*;")
 _TEKNIK_EK = re.compile(r"\b(?:ap[ıi]['’](?:ya|yı|da)|url['’](?:ı|da)|g[ıi]thub['’](?:ta|de)|cache['’](?:yi|de|a)|queue['’](?:yi|de))\b")
 _EKLER = (
     frozenset("a e ya ye na ne".split()),
@@ -351,6 +365,17 @@ def _yazim_bulgulari(parca, offset, ekle):
         ek = _uygun_ek(_KISALTMA_OKUNUSU[ad], m[2])
         if m[2] != ek:
             bildir("kısaltma-eki", m, f"Okunuşa uygun biçim «{ad}’{ek}».")
+    for m in _TARIH.finditer(kucuk):
+        for ad in (1, 2):
+            if m[ad] and parca[m.start(ad)].islower():
+                bildir("tarih-büyük-harf", m, "Belirli tarihte ay ve gün adı büyük harfle başlar. Örnek «29 Ekim 1923 Pazartesi».")
+                break
+    for m in _YAPIM_KESMESI.finditer(parca):
+        bildir("yapım-eki-kesmesi", m, "Yapım eki, çokluk eki ve bunlardan sonraki ekler kesmeyle ayrılmaz. Örnek «Ankaralı», «Türkçenin».")
+    for m in _VE_VIRGULU.finditer(kucuk):
+        bildir("ve-virgülü", m, "«Ve» önüne virgül konmaz. Virgül bir ara sözü kapatıyorsa koru.", "Ü")
+    for m in _BAG_NOKTALI.finditer(kucuk):
+        bildir("bağ-noktalı-virgülü", m, "Bağ sözünden sonra noktalı virgül konmaz. Cümle sürüyorsa işaretsiz yaz, liste geliyorsa iki nokta kullan.")
     for m in _TEKNIK_EK.finditer(kucuk):
         bildir("teknik-ek", m, "Terimin bu metindeki okunuşuna göre eki denetle.", "Ü")
     for m in _SIRA.finditer(kucuk):
@@ -431,8 +456,8 @@ def _baglac_bulgulari(govde, paragraflar, kelime_sayisi, ekle):
     esik = max(2, (kelime_sayisi + 149) // 150)
     for ad, konumlar in tekrarlar.items():
         if len(konumlar) > esik:
-            ekle("geçiş-tekrarı", "Ü", f"«{ad}» {len(konumlar)} kez kullanılmış. İlişkinin türünü adlandıran başka bir "
-                 "bağlayıcı, ek ya da cümle türü dene (references/03, 11).", *konumlar[esik])
+            ekle("geçiş-tekrarı", "Ü", f"«{ad}» {len(konumlar)} kez kullanılmış. Bağ gerekmiyorsa sil ya da eke yükle. "
+                 "Gerekliyse tekrar kalabilir (references/03, 11).", *konumlar[esik])
 
     ardarda = 0
     for bas, son in paragraflar:
@@ -554,18 +579,116 @@ def _kok_bulgulari(kelimeler, ekle):
 
 # Bunlar olası editörlük bulgularıdır. Yapının kendisi tek başına kanıt sayılmaz.
 # [Türkçe tartışmacı metin araştırması](https://doi.org/10.47777/cankujhss.1957142)
-_ACILIS = re.compile(r"^(?:elbette!|(?:harika|çok güzel|müthiş)\s+bir soru\b|günümüzün hızla değişen dünyasında\b)")
-# Katalog: references/12-yz-oruntuleri.md (S1-S6, Y7). Yeni örüntü önce oraya, sonra buraya.
+_ACILIS = re.compile(r"^(?:elbette!|(?:harika|çok güzel|müthiş)\s+bir soru\b|günümüzün hızla değişen dünyasında\b|"
+                     r"günümüz(?:de|ün)?\b[^.!?…\0]{0,90}\b(?:önem\w*|dijital\w*|vazgeçilmez\w*|hızla)\b)")
+# Katalog: references/12-yz-oruntuleri.md (S1-S9, Y7, Y11). Yeni örüntü önce oraya, sonra buraya.
 _KALIP = re.compile(r"\b(?:önemle belirtmek gerekir ki|şunu belirtmek gerekir ki|unutmamak gerekir ki|"
-                    r"sadece\b[^.!?…\0]{1,70}\bdeğil,\s*aynı zamanda|"
-                    r"bu bağlamda|söz konusu|göz önünde bulundurulduğunda|"
+                    r"(?:sadece|yalnız(?:ca)?)\b[^.!?…\0]{1,70}\bdeğil,\s*aynı zamanda|"
+                    r"sadece\b[^.!?…\0]{1,70}\bkalma(?:z|yıp|makta)\w*,?\s*aynı zamanda|"
+                    r"\w+(?:makla|mekle)\s+(?:d[ae]\s+)?kalm\w+|sır\s+değil\b|"
+                    r"unutulmamalıdır ki|geniş bir yelpaze\w*|sorunsuz bir deneyim\w*|bir üst seviyeye taşı\w*|"
+                    r"potansiyel\w*\s+(?:açığa|ortaya)\s+çıkar\w*|"
+                    r"bu bağlamda|söz konusu|göz önünde (?:bulundurulduğunda|bulundurulmalı\w*|tutulmalı\w*)|"
                     r"(?:kritik|önemli|büyük|hayati|kilit)\s+(?:bir\s+)?rol\s+oyna\w*|"
                     r"(?:büyük|kritik|hayati)\s+(?:bir\s+)?önem\s+taşı\w*|"
                     r"(?:etkili|etkin|verimli)\s+bir\s+şekilde)\b")
 _KAPANIS = re.compile(r"^(?:umarım\s+(?:bu bilgiler\s+)?(?:faydalı|yardımcı)\s+olmuştur\b|başka bir sorunuz olursa\b|"
-                      r"sonuç olarak\b|özetle\b|özetlemek gerekirse\b)")
+                      r"bir\s+dahaki\s+sefere\b|bana\s+kalan\b|"
+                      r"sonuç olarak\b|özetle\b|özetlemek gerekirse\b|sonuç itibarıyla\b|"
+                      r"tüm bunlar\s+(?:göz önüne|ışığında)\b)")
+# Haberi vermeden önce geleceğini duyuran cümle: references/12-yz-oruntuleri.md, Y10.
+_HABER = re.compile(r"^gelelim\b|\bişin\s+(?:tuhaf|ilginç|garip|güzel|kötü|asıl|zor)\w*(?:\s+(?:yan|taraf|kısm)\w*)?"
+                    r"(?:\s+(?:da|de|ise))?\s+(?:şu|burada|var)\b|^asıl\s+(?:mesele|soru|sorun|fark)\s+(?:şu|burada)\b|"
+                    r"\bbilmeniz\s+gereken\s+(?:\w+\s+)?(?:şey|nokta|konu)\b")
 _MAKTA = re.compile(rf"\b{_HARF}+(?:maktadır|mektedir)(?:lar|ler)?\b")
 _ULAC = re.compile(rf"\b{_HARF}{{3,}}(?:yarak|yerek|arak|erek)\b")
+# Metin geneli yoğunluklar. Tek kullanım hiçbir zaman bildirilmez.
+# Oranlar: Kocagül 2026, https://doi.org/10.47777/cankujhss.1957142
+#          Bergin ve Atasoy 2026, https://doi.org/10.5281/zenodo.21986509
+# shortcut: eşikler küçük bir denetim derleminde seçildi, geniş derlemde kalibre edilmedi.
+_SOYLEM = re.compile(
+    r"^(?:öncelikle|ayrıca|bunun\s+yanı\s+sıra|bununla\s+birlikte|buna\s+ek\s+olarak|dolayısıyla|öte\s+yandan|"
+    r"sonuç\s+olarak|bu\s+bağlamda|bu\s+doğrultuda|bu\s+nedenle|bu\s+sayede|böylelikle|özetle|son\s+olarak)\b"
+)
+_KALIP_FIIL = re.compile(
+    r"\b(?:rol\s+oyna\w*|(?:olanak|imkân|imkan)\s+(?:sağla|tanı|sun)\w*|katkı(?:da\s+bulun|\s+sağla)\w*|"
+    r"zemin\s+hazırla\w*|teşvik\s+et\w*|teşvik\s+ed\w*|yol\s+aç(?!ık)\w*|ışık\s+tut\w*|altını\s+çiz\w*|"
+    r"vurgula\w*|sahiptir|sahip\s+ol\w*|aynı\s+zamanda|bunun\s+yanı\s+sıra)\b"
+)
+_NOKTALI_VIRGUL = re.compile(r"(?<=[\w”\"')]);(?=\s)")
+_KALIN_ETIKET = re.compile(r"^[\0 \t]*\*\*[^*\n\0]{1,48}(?::\*\*|\*\*[ \t]*:)", re.M)
+_ZAMIR = frozenset("ben biz sen siz".split())
+
+
+def _yapi_bulgulari(govde, paragraflar, cumleler, kelimeler, sicil, ekle):
+    """Cümleyi değil metnin iskeletini tarar."""
+    n = len(cumleler)
+    kelime_sayisi = sum(map(len, kelimeler))
+    soylem, zamir, noktali, ulac = [], [], [], []
+    for (bas, son), sozler in zip(cumleler, kelimeler):
+        cumle = govde[bas:son]
+        kucuk = _tr_kucult(cumle)
+        m = _SOYLEM.match(kucuk)
+        if m:
+            soylem.append((bas, bas + m.end()))
+        if sozler[0][2] in _ZAMIR:
+            zamir.append((sozler[0][0].start(), sozler[0][0].end()))
+        ulac.extend((bas + m.start(), bas + m.end()) for m in _ULAC.finditer(kucuk))
+        parcalar = _NOKTALI_VIRGUL.split(cumle)
+        if m:  # «Ayrıca, ...» girişindeki virgül cümlenin iç virgülü sayılmaz.
+            parcalar[0] = parcalar[0][m.end():].lstrip(" ,")
+        for m, sol, sag in zip(_NOKTALI_VIRGUL.finditer(cumle), parcalar, parcalar[1:]):
+            if "," not in sol and "," not in sag:
+                noktali.append((bas + m.start(), bas + m.end()))
+
+    if len(soylem) >= 3 and len(soylem) * 5 >= n:
+        ekle("söylem-açılışı", "Ç", f"{n} cümlenin {len(soylem)} tanesi bir geçiş sözüyle açılıyor. "
+             "Bağ sıradan anlaşılıyorsa sil ya da «de» ile, ekle kur.", *soylem[2])
+    if len(noktali) >= 2 and len(noktali) * 12 >= n:
+        ekle("noktalı-virgül", "Ç", f"Virgülsüz cümleleri bağlayan {len(noktali)} noktalı virgül var. "
+             "Nokta, virgül ya da ek yeter.", *noktali[1])
+    if len(ulac) >= 4 and len(ulac) * 3 >= n:
+        ekle("ulaç-yoğunluğu", "Ç", f"{n} cümlede {len(ulac)} kez «-arak» var. «-ıp» ya da ayrı cümle dene.", *ulac[3])
+    if len(zamir) >= 3 and len(zamir) * 10 >= n * 3 and sicil != "edebi":
+        ekle("özne-zamiri", "Ü", f"{len(zamir)} cümle zamirle açılıyor. Kişi ekten belliyse zamiri düşür.", *zamir[2])
+
+    # Y9: soru, hemen ardından en çok beş kelimelik cevap. Tek kullanım bildirilmez.
+    sorucevap = [
+        a for a, b, sozler in zip(cumleler, cumleler[1:], kelimeler[1:])
+        if govde[a[1] - 1] == "?" and govde[b[1] - 1] != "?" and len(sozler) <= 5 and "\n\n" not in govde[a[1]:b[0]]
+    ]
+    if len(sorucevap) >= 2:
+        ekle("soru-cevap", "Ü", f"{len(sorucevap)} soru hemen ardından cevaplanıyor. Cevabı düz cümleyle yaz.", *sorucevap[1])
+
+    kalip = []
+    for bas, son in paragraflar:
+        kalip.extend((bas + m.start(), bas + m.end()) for m in _KALIP_FIIL.finditer(_tr_kucult(govde[bas:son])))
+    if len(kalip) >= 3 and len(kalip) * 80 >= kelime_sayisi:
+        ekle("kalıp-fiil", "Ç", f"{kelime_sayisi} kelimede {len(kalip)} kalıp fiil ya da bağ var "
+             "(rol oynamak, olanak sağlamak, aynı zamanda...). Asıl fiili yaz.", *kalip[2])
+
+    etiket = list(_KALIN_ETIKET.finditer(govde))
+    if len(etiket) >= 3:
+        ilk = govde.index("*", etiket[2].start())
+        ekle("kalın-etiket", "Ç", f"{len(etiket)} satır kalın etiketle açılıyor. Düz yazı ya da yalın liste yeter mi?",
+             ilk, etiket[2].end())
+
+    boylar = []
+    for bas, son in paragraflar:
+        icindeki = [len(s) for (b, _), s in zip(cumleler, kelimeler) if bas <= b < son]
+        if len(icindeki) >= 2 and sum(icindeki) >= 20:
+            boylar.append(((bas, son), sum(icindeki)))
+    if len(boylar) >= 4:
+        sayilar = [b for _, b in boylar]
+        ort = sum(sayilar) / len(sayilar)
+        sapma = (sum((b - ort) ** 2 for b in sayilar) / len(sayilar)) ** 0.5
+        if sapma / ort < 0.15:
+            bas = boylar[0][0][0]
+            ilk = _KELIME.search(govde, bas)
+            ekle("paragraf-dengesi", "Ü", f"{len(boylar)} paragrafın boyu neredeyse aynı (ortalama {ort:.0f} kelime). "
+                 "Paragrafı konu değişince böl.", ilk.start(), ilk.end())
+
+
 _SES_KISALTMASI = re.compile(
     rf"\b(?:[A-ZÇĞİÖŞÜ]\.){{2,}}|\b(?:AB|ABD|AI|API|BM|CPU|CSV|HTML|HTTP|JSON|"
     rf"PDF|SQL|SMS|SSK|TBMM|TCK|TDK|THY|TL|TRT|TV|URL|USB|UX|YZ|kg|km|cm|"
@@ -609,6 +732,8 @@ def _cumle_bulgulari(govde, cumleler, kelimeler, sicil, ekle):
             adaylar.extend((m, "kalıp-açılış") for m in _ACILIS.finditer(kucuk))
         if i == len(cumleler) - 1:
             adaylar.extend((m, "kalıp-kapanış") for m in _KAPANIS.finditer(kucuk))
+        for m in _HABER.finditer(kucuk):
+            ekle("haber-cümlesi", "Ç", "Haberi duyuran sözü at, haberin kendisini yaz.", bas + m.start(), bas + m.end())
         for m, kimlik in adaylar:
             ekle(kimlik, "Ç", "Bu kalıp gerekli bir vurgu taşıyorsa koru. Çıkarırsan anlamı ve iddianın gücünü koru.",
                  bas + m.start(), bas + m.end())
@@ -684,6 +809,7 @@ def analyze_text(text: str, register: str = "sohbet") -> dict:
     _cizgi_bulgulari(govde, register, ekle)
     _baglac_bulgulari(govde, paragraflar, kelime_sayisi, ekle)
     _cumle_bulgulari(govde, cumleler, kelimeler, register, ekle)
+    _yapi_bulgulari(govde, paragraflar, cumleler, kelimeler, register, ekle)
     _kok_bulgulari(kelimeler, ekle)
 
     # Önce kesin hatalar, her düzeyde kaynak sırası.

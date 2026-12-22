@@ -191,6 +191,6 @@ Model sözcükleri değiştirir ama aynı cümleyi defalarca kurar. Bir süre so
 |---|---|
 | Bu sokak dardı. Bu sokak karanlıktı. Bu sokağın sonunda bir fırın vardı. | Sokak dar ve karanlıktı. Sonunda bir fırın vardı. |
 | Çekmeceyi açtı ve bir süre aradı ve kapattı. | Çekmeceyi açıp bir süre aradı. Sonra kapattı. |
-| Akşam iş uzadı. Bu yüzden telefonu açamadım. | Telefonu açamadım. Akşam iş uzadı çünkü. |
+| Akşam iş uzadı. Bu yüzden telefonu açamadım. | Akşam iş uzayınca telefonu açamadım. |
 
-Son çift, konuşma ritmine göre yapılmış bir seçimdir. Gerekçe önce duyulmalıysa ilk biçim yerindedir. Son okumada dinleyicinin duyması gereken sözcüğün altını çiz, doğal durakları fark et ve takıldığın yerde önce öbeğin sırasını değiştir. Noktalama işaretleriyle kötü bir cümleyi bölük pörçük okutmaya çalışma. Gözün kolay izlediği bir paragrafı kulak ilk seferde kuramıyorsa seslendirme için [06-seslendirme-ve-video-metni.md](06-seslendirme-ve-video-metni.md) dosyasına geç.
+Son çiftte bağı bir ek kuruyor, cümle tek solukta bitiyor. Gerekçenin ayrıca duyulması gerekiyorsa ilk biçim yerindedir. Son okumada dinleyicinin duyması gereken sözcüğün altını çiz, doğal durakları fark et ve takıldığın yerde önce öbeğin sırasını değiştir. Noktalama işaretleriyle kötü bir cümleyi bölük pörçük okutmaya çalışma. Gözün kolay izlediği bir paragrafı kulak ilk seferde kuramıyorsa seslendirme için [06-seslendirme-ve-video-metni.md](06-seslendirme-ve-video-metni.md) dosyasına geç.

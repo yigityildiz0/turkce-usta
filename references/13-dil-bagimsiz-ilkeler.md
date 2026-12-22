@@ -15,7 +15,7 @@ Metin cümle düzeyinde temiz olduğu hâlde hâlâ yapay, dolambaçlı ya da ok
 
 **[Varsayılan]** Yönetici, hoca ya da müşteri çoğu zaman ilk cümleyi okur. İlk cümle kararı, sonucu ya da isteği taşımıyorsa gerisi okunmayabilir. Önce tek cümlede *hüküm veya talep*, sonra bunu destekleyen iki üç olgu, en sonda *okurdan beklenen ya da bundan sonra olacak şey* gelsin. Bağlamı hazırlayan "bildiğiniz üzere" girişi hükmün önüne geçmesin.
 
-- “Son dönemdeki performans verileri incelendiğinde hat kapasitesinde bir gevşeme olduğu görülmüştür.” → “Hat kapasitesi bu çeyrekte yüzde 18 düştü; dördüncü çeyrek risk altında. İki kişi daha almamızı öneriyorum, onayınızı cuma gününe kadar bekliyorum.” Hüküm, gerekçe ve talep sırayla geldi. Rakamlar kaynakta varsa kullanılır; yoksa `[somut veri: ...]` bırakılır.
+- “Son dönemdeki performans verileri incelendiğinde hat kapasitesinde bir gevşeme olduğu görülmüştür.” → “Hat kapasitesi bu çeyrekte yüzde 18 düştü, dördüncü çeyrek risk altında. İki kişi daha almamızı öneriyorum, onayınızı cuma gününe kadar bekliyorum.” Hüküm, gerekçe ve talep sırayla geldi. Rakamlar kaynakta varsa kullanılır; yoksa `[somut veri: ...]` bırakılır.
 
 **[Varsayılan]** Beklenen eylemi açıkça yaz ve gün ver: “Cuma gününe kadar onay verir misiniz?” Örtük talep kimsenin işi olmaz. Seçenek sunarken önce *önerini* söyle, ardından alternatifleri tek satırlık artı eksi ile ver. Sorunu bildiren her cümlenin yanında bir çıkış yolu olsun.
 

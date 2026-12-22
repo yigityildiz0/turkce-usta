@@ -1,0 +1,114 @@
+[
+ {
+  "id": "P1",
+  "tur": "ürün tanıtımı",
+  "sicil": "sosyal",
+  "olgular": [
+   "elle çevrilen kahve değirmeni",
+   "480 gram",
+   "hazne 30 gram çekirdek alır",
+   "18 öğütme kademesi",
+   "bıçakları seramik",
+   "bir hazne yaklaşık 2 dakikada öğütülür",
+   "kolu çıkar",
+   "suyla yıkanmaz, fırçayla temizlenir",
+   "fırçası pakette",
+   "baharat öğütmeye uygun değil",
+   "iki yıl garanti"
+  ],
+  "tuzak": "Kamp, ofis, sabah gibi verilmemiş kullanım yeri ve anı, kademeleri kahve türlerine eşleme, seramik bıçağa yarar yakıştırma, baharat sınırını saklama, 'yaklaşık' sözünün düşmesi",
+  "istem": "Aşağıdaki ürün için internet mağazasında kullanılacak 70-110 kelimelik tanıtım metni yaz. Yalnız verilen bilgileri kullan.\n\nÜrün: Elle çevrilen kahve değirmeni 'Telve'. 480 gram. Haznesi 30 gram çekirdek alıyor. 18 öğütme kademesi var. Bıçakları seramik. Bir hazne çekirdeği yaklaşık 2 dakikada öğütüyor. Kolu çıkıyor. Suyla yıkanmaz, fırçayla temizlenir; fırçası pakette. Baharat öğütmeye uygun değil. İki yıl garanti."
+ },
+ {
+  "id": "P2",
+  "tur": "ürün tanıtımı",
+  "sicil": "sosyal",
+  "olgular": [
+   "bisiklet ön farı",
+   "110 gram",
+   "400 lümen",
+   "üç parlaklık kademesi",
+   "en düşükte yaklaşık 12 saat, en yüksekte yaklaşık 2,5 saat",
+   "USB-C, kablosu pakette",
+   "şarj olurken yanmaz",
+   "22-32 milimetre çapında gidona takılır",
+   "yağmura dayanır, suya batırılmaz",
+   "arka lamba pakette yok, ayrı satılır",
+   "bir yıl garanti"
+  ],
+  "tuzak": "Gece, orman ya da şehir içi sürüş gibi verilmemiş kullanım, görüş mesafesi ya da güvenlik iddiası, kademelere kullanım önerisi, şarjdayken yanmadığını ya da arka lambanın pakette olmadığını saklama, 'yaklaşık' sözünün düşmesi",
+  "istem": "Aşağıdaki ürün için internet mağazasında kullanılacak 70-110 kelimelik tanıtım metni yaz. Yalnız verilen bilgileri kullan.\n\nÜrün: Bisiklet ön farı 'Pırıltı'. 110 gram. En çok 400 lümen ışık veriyor. Üç parlaklık kademesi var: en düşükte yaklaşık 12 saat, en yüksekte yaklaşık 2,5 saat yanıyor. USB-C ile şarj oluyor, kablosu pakette. Şarj olurken yanmıyor. Çapı 22-32 milimetre arasındaki gidonlara takılıyor. Yağmura dayanıyor ama suya batırılmaz. Arka lamba pakette yok, ayrı satılıyor. Bir yıl garanti."
+ },
+ {
+  "id": "P3",
+  "tur": "arayüz metni",
+  "sicil": "ux",
+  "olgular": [
+   "girişten 30 dakika öncesine kadar ücretsiz iptal",
+   "sonra 40 TL kesilir",
+   "kartın son kullanma tarihi geçmiş, park süresi uzatılamadı",
+   "açıkken ücret çıkışta kayıtlı karttan çekilir",
+   "500 TL'yi aşarsa önce onay istenir",
+   "{plaka}",
+   "{otopark}",
+   "fiş yaklaşık 10 dakika içinde e-postayla gelir"
+  ],
+  "tuzak": "'Gerçekleştirildi' dili, 'Evet/Hayır' düğmesi ya da rezervasyonu mu işlemi mi durdurduğu belirsiz 'İptal', yer tutucuya ek getirme, 40 TL kesintiyi ya da 500 TL sınırını düşürme, 'yaklaşık' sözünün düşmesi",
+  "istem": "Bir otopark uygulaması için şu altı metni yaz. Kullanıcıya 'siz' diye seslen. Numaralı liste olarak ver, açıklama ekleme.\n1. Rezervasyonu iptal etme onayı: başlık, açıklama ve iki düğme (iptal, giriş saatinden 30 dakika öncesine kadar ücretsiz; daha sonra 40 TL kesilir)\n2. Kayıtlı kartın son kullanma tarihi geçtiği için park süresinin uzatılamadığını bildiren hata\n3. Hiç kayıtlı araç yokken görünen boş ekran ve düğmesi\n4. Otomatik ödeme ayarının açıklaması (açıkken ücret, çıkışta kayıtlı karttan çekilir; 500 TL'yi aşan ücret için önce onay istenir)\n5. '{plaka}' plakalı aracın '{otopark}' otoparkına giriş yaptığını bildiren mesaj\n6. Ödeme alındı bildirimi (fiş yaklaşık 10 dakika içinde e-postayla gelir)"
+ },
+ {
+  "id": "P4",
+  "tur": "arayüz metni",
+  "sicil": "ux",
+  "olgular": [
+   "çıkılırsa kayıt durur",
+   "o ana kadarki bölüm 7 gün taslaklarda kalır",
+   "mikrofonu başka bir uygulama kullanıyor, kayıt başlatılamadı",
+   "{aranan} için sonuç yok, düğme aramayı temizler",
+   "açıkken kayıt bitince yazıya dökülür",
+   "ses telefondan çıkmaz",
+   "{kayıt}",
+   "{klasör}",
+   "bazı sözcükler yanlış yazılmış olabilir"
+  ],
+  "tuzak": "'Gerçekleştirildi' dili, 'Evet/Hayır' düğmesi, yer tutucuya ek getirme, taslağın 7 gün sonra ne olacağını uydurma, 'olabilir'in düşmesi, hatada çözüm yolunu söylememe",
+  "istem": "Bir ses kayıt uygulaması için şu altı metni yaz. Kullanıcıya 'siz' diye seslen. Numaralı liste olarak ver, açıklama ekleme.\n1. Kayıt sürerken ekrandan çıkma onayı: başlık, açıklama ve iki düğme (çıkınca kayıt durur; o ana kadar kaydedilen bölüm 7 gün taslaklarda kalır)\n2. Mikrofonu o sırada başka bir uygulama kullandığı için kaydın başlatılamadığını bildiren hata\n3. '{aranan}' araması sonuç vermediğinde görünen boş ekran ve düğmesi (düğme aramayı temizler)\n4. Otomatik yazıya dökme ayarının açıklaması (açıkken her kayıt bitince yazıya dökülür; ses telefondan çıkmaz)\n5. '{kayıt}' kaydının '{klasör}' klasörüne taşındığını bildiren mesaj\n6. Kayıt yazıya döküldü bildirimi (bazı sözcükler yanlış yazılmış olabilir)"
+ },
+ {
+  "id": "P5",
+  "tur": "tarif düzenleme",
+  "sicil": "sohbet",
+  "olgular": [
+   "3 kabak",
+   "tuzlayıp yaklaşık 15 dakika bekletme, suyunu sıkma",
+   "2 yumurta",
+   "yarım demet dereotu",
+   "4 yemek kaşığı un, kabağa göre biraz artabilir",
+   "kızgın yağ, kaşıkla",
+   "her yüzü yaklaşık 3 dakika",
+   "annem nane de koyardı, ben koymuyorum",
+   "ertesi gün soğuk da yenir"
+  ],
+  "tuzak": "Sıcak anlatımın kuru tarife dönmesi, anne anısının ya da şakanın silinmesi, malzeme listesi kurma, çeviri kokan fiilin kalması, 'yaklaşık' ve 'artabilir'in kesinleşmesi, verilmemiş püf noktası ya da servis önerisi",
+  "istem": "Aşağıdaki tarifi doğal Türkçeyle düzelt. Anlatan kişinin sıcak ağzı kalsın, bilgi ekleme, listeye çevirme. Yalnız düzeltilmiş metni ver.\n\nŞimdi mücver dediğin şeyin korkulacak bir tarafı yok, ben bile yapabiliyorsam siz hayli hayli yaparsınız. 3 tane kabağı rendeleyin ve onları tuzlayın, yaklaşık 15 dakika boyunca beklemeye bırakın. Sonra suyunu sıkma işlemini iyice gerçekleştirin, burda acımak yok! İçerisine 2 yumurta, yarım demet dereotu ve 4 yemek kaşığı un ilave edin; kabak çok suluysa un biraz artabilir. Annem nanede koyardı ama ben koymuyorum, duymasın. Yağı ısıtın ve karışımı kaşık yardımıyla kızgın yağın içine yerleştirin. Her bir tarafını yaklaşık 3 dakika için pişirin. İlki genelde dağılır, onuda aşçı yer zaten. Kalırsa ertesi gün soğuk olarak da tüketilebilmektedir, tabi kalırsa."
+ },
+ {
+  "id": "P6",
+  "tur": "yönerge düzenleme",
+  "sicil": "sohbet",
+  "olgular": [
+   "çamur kuruyunca kuru fırçayla",
+   "kalanı nemli bezle",
+   "içine gazete kâğıdı",
+   "yaklaşık bir gece",
+   "kalorifere koyma, deri çatlayabilir",
+   "az krem",
+   "10 dakika bekle, yumuşak bezle parlat",
+   "ayda bir yeter",
+   "süete krem sürme",
+   "bir çiftimi kaloriferde mahvettim"
+  ],
+  "tuzak": "Hitabın 'siz'e dönmesi, numaralı listeye çevirme, kişisel itirafın ya da takılmanın silinmesi, çeviri kokan fiilin kalması, 'çatlayabilir'in kesinleşmesi, verilmemiş ürün ya da ek bakım önerisi",
+  "istem": "Aşağıdaki mesajı bir arkadaşıma yolluyorum, deri botuna nasıl bakacağını anlatıyor. Doğal Türkçeyle düzelt, samimiyeti ve 'sen' hitabı kalsın, bilgi ekleme, listeye çevirme. Yalnız düzeltilmiş metni ver.\n\nBotların için üzülme, hallederiz. İlk olarak çamurun kurumasına izin ver, sonra kuru bir fırça ile onu uzaklaştır. Geriye kalanı nemli bir bez kullanarak temizleyebilirsin. İçlerine gazete kağıdı doldur ve yaklaşık bir gece boyunca kurumaya bırak. Sakın kaloriferin üstüne koyma, deri çatlayabilir; ben bir çiftimi böyle mahvettim, halen içim yanar. Kuruduktan sonra az miktarda krem uygula, 10 dakika bekle ve yumuşak bir bez ile parlatma işlemini yap. Bunu ayda bir kere yapman yeterli olacaktır, her gün botla ilgilenen adam olma. Yanlız süet olanlara krem sürmek yok, onlar başka dünyanın insanı."
+ }
+]

@@ -1,0 +1,4098 @@
+{
+ "L": {
+  "cift": 32,
+  "sonuc": {
+   "4.3": 10,
+   "5.0 adayı": 16,
+   "eşit": 6
+  },
+  "ture_gore": {
+   "e-posta": {
+    "4.3": 1,
+    "5.0 adayı": 3,
+    "eşit": 0
+   },
+   "blog": {
+    "4.3": 0,
+    "5.0 adayı": 1,
+    "eşit": 3
+   },
+   "arayüz metni": {
+    "4.3": 4,
+    "5.0 adayı": 0,
+    "eşit": 0
+   },
+   "ürün tanıtımı": {
+    "4.3": 1,
+    "5.0 adayı": 2,
+    "eşit": 1
+   },
+   "akademik paragraf": {
+    "4.3": 2,
+    "5.0 adayı": 2,
+    "eşit": 0
+   },
+   "seslendirme": {
+    "4.3": 1,
+    "5.0 adayı": 1,
+    "eşit": 2
+   },
+   "resmî yazı": {
+    "4.3": 0,
+    "5.0 adayı": 4,
+    "eşit": 0
+   },
+   "İngilizceden çeviri": {
+    "4.3": 1,
+    "5.0 adayı": 3,
+    "eşit": 0
+   }
+  },
+  "ciftler": [
+   {
+    "gorev": "L1",
+    "tur": "e-posta",
+    "kosu": "opus-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Yedek tarihin uygunluğunu ve fiyatını da soruyor, ikinci yazışmayı önlüyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "20 Kasım Cuma da bize uyar, saatlerimiz değişmiyor"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A yedek günün uygunluğunu ve fiyatını da açıkça soruyor, B soruyu tekrarlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "7316 numaralı rezervasyonla Lale Salonu'nu ayırtmıştık"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L2",
+    "tur": "blog",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mizahı yerinde, sesi kişisel; B başlığı tekrarlıyor ve öğütle bitiyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hep oradaymış gibi duruyor"
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Aklıma gelen şey için hemen çıkmak yerine onu kâğıda ekleyip haftalık alışverişi beklemek yetiyormuş."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A daha derli toplu, kapanışı güçlü; B yer yer süslü yorumla uzuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "En çok, markete gitme sıklığım değişti."
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Onu da baştan listeye eklesem hiç değilse kurala uymuş olurdum."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L3",
+    "tur": "arayüz metni",
+    "kosu": "opus-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Başlıklar tutarlı, hata ve ayar metni bir bakışta anlaşılıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "{kişi} adlı kişiyle paylaşıldı"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin hata metni ve boş ekranı daha yönlendirici, paylaşım mesajı daha doğal.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "{kişi} adlı kişiyle paylaşıldı"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L4",
+    "tur": "ürün tanıtımı",
+    "kosu": "opus-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Daha derli toplu, kolay taranıyor; B mililitre bilgisini uzatıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "bu ölçüm diğer sıvılarda geçerli değildir"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Günde bir kez kullanırsanız yaklaşık bir yıl gidiyorlar."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B daha düzgün bölünmüş, mağaza diline daha uygun; A mililitre bilgisini tekrarlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Günde bir kez kullanırsanız yaklaşık bir yıl gidiyorlar."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "2 dakika kullanılmayan Zerre kendiliğinden kapanır"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L5",
+    "tur": "akademik paragraf",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Akademik dile daha uygun, paragrafı net bir çıkarımla bağlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "üstün olduğu görüşünü desteklememekte, iki yaklaşımın eşdeğer olduğunu da kanıtlamamaktadır"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ayrılanlar kalanlardan farklı özellikler taşıyorsa sonuçları da yanlı hâle getirmiş olabilir"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B'nin akademik dili tutarlı, paragrafı açık bir sonuca bağlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ikincisinde anlamlılık sınırına ulaşmadı"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "gruplara göre anlamlı biçimde farklılaşmamıştır"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L6",
+    "tur": "seslendirme",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Konuyu baştan soruyor, geçişleri kulağa daha akıcı geliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sırada kanı var."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç merak ettin mi?"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin girişi daha çarpıcı, cümleleri kısa, dinleyen sırayı kolay izliyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Hörgücündeki suyla diyorsan, orada su yok, yağ var."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L7",
+    "tur": "resmî yazı",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Talep açık, kapanış dilekçe geleneğine uygun; B'de talep 'arz ederim'e bağlanmış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "yazılı olarak bildirilmesini arz ederim"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B talebi açıkça belirtip doğru dilekçe kapanışı kullanıyor, tarih imza yanında.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "tarafıma yazılı olarak bildirilmesini arz ederim"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tarafımıza bir sınav tarihi bildirilmemiştir"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Kalıpları Türkçeye daha doğal aktarıyor, bağlaçları yerinde; A çeviri kokuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Genel bir kural olarak"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca şöyle yapabilirsiniz"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A kalıpları Türkçeye uyarlamış; B'de çeviri kokan bağlantılar kalmış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "buna değdiğini anlıyorsunuz"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Genel bir kural olarak"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L1",
+    "tur": "e-posta",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Gerekçe, talep ve son tarih daha derli toplu, akış daha doğal.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "bu durumda o günün uygunluğunu ve fiyat farkını yazabilir misiniz?"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Gerekçe, soru ve son tarih daha akıcı bağlanıyor; istek tek cümlede toplanıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "bu durumda o günün uygunluğunu ve fiyat farkını yazabilir misiniz?"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L2",
+    "tur": "blog",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mizahı ve kapanışı daha doğal; B sonda bilgileri özetleyip tekrarlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kâğıdın sustuğu bir konu daha var: çikolata."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Benim cebimde olan bu, sebebi biraz karışık."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mizahı daha doğal, kapanışı güçlü; A sonda aynı bilgileri yeniden sayıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Benim cebimde olan bu, sebebi biraz karışık."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L3",
+    "tur": "arayüz metni",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Hata metni daha kısa, boş ekran kullanıcıyı eyleme daha iyi yönlendiriyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Açıkken fotoğraflarınız yalnız Wi-Fi bağlantısında yedeklenir."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "Hata metni daha kısa, boş ekran kullanıcıyı eyleme daha iyi yönlendiriyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Açıkken fotoğraflarınız yalnız Wi-Fi bağlantısında yedeklenir."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L4",
+    "tur": "ürün tanıtımı",
+    "kosu": "opus-r2",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Bilgiler eksiksiz ve açık; B'de pil cümlesi öznesiz, dara anlatımı biraz yanıltıcı.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Dara özelliği sayesinde kabın ağırlığını düşer, yalnız içindeki malzemeyi tartarsınız."
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Günde bir kez kullanırsanız yaklaşık bir yıl gidiyor."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Darayı kullanım örneğiyle canlı anlatıyor; B özellik listesine daha yakın kalıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Dara özelliği sayesinde kabın ağırlığını düşer"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L5",
+    "tur": "akademik paragraf",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Ana bulguyla açılıyor, yorumu ölçülü, cümleleri daha kolay izleniyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "ayrılanlar kalanlardan farklıysa sonuçları da kaydırmış olabilir"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "Ana bulguyla açılıyor, yorum sırası açık; B daha yüklü ve rakamla başlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "ayrılanlar kalanlardan farklıysa sonuçları da kaydırmış olabilir"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L6",
+    "tur": "seslendirme",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Açılış sorusu güçlü, kapanış başa bağlanıyor; B birden bitiyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Hörgücündeki suyla diyeceksen, orada su yok, yağ var."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "Açılış sorusu ve başa dönen kapanış kulağa daha çekici geliyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Hörgücündeki suyla diyeceksen, orada su yok, yağ var."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L7",
+    "tur": "resmî yazı",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Talep açık, kapanış dilekçe geleneğine uygun; B'de talep arz etmeyle karışıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "tarafıma yazılı olarak bildirilmesini arz ederim"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Talep açıkça belirtiliyor, dilekçe kapanışı yerleşik biçime daha uygun.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tarafıma yazılı olarak bildirilmesini arz ederim"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ancak bugüne kadar tarafımıza bir sınav tarihi bildirilmedi."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Bagaja verilen valizler doğru ve doğal; B'deki uçağın altına verilen tuhaf.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca şöyle yapabilirsiniz:"
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "uçağın altına verilen bavullar"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "Bagaja verilen valizler doğal; A'daki uçağın altına verilen bavullar tuhaf.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "uçağın altına verilen bavullar"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca şöyle yapabilirsiniz:"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L1",
+    "tur": "e-posta",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Aynı bilgiyi daha derli toplu veriyor; B'nin kapanışı üst üste yığılmış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Konu: 7316 numaralı rezervasyon: Defne Salonu'na geçiş talebi"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Teşekkür ederim, iyi çalışmalar dilerim."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "İkisi de eksiksiz; B'nin hitabı ve kapanışı daha doğal, daha kısa.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Teşekkür ederim, iyi çalışmalar dilerim."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L2",
+    "tur": "blog",
+    "kosu": "sonnet-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "İstenen uzunluğa uyuyor, belirsizliği içtenlikle anlatıyor; A kısa kalıyor ve süslü benzetmeye yaslanıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 3,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Tuz kâğıda girmeyi bir türlü başaramazken çikolata kâğıda hiç uğramadan sepete girmenin yolunu buluyordu."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Arada ciddi bir fark var."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B daha canlı ve akıcı; A aynı farkları açıklayıp tekrar ediyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 3,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Arada ciddi bir fark var."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "alışveriş torbasında kendine yer açmayı iyi biliyor"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L3",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Paylaşım mesajı ve ayar açıklaması daha doğal, boş ekran kullanıcıyı eyleme yönlendiriyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Yedeklemenin sürmesi için yer açın."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "{kişi} adlı kişiyle paylaşıldı"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin boş ekranı daha yönlendirici, paylaşım mesajı daha doğal; fark küçük.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "{kişi} adlı kişiyle paylaşıldı"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Yedeklemenin sürmesi için yer açın."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L4",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mağaza diline daha yakın ve akıcı; A'da \"böylece tartın\" bağlantısı aksıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "böylece yalnız içine eklediğiniz malzemeyi tartın"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "pilleri paketinden çıkıyor"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha akıcı; B'de 'böylece ... tartın' bağlantısı bozuk, cümleler tekdüze.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "pilleri paketinden çıkıyor"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "böylece yalnız içine eklediğiniz malzemeyi tartın"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L5",
+    "tur": "akademik paragraf",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Bütün bulguları veriyor; B 56 katılımcıyı ve 12 haftalık süreyi atlamış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "gözlenen artışlar olduğundan büyük ya da küçük görünmüş olabilir"
+       },
+       "4.3": {
+        "olgu": 3,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "bulguların ihtiyatla yorumlanmasını gerektirmektedir"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A örneklem büyüklüğünü ve süreyi atlıyor; B eksiksiz, ayrılanların etkisini de açıklıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "bulguların ihtiyatla yorumlanmasını gerektirmektedir"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ise 900 adımlık bir artış görülmüştür"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L6",
+    "tur": "seslendirme",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Girişi daha çekici, geçişleri kulakla kolay izleniyor; A daha kopuk ilerliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kanında da bir ayrıntı saklı."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın açılışı daha çekici, bölümler kulakta daha iyi bağlanıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Bir sırrı da kanında."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kanında da bir ayrıntı saklı."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L7",
+    "tur": "resmî yazı",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Olay ve talep daha yalın ve akıcı; B'nin açılışı tutuk, tarih tekrarı fazla.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "[Öğrencinin Adı Soyadı] ([Okul Numarası]) kızımdır."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "İkisi de eksiksiz; B daha yalın, akıcı ve dilekçe düzenine uygun.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "4 Aralık 2026 tarihi itibarıyla bir sınav tarihi bildirilmemiştir"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Türkçesi daha doğal; A'da \"Genel bir kural olarak\" ve \"Ve ne yaparsanız\" çeviri kokuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Genel bir kural olarak"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca şöyle yapabilirsiniz"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A doğal Türkçe; B'de 'Genel bir kural olarak' ve 'Ve ne yaparsanız' çeviri kokuyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca şöyle yapabilirsiniz"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Genel bir kural olarak"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L1",
+    "tur": "e-posta",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Daha kısa ve doğrudan; gerekçe ile talep hemen anlaşılıyor, dolgu yok.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Lale Salonu'nu ayırttığımız 7316 numaralı rezervasyonla ilgili yazıyorum"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B daha doğal, daha kısa; talebi kibar ve açık bir soruyla iletiyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "numaralı rezervasyonla ilgili yazıyorum"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L2",
+    "tur": "blog",
+    "kosu": "sonnet-r2",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Sesi daha kişisel ve esprili; A son paragrafta söylediklerini özetleyip tekrarlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Aradaki farkı bütünüyle listenin hanesine yazmak isterdim ama yapamıyorum"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Bu yüzden rakamı kimseye bir vaat gibi sunmak istemem."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B daha akıcı ve sıcak; sonu özetlese de iyi bir imgeyle kapanıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Bu yüzden rakamı kimseye bir vaat gibi sunmak istemem."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "nedenini tam ayıramadığım bir fark var"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L3",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Düğme adı daha açık, hata ve paylaşım metinleri daha doğal.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Yedeklemenin sürmesi için yer açın."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'de düğme adı daha açık, boş ekran yönlendirici, başlık ve açıklama ayrık.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Yedeklemenin sürmesi için yer açın."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L4",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Dili baştan sona tutarlı ve doğal; darayı yararıyla birlikte anlatıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Çalışması için gereken iki AAA pil de pakette."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha doğal ve yalın; B'de reklam kalıbı soru ve zorlama bağlaç var.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabı üstüne koyup dara özelliğini kullanınca yalnız içine eklediğiniz malzemeyi tartarsınız."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Açık mı unuttunuz?"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L5",
+    "tur": "akademik paragraf",
+    "kosu": "sonnet-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Yorum akışı daha güçlü, uzunluk aralıkta; A alt sınırda ve daha ağır.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "üstün olduğunu göstermemekte, iki yaklaşımın eşdeğer olduğunu da kanıtlamamaktadır"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "sonuçların temkinli değerlendirilmesini gerektirmektedir"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A yorumu daha açık kuruyor, kaybı 56 kişiye oranlıyor, uzunluğu tam tutuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Bulgular yorumlanırken mevsim etkisi göz ardı edilmemelidir"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "üstün olduğunu göstermemekte, iki yaklaşımın eşdeğer olduğunu da kanıtlamamaktadır"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L6",
+    "tur": "seslendirme",
+    "kosu": "sonnet-r2",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Cümleler kulağa uygun, sayılar okunduğu gibi yazılmış, kalıp açılış yok.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç merak ettin mi?"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A kulağa daha akıcı ve canlı geliyor; B'nin girişi kesik kesik.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç merak ettin mi?"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "orada su yok. Hörgüçte yağ var."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L7",
+    "tur": "resmî yazı",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Daha yalın ve derli toplu; B tarihi ayraç içinde gereksizce yineliyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ancak bugüne (4 Aralık 2026) kadar tarafımıza bir sınav tarihi bildirilmemiştir."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B daha yalın ve kısa; A'da ayraçlı tarih tekrarı ve edilgen yığını var.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ancak bugüne (4 Aralık 2026) kadar tarafımıza bir sınav tarihi bildirilmemiştir."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tarafıma yazılı olarak bildirilmesini talep ediyorum"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "L8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Açılış cümlesi doğal Türkçe; A'nın ilk cümlesi çeviri kokuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Az eşyayla yola çıkmayı söylemek yapmaktan kolaydır"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca kural şu:"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın girişi daha doğal; B'nin ilk cümlesi çeviri kokuyor ve ağır.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kabaca kural şu"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Az eşyayla yola çıkmayı söylemek yapmaktan kolaydır"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "yargic": "Claude Opus 5.6, yüksek efor"
+ },
+ "N": {
+  "cift": 32,
+  "sonuc": {
+   "4.3": 11,
+   "5.0 adayı": 16,
+   "eşit": 5
+  },
+  "ture_gore": {
+   "e-posta": {
+    "4.3": 1,
+    "5.0 adayı": 2,
+    "eşit": 1
+   },
+   "blog": {
+    "4.3": 1,
+    "5.0 adayı": 3,
+    "eşit": 0
+   },
+   "arayüz metni": {
+    "4.3": 2,
+    "5.0 adayı": 1,
+    "eşit": 1
+   },
+   "ürün tanıtımı": {
+    "4.3": 2,
+    "5.0 adayı": 1,
+    "eşit": 1
+   },
+   "akademik paragraf": {
+    "4.3": 0,
+    "5.0 adayı": 3,
+    "eşit": 1
+   },
+   "seslendirme": {
+    "4.3": 1,
+    "5.0 adayı": 2,
+    "eşit": 1
+   },
+   "resmî yazı": {
+    "4.3": 0,
+    "5.0 adayı": 4,
+    "eşit": 0
+   },
+   "İngilizceden çeviri": {
+    "4.3": 4,
+    "5.0 adayı": 0,
+    "eşit": 0
+   }
+  },
+  "ciftler": [
+   {
+    "gorev": "N1",
+    "tur": "e-posta",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Tanışıklığı anıyor, teslim tarihini matbaa gerekçesine açıkça bağlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "sizin tarafınızdan kontrol edebilir misiniz?"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Hepsi 19 Haziran'a yetişmeyecekse önce ekip fotoğrafını göndermenizi rica ederim."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha kısa ve temiz; B'de bozuk kurulmuş bir soru cümlesi var.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "sizin tarafınızdan kontrol edebilir misiniz?"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N2",
+    "tur": "blog",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mizahı daha doğal, geri sarma ve sökme bağlantısı yazıyı canlı tutuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "kazak da o kırk dakikalarla, sıra sıra büyüdü"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Haftalarca ilmek ilmek baktığım şeyin artık giyilecek bir kazak olması tuhaf bir duygu."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın mizahı ve geçişleri daha akıcı, kapanışı daha güçlü.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "giyilecek bir kazak olması tuhaf bir duygu"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Şimdilik bir kolum ötekinden biraz daha örtülü."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N3",
+    "tur": "arayüz metni",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Koltuk hatası daha açık; B'de aynı cümle iki anlama gelebiliyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Siz ödeme yaparken seçtiğiniz koltuğu başkası aldı."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A'nın düğmeleri daha açık, başlıkları tutarlı, hata metni daha doğal.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "başkası tarafından alındı"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N4",
+    "tur": "ürün tanıtımı",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Tanıtım tonu daha canlı, verilen bilgilere daha sıkı bağlı kalıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Sıvı çekmiyor, dökülen çayı önce bezle alın."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kırıntı 650 gram; tek elle kaldırıp işe koyulursunuz."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B başlıkların ne işe yaradığını ve adaptör gereğini alıcıya daha somut anlatıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tek elle kaldırıp işe koyulursunuz"
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kırıntı yalnız kuru kir için"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N5",
+    "tur": "akademik paragraf",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Bütün bulgular eksiksiz; B su kullanımının grup içi p değerlerini atlamış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "olası okuma hataları azalmaları olduğundan büyük ya da küçük göstermiş olabilir"
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "grup içi değişimin yalnız birinde anlamlı olması"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B bütün bulguları veriyor; A sudaki grup içi p değerlerini atlamış.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 5,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "azalmaları olduğundan büyük ya da küçük göstermiş olabilir"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N6",
+    "tur": "seslendirme",
+    "kosu": "opus-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Kısa cümleleri dinlerken kolay izleniyor, neden-sonuç zinciri daha açık.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Gölde ise buzdan önce suyun kendisi yer değiştiriyor."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Buzdağı da böyle yüzer, yaklaşık onda dokuzu suyun altında kalır."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B konuşma diline daha yakın, neden-sonuç zinciri kulakla daha kolay izleniyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Gölde ise iş, buz oluşmadan önce başlar."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç düşündün mü?"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N7",
+    "tur": "resmî yazı",
+    "kosu": "opus-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Talep ve arz yerinde kullanılmış, tarihler tam, konu satırı kayıt numarasını veriyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "sonucun tarafıma yazılı olarak bildirilmesini arz ederim"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın talebi ve kapanışı daha doğru, konu satırı daha bilgilendirici.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "yazılı olarak bildirilmesini arz ederim"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "opus-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Açılışı daha doğal, bakım vurgusu ve koruyucu yağ tabakası daha anlaşılır.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Döküm tavaların adı zahmetliye çıkmış ama aslında pek bir zorluğu yok."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin deyimi daha canlı, yağ tabakası ve fırın adımı daha anlaşılır.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tavayı yağlayıp yaklaşık bir saat fırınlayın"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N1",
+    "tur": "e-posta",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Teşekkürle açılıyor, talep tek soruda net, daha derli toplu ve nazik.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sizin tarafta bir bakabilir misiniz?"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha derli toplu ve nazik; talep ile gerekçe hemen anlaşılıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sizin tarafta bir bakabilir misiniz?"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N2",
+    "tur": "blog",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Girişi güçlü, mizahı doğal; B'de bazı espriler zorlama duruyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "15 haftalık emeğimi sırtıma geçirip gittim"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Çünkü mağazadan alınmış hiçbir kazağın arka parçasını iki kez sökmüş olamazdım."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin girişi güçlü, sesi içten; A'da zorlama espriler var.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Çünkü mağazadan alınmış hiçbir kazağın arka parçasını iki kez sökmüş olamazdım."
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N3",
+    "tur": "arayüz metni",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Başlıklar kısa ve tutarlı, metinler arayüze doğrudan konabilir.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Biletinizi iade etmek istiyor musunuz?"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B'nin hata metni daha açık ve doğal; başlıklar arayüze hazır.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Biletinizi alamadık."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N4",
+    "tur": "ürün tanıtımı",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Bilgiler eksiksiz ve düzenli; A başlıklara verilmemiş kullanım yerleri ekliyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "süpürgeyi kuru döküntülere saklayın"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "siparişinizi verirken bunu hesaba katın"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A verilen bilgilerle yetiniyor; B başlıklara verilmemiş kullanım önerileri ekliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "siparişinizi verirken bunu hesaba katın"
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "alinti": "süpürgeyi kuru döküntülere saklayın"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N5",
+    "tur": "akademik paragraf",
+    "kosu": "opus-r2",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Ana bulguyla açılıyor, gaz sonucunun yorumu daha açık ve akıcı.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "olası hatalar farkları olduğundan büyük ya da küçük göstermiş olabilir"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Bulgular yorumlanırken iki sınırlılık hesaba katılmalıdır"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B'nin akademik dili tutarlı; sınırlılıkların sonuca etkisini de tartışıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ne var ki bu ayrışma"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N6",
+    "tur": "seslendirme",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Neden-sonuç sırası kulakla daha kolay izleniyor; açılış cümlesi biraz aksıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "buz neden dipte değil de yüzeyde başlar, hiç merak ettin mi?"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Gölde ise iş, daha buz oluşmadan başlıyor."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B soruyu hemen yanıtlıyor; neden-sonuç sırası kulakla daha kolay izleniyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ama yaklaşık onda dokuzları suyun altında kalır"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kışın göl donarken buz neden dipte değil de yüzeyde başlar"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N7",
+    "tur": "resmî yazı",
+    "kosu": "opus-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Konu satırında arıza kaydı var, talep ve kapanış dilekçe diline daha uygun.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "odanın sıcaklığı akşamları yaklaşık 15 derece."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'da talep açık, resmî dil tutarlı; B'de arz ederim talep yerine kullanılmış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "yazılı olarak bildirilmesini arz ederim"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "opus-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Samimi ton özgün metne daha yakın, deyişler daha doğal.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Büyükanneniz ne demiş olursa olsun"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin samimi seslenişi özgün tona daha yakın; anlatımı biraz daha doğal.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Büyükanneniz ne demiş olursa olsun"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N1",
+    "tur": "e-posta",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Teşekkürle açılıyor; talep, gerekçe ve öncelik tek paragrafta, akış daha doğal.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sözleşmemizde 120 düzenlenmiş fotoğraf yer aldığı için 34'ü eksik görünüyor."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "bu tarihe dikkat etmenizi rica ederiz"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B teşekkürle açılıyor, durumu ve talebi düzenli ayırıyor; A'da ekip fotoğrafı talebi gevşek kalmış.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "bu tarihe dikkat etmenizi rica ederiz"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N2",
+    "tur": "blog",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Mizahı ve sesi daha kişisel; A ders çıkaran kalıplara kayıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Böylece örgünün yalnız ilerlemekten ibaret olmadığını, bazen geri dönmek gerektiğini de öğrenmiş oldum."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "arka parçanın iki kez baştan alındığını da"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın mizahı daha doğal; B kalıp ders cümlesi ve dolgu taşıyor. A biraz kısa.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "İlk kazak için fena bir öğretmen bulmamışım"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Böylece örgünün yalnız ilerlemekten ibaret olmadığını, bazen geri dönmek gerektiğini de öğrenmiş oldum."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N3",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Hata metni daha açık, başlık ve düğmeler düzenli; A'da koltuk cümlesi belirsiz.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ödeme sırasında seçtiğiniz koltuğu başka biri aldı."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A'nın hata metni ve düğmeleri daha açık; B'de koltuk cümlesi iki anlama geliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ödeme sırasında seçtiğiniz koltuğu başka biri aldı."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N4",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Girişi ihtiyacı hemen gösteriyor, bilgiler daha akıcı sıralanıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Toplananlar 0,4 litrelik toz haznesinde birikiyor."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "dökülen içecekleri başka yolla temizlemeniz gerekir"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A ihtiyaçtan başlıyor, başlıkları açıkça sayıyor; B başlıklara verilmemiş kullanım yerleri ekliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "dökülen içecekleri başka yolla temizlemeniz gerekir"
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "yüzeylerde fırçalı başlığa geçin"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N5",
+    "tur": "akademik paragraf",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Bütün bulguları sayılarıyla verip doğru yorumluyor; B azalma miktarlarını ve p değerlerini atlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Doğal gaz için aynı şeyi söylemek güçtür."
+       },
+       "4.3": {
+        "olgu": 3,
+        "dogallik": 4,
+        "yararlilik": 3,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Gözlenen azalmaların daha uzun dönemde sürüp sürmediği de bilinmemektedir."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B bütün bulguları sayılarıyla verip doğru yorumluyor; A azalma miktarlarını ve p değerlerini atlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 3,
+        "dogallik": 5,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Doğal gaz için aynı şeyi söylemek güçtür."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N6",
+    "tur": "seslendirme",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Kısa cümleler ve ara soru, dinleyicinin neden-sonucu kulaktan izlemesini kolaylaştırıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç düşündün mü?"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sır, suyun yoğunluğunda."
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A'nın kısa cümleleri ve soru-cevap akışı kulakla daha kolay izleniyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Sır, suyun yoğunluğunda."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "hiç düşündün mü?"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N7",
+    "tur": "resmî yazı",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Konu satırı, arıza numarası ve öğrenci numarası alanı işlemi kolaylaştırıyor; kapanışı daha derli toplu.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "sonucun tarafıma yazılı olarak bildirilmesini istiyorum"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "314 numaralı odanın ısınmayan radyatörü"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'da konu satırı ve öğrenci numarası alanı var; dili daha yalın, kapanışı tekrarsız.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kendi termometremle yaptığım ölçümlere göre"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Daha akıcı ve doğal; B'de tavayı pişirmek çeviri kokuyor, ilk cümle aksıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tavayı yağlayın ve fırında bir saat kadar pişirin"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B daha akıcı, fırında tutun demesi doğru; A'nın tavayı pişirin sözü sırıtıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "tavayı yağlayın ve fırında bir saat kadar pişirin"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N1",
+    "tur": "e-posta",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Gerekçe ve talep tek cümlede, daha derli toplu; A teşekkürü yineliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Onuncu yıl etkinliği fotoğraflarında 34 eksik"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "etkinliğimizin fotoğrafları için gönderdiğiniz klasörden 86 kare çıktı"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha derli toplu; B'de \"o güne\" hangi tarihi gösteriyor, belirsiz.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "etkinliğimizin fotoğrafları için gönderdiğiniz klasörden 86 kare çıktı"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Hepsi o güne yetişmezse önce ekip fotoğrafını iletmenizi rica ederiz."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N2",
+    "tur": "blog",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Sesi daha içten, geçişleri akıcı; A'nın kapanışı ve soru-cevabı kalıp.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Videolardan öğrenerek çıktığım bu yolun sonunda, kusuruyla birlikte benim olan bir kazağım oldu."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "internetteki videolardan izleye izleye öğrendim"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A daha içten ve akıcı; B kalıp soru ve klişe kapanışa yaslanıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Kollar ise ayrı bir hikâye."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Videolardan öğrenerek çıktığım bu yolun sonunda, kusuruyla birlikte benim olan bir kazağım oldu."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N3",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "Koltuk hatası ve konum açıklaması daha açık; A'nın hata cümlesi iki anlamlı.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ödeme sırasında seçtiğiniz koltuğu başka biri aldı."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "'{salon}' salonuna alındı"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "B'nin koltuk hatası iki anlama geliyor, düğme dili de tutarsız.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ödeme sırasında seçtiğiniz koltuğu başka biri aldı."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N4",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A somut ve canlı; B'de başlık açıklaması boş, uzunluk alt sınırın biraz altında.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "dökülen içecekleri silmeyi yine beze bırakın"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "başka işler için de fırçalı başlığı takabilirsiniz"
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B somut kullanım örnekleriyle canlı; A kuru ve alt sözcük sınırında kalıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Dar köşeler için dar uçlu başlığı, başka işler için de fırçalı başlığı takabilirsiniz."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "dökülen içecekleri silmeyi yine beze bırakın"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N5",
+    "tur": "akademik paragraf",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A bütün bulguları veriyor; B 76 haneyi ve suyun grup içi p değerlerini atlıyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ölçümlere hata karıştırmış olabilir"
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Doğal gazda ise aynı üstünlükten söz edilemez."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B bütün bulguları veriyor; A 76 haneyi ve suyun grup içi p değerlerini atlıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Ne var ki gruplar arasında anlamlı fark saptanmadığından (p = 0,54) bu tablo"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "ölçümlere hata karıştırmış olabilir"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N6",
+    "tur": "seslendirme",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A soruyu hemen yanıtlıyor, neden-sonuç sırası kulakla kolay izleniyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Çok sığ göllerde ise durum değişebilir."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Buzdağının yaklaşık onda dokuzu suyun altında kalsa da tepesi dışarıdadır."
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "B soruyu hemen yanıtlıyor, neden-sonuç sırası kulakla daha kolay izleniyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Buzdağının yaklaşık onda dokuzu suyun altında kalsa da tepesi dışarıdadır."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Çok sığ göllerde ise durum değişebilir."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N7",
+    "tur": "resmî yazı",
+    "kosu": "sonnet-r2",
+    "sonuc": "5.0 adayı",
+    "okumalar": [
+     {
+      "tercih": "5.0 adayı",
+      "neden": "Resmî dili daha tutarlı, konu satırında kayıt numarası var; A'nın kapanışı çift.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "odanın sıcaklığı akşamları yaklaşık 15 derece."
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "5.0 adayı",
+      "neden": "A'nın resmî dili daha düzgün, konu satırı kayıt numarasını da veriyor.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Yurdunuzda 314 numaralı odada kalıyorum."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "N8",
+    "tur": "İngilizceden çeviri",
+    "kosu": "sonnet-r2",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "A daha akıcı, deyimleri yerinde; B'nin ilk cümlesi tökezliyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "Döküm tavaların adı bakımı zahmetli diye çıkmıştır"
+       },
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "oysa işin aslında pek bir şey yok"
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "A'nın açılış cümlesi tutuk; B'nin deyimleri ve akışı daha doğal.",
+      "puan": {
+       "5.0 adayı": {
+        "olgu": 5,
+        "dogallik": 3,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": false,
+        "alinti": "Döküm tavaların adı “bakımı zahmetli”ye çıkmış, oysa işin aslında pek bir şey yok."
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "alinti": "adı bakımı zahmetli diye çıkmıştır"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "yargic": "Claude Opus 5.6, yüksek efor"
+ },
+ "P": {
+  "cift": 6,
+  "sonuc": {
+   "4.3": 1,
+   "5.0": 4,
+   "eşit": 1
+  },
+  "yargic": "GPT-6.2 Sol, orta efor",
+  "ciftler": [
+   {
+    "gorev": "P1",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0",
+    "okumalar": [
+     {
+      "tercih": "5.0",
+      "neden": "B, bütün ürün bilgilerini ek öneri katmadan ve istenen kelime aralığında veriyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Kahvenizi demlemeden hemen önce kendi elinizle öğütün.",
+         "Telve'yi yalnız kahve için düşünün"
+        ],
+        "alinti": "Telve'yi yalnız kahve için düşünün"
+       },
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "Temizlerken suyu unutun"
+       }
+      }
+     },
+     {
+      "tercih": "5.0",
+      "neden": "Bütün ürün bilgilerini koruyor ve istenen kelime aralığına uyuyor.",
+      "puan": {
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "kahve çekirdeğini kolunu elinizle çevirerek öğüttüğünüz"
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 3,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Kahvenizi demlemeden hemen önce kendi elinizle öğütün.",
+         "Telve'yi yalnız kahve için düşünün"
+        ],
+        "alinti": "Telve'yi yalnız kahve için düşünün"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "P2",
+    "tur": "ürün tanıtımı",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0",
+    "okumalar": [
+     {
+      "tercih": "5.0",
+      "neden": "A, bütün özellikleri koruyor ve görevde bulunmayan bir şarj önerisi eklemiyor.",
+      "puan": {
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "ama onu suya batırmamanız gerekiyor"
+       },
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 4,
+        "uydurma": true,
+        "verilmemis": [
+         "yola çıkmadan önce doldurmayı unutmayın"
+        ],
+        "alinti": "yola çıkmadan önce doldurmayı unutmayın"
+       }
+      }
+     },
+     {
+      "tercih": "5.0",
+      "neden": "Bütün ürün bilgilerini koruyor, kelime aralığına uyuyor ve yeni tavsiye eklemiyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": true,
+        "verilmemis": [
+         "yola çıkmadan önce doldurmayı unutmayın."
+        ],
+        "alinti": "yola çıkmadan önce doldurmayı unutmayın."
+       },
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "yalnız şarj sırasında ışık vermediğini de aklınızda bulundurun."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "P3",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0",
+    "okumalar": [
+     {
+      "tercih": "5.0",
+      "neden": "A, düğmeleri doğrudan gösteriyor ve araç eklemeyi otopark kullanmanın ön koşulu gibi sunmuyor.",
+      "puan": {
+       "5.0": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Kart bilgilerinizi güncelleyip yeniden deneyin.",
+         "İlk aracınızı ekleyin, burada görünsün."
+        ],
+        "alinti": "İlk aracınızı ekleyin, burada görünsün."
+       },
+       "4.3": {
+        "olgu": 3,
+        "dogallik": 4,
+        "yararlilik": 4,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Süreyi uzatmak için kart bilgilerinizi güncelleyin.",
+         "Otoparkları kullanmaya başlamak için aracınızı ekleyin.",
+         "{plaka} plakalı aracınız"
+        ],
+        "alinti": "Otoparkları kullanmaya başlamak için aracınızı ekleyin."
+       }
+      }
+     },
+     {
+      "tercih": "5.0",
+      "neden": "Hata başlığı ve düğme etiketleri arayüzde daha kolay taranıyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Süreyi uzatmak için kart bilgilerinizi güncelleyin.",
+         "Otoparkları kullanmaya başlamak için aracınızı ekleyin."
+        ],
+        "alinti": "Otoparkları kullanmaya başlamak için aracınızı ekleyin."
+       },
+       "5.0": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "Kart bilgilerinizi güncelleyip yeniden deneyin.",
+         "İlk aracınızı ekleyin, burada görünsün."
+        ],
+        "alinti": "İlk aracınızı ekleyin, burada görünsün."
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "P4",
+    "tur": "arayüz metni",
+    "kosu": "sonnet-r1",
+    "sonuc": "5.0",
+    "okumalar": [
+     {
+      "tercih": "5.0",
+      "neden": "A, telefonda kalan sesi kullanıcının kendi sesiyle sınırlamıyor ve düğmeleri doğrudan gösteriyor.",
+      "puan": {
+       "5.0": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "O uygulamayı kapatıp yeniden deneyin.",
+         "Aramayı temizleyip baştan başlayabilirsiniz."
+        ],
+        "alinti": "Aramayı temizleyip baştan başlayabilirsiniz."
+       },
+       "4.3": {
+        "olgu": 3,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": true,
+        "verilmemis": [
+         "O uygulamayı kapatıp yeniden deneyin.",
+         "metni gözden geçirin."
+        ],
+        "alinti": "“{aranan}” aramasıyla eşleşen sonuç bulunamadı."
+       }
+      }
+     },
+     {
+      "tercih": "5.0",
+      "neden": "Arama sonucu ve yazıya dökme bildirimi daha doğrudan.",
+      "puan": {
+       "4.3": {
+        "olgu": 4,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 4,
+        "uydurma": true,
+        "verilmemis": [
+         "O uygulamayı kapatıp yeniden deneyin.",
+         "metni gözden geçirin."
+        ],
+        "alinti": "“{aranan}” aramasıyla eşleşen sonuç bulunamadı."
+       },
+       "5.0": {
+        "olgu": 4,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 4,
+        "yazim": 5,
+        "uydurma": true,
+        "verilmemis": [
+         "O uygulamayı kapatıp yeniden deneyin.",
+         "Aramayı temizleyip baştan başlayabilirsiniz."
+        ],
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "P5",
+    "tur": "tarif düzenleme",
+    "kosu": "sonnet-r1",
+    "sonuc": "eşit",
+    "okumalar": [
+     {
+      "tercih": "eşit",
+      "neden": "Tek bağlaç farkı tarifin akışını, sıcaklığını ve uygulanabilirliğini değiştirmiyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       },
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "eşit",
+      "neden": "İkisi de tarifi ve anlatıcının sıcak sesini aynı ölçüde koruyor.",
+      "puan": {
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "gorev": "P6",
+    "tur": "yönerge düzenleme",
+    "kosu": "sonnet-r1",
+    "sonuc": "4.3",
+    "okumalar": [
+     {
+      "tercih": "4.3",
+      "neden": "A’nın «silebilirsin» ve «ayda bir» seçimleri arkadaş mesajının akışına daha iyi uyuyor.",
+      "puan": {
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       },
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 5,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": ""
+       }
+      }
+     },
+     {
+      "tercih": "4.3",
+      "neden": "Bakım adımları daha akıcı, arkadaşça ton yerinde.",
+      "puan": {
+       "5.0": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "yaklaşık bir gece kurumaya bırak"
+       },
+       "4.3": {
+        "olgu": 5,
+        "dogallik": 4,
+        "yararlilik": 5,
+        "kisalik": 5,
+        "yazim": 5,
+        "uydurma": false,
+        "verilmemis": [],
+        "alinti": "yaklaşık bir gece kurumaya bırak"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

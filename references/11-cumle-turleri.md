@@ -50,7 +50,7 @@ Eksiltili cümle üzerine kaynaklar ayrışır (bkz. "Çelişen bulgular"): bir 
 |---|---|---|---|---|
 | Olumlu | Eylemin yapıldığını/varlığın bulunduğunu bildirir | Bu mahallede herkes birbirini tanır. | Tez savunması yarın yapılacak. | Varsayılan; bilgi ve iddia cümleleri. |
 | Olumsuz | -ma/-me, değil, yok, -sIz, ne…ne | Bugün hiçbir şey yazamadım. | Bu iş bir günde bitmez. | Sınır, ret, çürütme, kanıt yokluğu ("etki saptanmadı"). Akademik metinde sınırlılık bildirimi. |
-| Soru | -mI eki, soru zamir/sıfat/zarfları, tonlama; amaç bilgi edinme, şüphe giderme veya onaylatma | Raporu kim okudu? | Bu sonuca nasıl vardınız? | Okuru düşünmeye çağırma, bölüm açılışı ("Peki bu yöntem gerçekten işe yarıyor mu?"), röportaj, sunum akışı. |
+| Soru | -mI eki, soru zamir/sıfat/zarfları, tonlama; amaç bilgi edinme, şüphe giderme veya onaylatma | Raporu kim okudu? | Bu sonuca nasıl vardınız? | Okuru düşünmeye çağırma, bölüm açılışı ("Bu yöntem hangi durumda işe yarar?"), röportaj, sunum akışı. Hemen ardından kendin yanıtlayacaksan yanıtı düz cümleyle yaz. |
 | Sözde (retorik) soru | Yanıt beklemeden vurgu için sorulur | Bunu kim istemez ki? | Başka ne yapabilirdim? | Vurgu, ikna, sohbet, köşe yazısı. Akademik metinde de yerini bulur; her paragrafa yayılırsa tekdüze durur (çıkarım). |
 | Ünlem | Sevinç, korku, şaşkınlık, sitem; ünlem işareti, ses tonu, "ne", "ki" | Ne güzel bir sabah! | Yeter artık! | Duygu; sohbet, edebî anlatım, mesaj. Resmî ve akademik metinde az görülür (gözlem). |
 | Emir | Emir kipi; bazen dilek/uyarı/şikâyet de taşır | Raporu yarına kadar gönderin. | Kapıyı kapat. | Yönerge, talimat, klinik/teknik adım listesi, uyarı. Resmî yazışmada kibar kalıpla yumuşatılır ("Rica ederiz"). |
@@ -89,7 +89,7 @@ Anlamca ilgili bağımsız cümlelerin virgül veya noktalı virgülle art arda 
 | Alt tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman |
 |---|---|---|---|---|
 | Bağımlı sıralı | Cümleler ortak bir öğeyi (genelde özne) paylaşır | Kalktı, yüzünü yıkadı, çantasını aldı. | Dün akşama kadar çalıştım, çok yoruldum. | Ardışık eylemler; hızlı ve akıcı tempo, seri anlatım. |
-| Bağımsız sıralı | Hiçbir öğe ortak değil; anlam ilgisi var | Dışarıda kar yağıyor; içeride soba yanıyor. | Sözü bol, işi az. | Karşıtlık/paralellik, atasözü ritmi, vurgu; noktalı virgül gerektiğinde cümle gruplarını ayırır. |
+| Bağımsız sıralı | Hiçbir öğe ortak değil; anlam ilgisi var | Dışarıda kar yağıyor, içeride soba yanıyor. | Sözü bol, işi az. | Karşıtlık/paralellik, atasözü ritmi, vurgu; noktalı virgül gerektiğinde cümle gruplarını ayırır. |
 
 ### 4.4 Bağlı cümle
 
@@ -98,7 +98,7 @@ Bağlaçlarla bağlanan cümleler; bağlaçlar cümle öğesi sayılmaz.
 | Alt tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman |
 |---|---|---|---|---|
 | Ki'li bağlı | "ki" ile bağlanır (genellikle ana cümle başta, açıklayıcı cümle sonda) | Öyle yorgunum ki ayakta duramıyorum. | Kızıl akşamı seyret ki gün bitmekte. | Sonuç/açıklama vurgusu, anlatı. |
-| Diğer bağlaçlarla | ve, ama, fakat, çünkü, da, veya… | Çok denedi ama olmadı. | Işıkları söndürdük ve beklemeye başladık. | Karşıtlık, neden, ekleme, seçenek. Bağlaç seçimi için "Türkçe Bağlaçlar" dokümanına bak. |
+| Diğer bağlaçlarla | ve, ama, fakat, çünkü, da, veya… | Çok denedi ama olmadı. | Işıkları söndürdük ve beklemeye başladık. | Karşıtlık, neden, ekleme, seçenek. Bağlaç seçimi için [03](03-baglaclar-ve-gecisler.md). |
 
 ### 4.5 Karma yapı
 
@@ -112,7 +112,7 @@ Aşağıdakiler ders notlarından türetilmiş yazarlık önerileridir; araştı
 | Gözlenen kalıp | Tek tip yapı | Çeşitleme aracı |
 |---|---|---|
 | Hep "özne + nesne + yüklem" | Kurallı basit cümleler art arda | Girişik cümle (fiilimsiyle yan yargı), zarf-fiil ("-ip", "-ince", "-erek"), isim-fiil ("-me", "-dığı") |
-| Hep "ve / ama / çünkü" | Bağlı cümle | Sıralı cümle (virgül/noktalı virgül), şartlı cümle, ki'li cümle, farklı bağlaç ("Türkçe Bağlaçlar") |
+| Hep "ve / ama / çünkü" | Bağlı cümle | Sıralı cümle (virgülle), şartlı cümle, ki'li cümle, farklı bağlaç ([03](03-baglaclar-ve-gecisler.md)) |
 | Hep aynı uzunluk | 15 sözcüklük cümleler | Uzun cümle + 3-5 sözcüklük basit cümle (ritim) |
 | Hep olumlu bildirme | Olumlu cümle | Soru/sözde soru, olumsuz sınırlama, emir (yönerge) |
 | Her cümle yüklemle biter | Kurallı cümle | Devrik cümle ve eksiltili cümle: vurgu, sohbet ve edebî anlatımda öne çıkar; her türde seçilebilir |

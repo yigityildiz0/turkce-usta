@@ -35,7 +35,7 @@ Kullanıcının biçim ve kapsam talimatını uygula. *Yalnız imla* istendiyse 
 
 ## 2. Çeviri kalıpları
 
-**[Varsayılan]** Model İngilizce ifadeyi aktarırken Türkçeye cümle iskeletini de taşıyabilir. Aşağıdaki 25 kalıbı tarama ipucu olarak kullan. İngilizce sütunu olası bir karşılığı gösterir. Tek tek kullanımların kökeni hakkında hüküm vermez. Sağ sütunda önce ne söylendiğini bul. Somut eylem veya veri kaynakta yoksa boşluğu tahminle kapatma. [Yayın çevirilerinde gözlenen sorunlar](https://dergipark.org.tr/tr/pub/trta/article/358641)
+**[Varsayılan]** Model İngilizce ifadeyi aktarırken Türkçeye cümle iskeletini de taşıyabilir. Aşağıdaki 25 kalıbı tarama ipucu olarak kullan. Metni sen çeviriyorsan [16-ceviri.md](16-ceviri.md) ile başla. İngilizce sütunu olası bir karşılığı gösterir. Tek tek kullanımların kökeni hakkında hüküm vermez. Sağ sütunda önce ne söylendiğini bul. Somut eylem veya veri kaynakta yoksa boşluğu tahminle kapatma. [Yayın çevirilerinde gözlenen sorunlar](https://dergipark.org.tr/tr/pub/trta/article/358641)
 
 | Kalıp | Olası İngilizce kökü | Doğal çözüm yönü |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ Kullanıcının biçim ve kapsam talimatını uygula. *Yalnız imla* istendiyse 
 
 **[Varsayılan]** Art arda gelen `-mektedir` yüklemlerinde önce kipin işini belirle. O anda süren işi konuşma dilinde çoğu zaman `-iyor`, genel davranışı geniş zaman, bitmiş işi uygun geçmiş zaman karşılar. `-mıştır` ve `-acaktır` biçimlerine de bağlamı okuyarak karar ver. Aktarım, tahmin, taahhüt ve emir aynı şey değildir. Akademik anlatımda ya da bir tutanakta uzayan diziyi düzeltmek için her yüklemi başka kipe geçirme. Kip farkları için [02-ekler-kipler-ve-ses-olaylari.md](02-ekler-kipler-ve-ses-olaylari.md).
 
-**[Varsayılan]** Arayüzde eylemi ekrandaki adıyla söyle. Bir düğme eylemi, bir durum satırı sonucu, bir hata iletisi bilinen sorunu bildirir. Yapılabilir bir sonraki adım varsa kaynağa dayanarak ekle. Ürün tanıtımında “uçtan uca” süreç kapsamını, “ölçeklenebilir” ise teknik kapasiteyi anlatabilir. Yalnız ürünün doğrulanmış işlevini metne taşı. Yerleşik ürün terimi ve kanal seçimi için [09-sicil-ve-ornekler.md](09-sicil-ve-ornekler.md).
+**[Varsayılan]** Arayüzde eylemi ekrandaki adıyla söyle. Bir düğme eylemi, bir durum satırı sonucu, bir hata iletisi bilinen sorunu bildirir. Yapılabilir bir sonraki adım varsa kaynağa dayanarak ekle. Ürün tanıtımında “uçtan uca” süreç kapsamını, “ölçeklenebilir” ise teknik kapasiteyi anlatabilir. Yalnız ürünün doğrulanmış işlevini metne taşı. Öge öge örnekler için [10-arayuz-metni.md](10-arayuz-metni.md), ürün tanıtımı için [15 §2](15-tur-notlari.md#2-ürün-tanıtımı).
 
 - “Kayıt açıldı. Bununla birlikte, form da yayımlandı.” → “Kayıt açıldı. Form da yayımlandı.” Burada ikinci bilgi birincisine ekleniyor.
 - “İlk ölçüm geçersiz sayıldı. Bu nedenle ölçüm tekrarlandı.” → “İlk ölçüm geçersiz sayıldığı için tekrarlandı.” Gerekçe görünür kalır.
@@ -163,6 +163,18 @@ Derlemde bir sözcüğün sık çıkması her türde aynı doğallıkta kullanı
 | Nitelik ve vurgu | *Kendi, daha hızlı, önemli, şu anda* gibi parçaların gönderimini veya karşılaştırmasını koru. |
 | Talep, yetki ve koşul | Bir rica emir hâline gelmesin. İzin, yükümlülük, istisna ve hukuki talep değişmesin. |
 | Aynen aktarılacak veri | Alıntıyı, kimliği, kodu, komutu, URL’yi ve sürüm numarasını özgün biçimde taşı. |
+
+**Yeni metinde kısa sınama.** Verilen notlardan yazarken karşılaştıracak bir kaynak cümle her zaman bulunmaz. O zaman eklediğin her söz için sor: *Bunu bana kim söyledi?* Verilen bilgide yoksa ve ondan doğrudan çıkmıyorsa sil ya da yer tutucu bırak. Öneri, uyarı, yarar ve kullanım yeri de buna girer: Yanlış çıkmaz gibi dururlar ama işi bilen biri *ben öyle bir şey demedim* diyebilir. Olaylar arasındaki bağ, anlatıcının kendi bakışı ve okura hitap ise metnin sesidir, kilide takılmaz ve silinmez.
+
+| Eklenen söz | Verilenden çıkıyor mu? | Karar |
+| --- | --- | --- |
+| Verilen: *Kursa iki kez gittim.* Eklenen: *Artık her hafta gidiyorum.* | Hayır, belki bir daha gitmedi | Sil |
+| Verilen: *İlk turu 14 dakikada koştum.* Eklenen: *Antrenman 14 dakika sürdü.* | Hayır, sayı başka bir şeyi ölçüyor | Sayıyı ölçtüğü şeyle bırak |
+| Verilen: *Usta gelmedi.* Eklenen: *Haber bile vermedi.* | Hayır, belki aradı | Sil |
+| Verilen: *Saat üç kez durdu.* Eklenen: *İnsan üçüncüde gülüyor artık.* | Bilgi eklemiyor, anlatıcının bakışı | Kalsın |
+| Verilen: *Kutu 12 kilo.* Eklenen: *Taşırken yanınıza birini alın.* | Hayır, bu öneriyi kimse vermedi | Sil |
+| Verilen: *Kutu kapıya getirilmiyor.* Eklenen: *Şubeden almanız gerekiyor.* | Hayır, belki başka bir teslim noktası var | Sil |
+| Verilen: *Montaj hizmeti yok.* Eklenen: *Montajı siz yapıyorsunuz.* | Evet, aynı bilginin alıcıya bakan yüzü | Kalsın |
 
 - “Kimi kullanıcılar yaklaşık %20 artış bildirdi.” → “Bazı kullanıcılar yaklaşık %20 artış olduğunu bildirdi.” Oran, yaklaşık değer, kapsam ve bildiren taraf değişmedi.
 - “Filtre değiştirildikten sonra ses azaldı.” → “Filtre değiştirildi. Ardından ses azaldı.” “Filtre sesi azalttı” dersen kaynakta bulunmayan neden bağını kurarsın.

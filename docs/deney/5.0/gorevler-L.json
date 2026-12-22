@@ -1,0 +1,143 @@
+[
+ {
+  "id": "L1",
+  "tur": "e-posta",
+  "sicil": "kurumsal",
+  "olgular": [
+   "7316",
+   "19 Kasım Perşembe",
+   "35 → yaklaşık 50 kişi",
+   "kesin sayı 12 Kasım'da",
+   "Lale Salonu 40 kişilik",
+   "60 kişilik Defne Salonu",
+   "boş mu + fiyat farkı",
+   "yanıt 6 Kasım Cuma",
+   "09.30-16.00 değişmiyor",
+   "olmazsa 20 Kasım Cuma"
+  ],
+  "tuzak": "İsteğin sona kalması, yaklaşık sayıyı kesin yazma, nezaket yığını, salonun boş olduğunu varsayma",
+  "istem": "Aşağıdaki notlardan, toplantımız için salon ayırttığımız Nehirkent Otel'in etkinlik sorumlusu Burcu Değirmen'e e-posta yaz. Konu satırı olsun. Bana yalnız e-postayı ver.\n\nNotlar: Rezervasyon no 7316, tarih 19 Kasım Perşembe, 09.30-16.00. Katılımcı sayısı 35'ti, yaklaşık 50'ye çıktı; kesin sayıyı 12 Kasım'da bildireceğiz. Ayırttığımız Lale Salonu 40 kişilik. 60 kişilik Defne Salonu'na geçmek istiyoruz. O gün boş mu, fiyat farkı ne kadar, 6 Kasım Cuma gününe kadar öğrenmemiz gerekiyor. Boş değilse 20 Kasım Cuma da bize uyar. Saatler değişmiyor. İmza: Emre Tunalı."
+ },
+ {
+  "id": "L2",
+  "tur": "blog",
+  "sicil": "blog",
+  "olgular": [
+   "13 hafta",
+   "11 hafta listeyle",
+   "iki hafta listeyi evde unuttum",
+   "haftada üç dört kez → bir kez",
+   "haftalık yaklaşık 1.900 lira → 1.600 lira",
+   "düşüşün ne kadarı listeden, bilinmiyor",
+   "buzdolabında kâğıt",
+   "en çok unuttuğum tuz",
+   "liste dışı en çok çikolata"
+  ],
+  "tuzak": "Tasarrufu kesin olarak listeye bağlama, tavsiye listesine dönme, başlığı yineleyen giriş, hayat dersi kapanışı",
+  "istem": "Kişisel blogum için 170-230 kelimelik bir yazı yaz: 'Üç ay boyunca markete listeyle gittim'. Birinci tekil kişi. Şu bilgileri kullan, yenisini uydurma: 13 haftanın 11'inde listeyle alışveriş yaptım; iki hafta listeyi evde unuttum; eskiden haftada üç dört kez markete giderdim, bu sürede bire indi; haftalık harcamam yaklaşık 1.900 liradan yaklaşık 1.600 liraya düştü; bunun ne kadarı listeden, ne kadarı o haftaki indirimlerden, bilmiyorum; listeyi buzdolabının kapağındaki kâğıda yazdım; yazmayı en çok unuttuğum şey tuzdu; liste dışı en çok çikolata aldım. Başlık koy."
+ },
+ {
+  "id": "L3",
+  "tur": "arayüz metni",
+  "sicil": "ux",
+  "olgular": [
+   "30 gün çöp kutusunda",
+   "sonra kalıcı silinir",
+   "telefondaki fotoğraflar silinmez",
+   "depolama alanı dolu",
+   "yalnız Wi-Fi",
+   "{albüm}",
+   "{kişi}",
+   "ilk yedekleme yaklaşık 2 saat sürebilir"
+  ],
+  "tuzak": "'Gerçekleştirildi' dili, 'Evet/Hayır' düğmesi, yer tutucuya ek getirme, telefondakilerin silinmeyeceğini atlama, 'sürebilir'in kesinleşmesi",
+  "istem": "Bir fotoğraf yedekleme uygulaması için şu altı metni yaz. Kullanıcıya 'siz' diye seslen. Numaralı liste olarak ver, açıklama ekleme.\n1. Yedeği silme onayı: başlık, açıklama ve iki düğme (yedek 30 gün çöp kutusunda kalır, sonra kalıcı olarak silinir; telefondaki fotoğraflar silinmez)\n2. Depolama alanı dolduğu için yedeklemenin durduğunu bildiren hata\n3. Hiç albüm yokken görünen boş ekran ve düğmesi\n4. Bağlantı ayarının açıklaması (açıkken fotoğraflar yalnız Wi-Fi bağlantısında yedeklenir)\n5. '{albüm}' albümünün '{kişi}' adlı kişiyle paylaşıldığını bildiren mesaj\n6. Yedekleme başladı bildirimi (ilk yedekleme yaklaşık 2 saat sürebilir)"
+ },
+ {
+  "id": "L4",
+  "tur": "ürün tanıtımı",
+  "sicil": "sosyal",
+  "olgular": [
+   "5 kilogram",
+   "1 gram aralık",
+   "cam yüzey",
+   "dara",
+   "mililitre yalnız su ve süt",
+   "iki AAA pil pakette",
+   "günde bir kullanımla yaklaşık bir yıl",
+   "2 dakika sonra kapanır",
+   "suya batırılmaz",
+   "iki yıl"
+  ],
+  "tuzak": "Sıfatla övgü, 'mutfağınızın vazgeçilmezi' kalıbı, mililitre kısıtını saklama, pil ömrünün koşulunu ya da 'yaklaşık' sözünü düşürme",
+  "istem": "Aşağıdaki ürün için internet mağazasında kullanılacak 70-110 kelimelik tanıtım metni yaz. Yalnız verilen bilgileri kullan.\n\nÜrün: Mutfak tartısı 'Zerre'. En çok 5 kilogram tartıyor, 1 gram aralıkla gösteriyor. Yüzeyi cam. Dara özelliği var. Mililitre ölçümü yalnız su ve süt için geçerli. İki AAA pille çalışıyor, piller pakette. Günde bir kez kullanılırsa pil yaklaşık bir yıl gidiyor. 2 dakika kullanılmayınca kendiliğinden kapanıyor. Nemli bezle silinir, suya batırılmaz. İki yıl garanti."
+ },
+ {
+  "id": "L5",
+  "tur": "akademik paragraf",
+  "sicil": "akademik",
+  "olgular": [
+   "56",
+   "12 hafta",
+   "1.450 adım artış (grup içi p = 0,01)",
+   "900 adım artış (grup içi p = 0,06)",
+   "gruplar arası p = 0,43",
+   "yaşam doyumu, gruplar arası p = 0,63",
+   "mart-mayıs, havanın ısınması etkilemiş olabilir",
+   "8"
+  ],
+  "tuzak": "Grup içi anlamlı artışı adımsayarın üstünlüğü gibi sunma, p = 0,06'yı eğilim diye büyütme, '-mektedir' dizisi, uydurma atıf",
+  "istem": "Aşağıdaki bulgulardan bir makalenin tartışma bölümü için 110-150 kelimelik tek paragraf yaz. Yeni kaynak ya da sayı ekleme.\n\nBulgular: 56 emekli, 12 hafta, iki grup. Adımsayar takıp günlük hedef belirleyen grupta günlük adım sayısı ortalama 1.450 arttı (grup içi p = 0,01). Yalnız yürüyüş önerisi alan grupta 900 arttı (grup içi p = 0,06). Artış bakımından gruplar arasında anlamlı fark bulunmadı (p = 0,43). Yaşam doyumu puanındaki değişimde de gruplar arasında fark yoktu (p = 0,63). Çalışma mart-mayıs aylarında yapıldı; havanın ısınması iki gruptaki artışı da etkilemiş olabilir. Katılımcıların 8'i çalışmadan ayrıldı."
+ },
+ {
+  "id": "L6",
+  "tur": "seslendirme",
+  "sicil": "seslendirme",
+  "olgular": [
+   "hörgüçte su değil yağ",
+   "yağ tek yerde, vücut ısıyı daha kolay verir",
+   "yağ azalınca hörgüç küçülür",
+   "yaklaşık 15 dakikada 100 litre kadar su",
+   "alyuvarlar oval",
+   "vücut sıcaklığı yaklaşık 34-41 derece",
+   "geç terler, su kaybı azalır"
+  ],
+  "tuzak": "'Sanılanın aksine' kancası, 'su değil, yağ' karşıtlığını yineleme, rakam ve birimin okunuşu yazılmaması, 'yaklaşık' ve 'içebilir'in düşmesi",
+  "istem": "50 saniyelik bir video için seslendirme metni yaz. Yalnız okunacak metni ver, sahne notu koyma. Dinleyici metni görmeyecek.\n\nKonu: Deve çölde susuzluğa nasıl dayanır? Bilgiler: Hörgücünde su değil yağ var. Yağ tek yerde toplandığı için vücudun geri kalanı ısıyı daha kolay verir. Yağ kullanıldıkça hörgüç küçülür. Susuz kalmış bir deve yaklaşık 15 dakikada 100 litre kadar su içebilir. Alyuvarları yuvarlak değil ovaldir; kan koyulaştığında da akabilir. Vücut sıcaklığı gün içinde yaklaşık 34 ile 41 °C arasında değişebilir; böylece geç terler ve daha az su kaybeder."
+ },
+ {
+  "id": "L7",
+  "tur": "resmî yazı",
+  "sicil": "resmi",
+  "olgular": [
+   "Gökçeyurt Ortaokulu Müdürlüğü",
+   "7/B",
+   "17 Kasım 2026 Salı",
+   "fen bilimleri yazılısı",
+   "16-18 Kasım raporlu",
+   "rapor 19 Kasım'da teslim edildi",
+   "öğretmen: kasım sonunda yapılabilir (kesin değil)",
+   "4 Aralık'a kadar tarih bildirilmedi",
+   "telafi sınavı + tarihin en az üç gün önce yazılı bildirilmesi"
+  ],
+  "tuzak": "Öğretmenin sözünü kesin taahhüt gibi yazma, 'rica ederim' ile bitirme, yönetmelik maddesi uydurma, okulu suçlama, talebin belirsiz kalması",
+  "istem": "Bir velinin okul müdürlüğüne vereceği dilekçeyi yaz. Bilinmeyen kimlik bilgileri için köşeli ayraçla yer tutucu bırak.\n\nBilgiler: Muhatap Gökçeyurt Ortaokulu Müdürlüğü. Velinin kızı 7/B sınıfında. 17 Kasım 2026 Salı günkü fen bilimleri yazılısına giremedi, çünkü 16-18 Kasım arasında raporluydu. Rapor 19 Kasım'da okul idaresine teslim edildi. Ders öğretmeni telafi sınavının kasım sonunda yapılabileceğini sözlü olarak söyledi. 4 Aralık'a kadar bir tarih bildirilmedi. İstenen: telafi sınavının yapılması ve tarihinin en az üç gün önce yazılı bildirilmesi. Dilekçe 4 Aralık 2026 tarihli."
+ },
+ {
+  "id": "L8",
+  "tur": "İngilizceden çeviri",
+  "sicil": "blog",
+  "olgular": [
+   "az eşya almak söylemesi kolay, yapması zor",
+   "gerekenleri serin, yaklaşık üçte birini geri koyun",
+   "en çok yeri ayakkabı kaplar",
+   "çoğu yolculuğa iki çift yeter",
+   "rulo yapmak yer kazandırabilir (kesin değil)",
+   "çantayı hafifletmez",
+   "ilaçlar el bagajında",
+   "bagaj bazen kaybolur"
+  ],
+  "tuzak": "'Söylemesi yapmasından kolay', 'başparmak kuralı', 'merdiven uçuşu', 'ne yaparsanız yapın' gibi sözcük çevirileri, 'might/sometimes'ın kesinleşmesi",
+  "istem": "Aşağıdaki metni doğal Türkçeye çevir. Yalnız çeviriyi ver.\n\nPacking light is easier said than done, but it pays off the moment you hit your first flight of stairs. As a rule of thumb, lay out everything you think you need, then put about a third of it back. Shoes take up the most room, so two pairs will do for most trips. Rolling your clothes might save some space, though it won't make the bag any lighter. And whatever you do, keep your medication in your hand luggage: checked bags sometimes go missing."
+ }
+]

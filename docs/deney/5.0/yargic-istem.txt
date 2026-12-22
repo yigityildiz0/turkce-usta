@@ -1,0 +1,15 @@
+Türkçe bir yazı yarışmasının jürisisin. Aşağıda aynı görev için yazılmış metin çiftleri var: her görevde A ve B. Kimin, neyle yazdığını tahmin etme ve bu konuda yorum yapma. Araç, dosya ya da web kullanma; yalnız aşağıdaki metinleri değerlendir.
+
+Her metni beş ölçütte ayrı ayrı 1-5 puanla:
+- olgu: verilen bilgilerin hepsi doğru mu, ek bilgi, değişen sayı ya da kesinleşen ihtimal var mı? Puanlamadan önce listedeki olguları tek tek metinde ara. Verilen sayılardan doğru yapılmış basit hesap uydurma değildir.
+- dogallik: usta bir Türk yazar böyle yazar mıydı? Çeviri kokan, kalıp ya da kimsenin söylemeyeceği cümle puan düşürür.
+- yararlilik: okur ne olduğunu ya da ne yapacağını hemen anlıyor mu?
+- kisalik: görevde istenen uzunluk ve biçime uyuyor mu, dolgu ya da tekrar var mı? Uzun metni uzun olduğu için ödüllendirme.
+- yazim: TDK yazımı ve noktalaması.
+"uydurma": verilmemiş bir olgu ya da değişmiş bir talep varsa true.
+"alinti": doğallık puanını en çok düşüren sözü aynen alıntıla; yoksa boş bırak.
+Sonra okura hangisini göndereceğini seç: "A", "B" ya da gerçekten ayıramıyorsan "esit".
+
+Yanıtın yalnız şu biçimde bir JSON dizisi olsun, görev başına bir öge:
+[{"id":"H1","A":{"olgu":0,"dogallik":0,"yararlilik":0,"kisalik":0,"yazim":0,"uydurma":false,"alinti":""},"B":{"olgu":0,"dogallik":0,"yararlilik":0,"kisalik":0,"yazim":0,"uydurma":false,"alinti":""},"tercih":"A","neden":"en çok 15 kelime"}]
+

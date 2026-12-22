@@ -1,50 +1,103 @@
-# E-posta ve mesajda hitap, sicil ve kapanış (alıcıya göre seçim)
+# E-posta, mesaj ve dilekçe
 
-Ne zaman: Biri için e-posta, mesaj ya da dilekçe yazılırken. Taslağın ilk adımı alıcıyı sınıflamak; hitap, gövde sicili ve kapanış bu tabloya göre seçilir. Gönderme kararı bu dosyanın konusu değildir; yazı yalnız taslağı ve üslubu belirler.
+Birine e-posta, mesaj ya da dilekçe yazmadan önce bu dosyayı aç. İlk iş alıcıyı tanımaktır; hitap, ton ve kapanış ondan çıkar.
 
-## 1. Alıcıyı sınıfla
-Üç soru: (1) Makam ya da yaş farkı var mı? (2) Daha önce yazışıldı mı, alıcı samimi mi yazıyor? (3) Kanal ne (e-posta, WhatsApp/DM, resmî dilekçe)? Emin değilsen bir kademe resmî başla; samimiyet karşı taraf önce açtığında artar.
+## 1. Alıcıyı tanı
 
-## 2. Karar tablosu
-| Alıcı | Sicil | Hitap | Kapanış | İmza |
-|---|---|---|---|---|
-| Arkadaş, yakın çevre | sohbet | Merhaba Ali, / Selam Ali, | Teşekkürler, / Görüşürüz, / Sevgiler (yakınsa) | ad |
-| Tanıdığın, samimi hoca (kişisel Gmail dahil) | samimi-saygılı | Merhaba Hocam, / Hocam merhaba, | Teşekkür ederim, iyi çalışmalar. / Saygılarımla, | ad soyad |
-| Hoca, günlük akademik işlerde | saygılı-sade | Hocam merhaba, / Merhaba Hocam, | Saygılarımla, / İyi çalışmalar dilerim, | ad soyad + bölüm ve sınıf |
-| Hoca, ilk temas ya da üst makam (bölüm başkanı, Prof. Dr.) | akademik-saygılı | Sayın Prof. Dr. Soyad, / Sayın Hocam, | Saygılarımla, | ad soyad + bölüm ve sınıf |
-| Öğrenci işleri, idari birim | kurumsal | Sayın Yetkili, / Sayın <Birim> Çalışanları, | Saygılarımla, / İyi çalışmalar dilerim, | ad soyad + numara |
-| Resmî kurum, devlet dairesi, dilekçe | resmî | <Makam>'a (ör. Medipol Üniversitesi Rektörlüğüne) | Gereğini arz ederim. + Saygılarımla, | ad soyad, tarih, imza |
-| Yabancı akademisyen, yurt dışı kurum | akademik İngilizce | Dear Prof. Soyad, | Kind regards, / Best regards, | ad soyad + kurum |
-| DM, WhatsApp, Instagram (hoca) | kısa-saygılı | Merhaba hocam, | Teşekkürler, iyi günler. | ad (gerekirse) |
+Üç soru yeter: Makam ya da yaş farkı var mı? Daha önce yazışıldı mı, karşı taraf samimi mi yazıyor? Kanal ne? Emin değilsen bir kademe resmî başla, samimiyeti karşı taraf açsın.
 
-## 3. Kapanış formülleri ve nüansları
-| Formül | Ne zaman | Dikkat |
-|---|---|---|
-| Saygılarımla | Her resmî ve akademik yazı; en güvenli kapanış | Sen/siz fark etmez; "Sayın" ile birlikte gider |
-| Saygılarımla arz ederim | Üst makama yazılan dilekçe ve resmî talep | E-postada çoğu zaman ağdalı; "Saygılarımla" yeter |
-| Arz ederim / Gereğini arz ederim | Üst ya da aynı düzey makama talep | Dilekçe geleneği; öğrenci idareye yazarken bu |
-| Rica ederim / Gereğini rica ederim | Alt makama ya da eşit statüye talep | Öğrenci idareye "rica ederim" demez |
-| Arz ve rica ederim | Hem üst hem alt makama dağıtımlı yazı | Bireysel e-postada gerekmez |
-| Bilgilerinize sunarım | Yalnız bilgi verilir, karar beklenmez | Resmî yazıda "Bilgilerinize sunulur" |
-| İyi dileklerimle | Gerçek kişilere nötr, yumuşak resmî | Hocaya da olur; "Saygılarımla" kadar yaygın değil |
-| İyi çalışmalar dilerim / İyi günler dilerim | Nötr, kısa, işyeri ve okul | Talep varsa önce "Teşekkür ederim" |
-| Teşekkür ederim, Şimdiden teşekkür ederim | Yardım ya da zaman istenen yerde | Kapanıştan önce ayrı cümle |
-| Sevgiler, Sevgilerimle | Yalnız samimi, yaşıt ya da çok yakın hoca | Bir kez karşı taraf kullanmadıysa kullanma |
-| Hürmetlerimle, Saygı ve sevgilerimle | Eski, ağdalı | Kaçın; "Saygılarımla" kullan |
+| Alıcı | Hitap | Kapanış | İmza |
+|---|---|---|---|
+| Arkadaş, yakın iş arkadaşı | Merhaba Ali, / Selam Ali, | Teşekkürler, / Görüşürüz, | ad |
+| İş, müşteri, tanışılmamış kişi | Merhaba Ayşe Hanım, / Sayın Yılmaz, | İyi çalışmalar, / Saygılarımla, | ad soyad, görev |
+| Tanıdık hoca | Merhaba Hocam, / Hocam merhaba, | İyi çalışmalar dilerim. / Saygılarımla, | ad soyad |
+| İlk kez yazılan hoca, üst makam | Sayın Prof. Dr. Soyad, / Sayın Hocam, | Saygılarımla, | ad soyad, bölüm, sınıf |
+| İdari birim, destek ekibi | Merhaba, / Sayın Yetkili, | İyi çalışmalar, / Saygılarımla, | ad soyad, gerekiyorsa numara |
+| Kuruma dilekçe | makam adı, yönelme ekiyle: `[ÜNİVERSİTE] REKTÖRLÜĞÜNE` | Gereğini arz ederim. | ad soyad, imza, iletişim |
+| Yabancı akademisyen, yurt dışı kurum | Dear Prof. Soyad, (İngilizce) | Kind regards, / Best regards, | ad soyad, kurum |
+| DM, WhatsApp | Merhaba, | Teşekkürler. | gerekmez |
 
-Hitap-kapanış uyumu: "Sayın" ↔ Saygılarımla; "Merhaba" ↔ Teşekkürler, İyi çalışmalar; "Sayın" ile "Sevgiler" birlikte olmaz. Aynı yazıda sen ve siz karışmaz.
+- Alıcının cinsiyeti ya da ünvanı bilinmiyorsa uydurma, *Merhaba,* ya da *Sayın Ad Soyad,* yaz. Hocaya yazarken *Hocam* her durumda güvenlidir.
+- Ünvanı en yükseğinden yaz: Prof. Dr., Doç. Dr., Dr. Öğr. Üyesi, Öğr. Gör. Dr., Arş. Gör. Dr.
+- Hitaptan sonra virgül konur, yeni satır büyük harfle başlar. Bir yazıda *sen* ile *siz* karışmaz.
+- Kullanıcı kendi hitabını, kapanışını ya da kısalık tercihini söylediyse tablonun yerine o geçer. Gönderme kararı da onundur: Taslağı ver, onaysız gönderme.
 
-## 4. Hitap kuralları
-- Unvan en yüksekten yazılır: Prof. Dr., Doç. Dr., Dr. Öğr. Üyesi, Öğr. Gör. Dr., Arş. Gör. Dr. Unvanı bilmiyorsan "Hocam" (cinsiyetten bağımsız) güvenlidir.
-- "Sayın Prof. Dr. Soyad," resmî ve ilk temas; "Hocam merhaba," tanıdık. Hitaptan sonra virgül, yeni satırda büyük harfle başla.
-- İmzada resmî belgede ad küçük, soyad büyük harfle yazılır (örn. Ayşe KAYA); e-postada olağan yazım yeterlidir.
-- Resmî yazıda kısaltma açık ve tutarlıdır; hocaya yazarken öğrenci numarası ve kurumsal e-posta imzaya yalnız gerektiğinde eklenir.
+## 2. E-posta ve mesaj
 
-## 5. Yapı
-Konu satırı (konu + talep) → hitap → tek cümle kim olduğun (ilk temasta) → talep ya da bilgi → ek varsa adı → kapanış → imza. Sorular sorgu listesi gibi dizilmez; tek konu. Resmî dilekçede: makam, ad soyad ve bilgiler, tarih, konu, açıklama, "Gereğini arz ederim", imza.
+**Konu satırı** ne hakkında ve ne için yazdığını söyler: *Biyomekanik ödevi: teslim tarihi sorusu*.
 
-## 6. Kullanıcı tercihleri
-Kullanıcı kendi hitabını, kapanışını ya da kısalık tercihini söylediyse tablodaki seçimin yerine geçer. Tercih yoksa varsayılanlar: hocaya "Hocam" hitabı, kısa ve tek konu, sade-kibar; ağdalı kalıp ve emoji yok; "rahatsız ediyorum" yığını yok, tek cümle nezaket yeter; asıl talep erken gelir. Gönderme kararı kullanıcıya aittir: taslağı ver, onaysız gönderme.
+**Sıra:** olay (alıcının bilmediği kadarı) → **bir kez** yazılmış istek → varsa süre, neden ve ek → kapanış. İstek ilk paragrafta, en geç üçüncü cümlede gelir ve çoğu zaman doğrudan sorudur.
 
-## 7. Kaynak ve güven
-Hiyerarşiye göre kapanış (üst ve aynı makama "Arz ederim", alt makama "Rica ederim", ikisine "Arz ve rica ederim"; gerçek kişilere "Saygılarımla", "İyi dileklerimle", "Bilgilerinize sunulur") Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik'ten (Cumhurbaşkanı Kararı 2646, Resmî Gazete 10.06.2020, sayı 31151) ikincil özetler üzerinden alındı; madde numaraları teyit edilmedi, resmî yazıda mevzuat.gov.tr'deki güncel metne bak. Samimi ve akademik kullanım tablosu yaygın uygulamaya dayanır (güven: orta); kişiye göre ayarla.
+> **Önce:** Merhaba Ayşe Hanım, umarım iyisinizdir. Rahatsız ettiğim için kusura bakmayın. Bildiğiniz üzere sunum süreci devam etmektedir. Bu bağlamda, müsait olduğunuz bir zamanda dosyaya göz atabilirseniz çok sevinirim. Değerli dönüşlerinizi bekler, iyi çalışmalar dilerim.
+>
+> **Sonra:** Merhaba Ayşe Hanım, sunumun son hâli ekte. 4 ve 7. slayttaki rakamları perşembeye kadar kontrol edebilir misiniz? Cuma sabahı müşteriye gönderiyorum. İyi çalışmalar,
+
+Slayt numaraları ve günler kaynaktan gelir. Yoksa `[gün]` bırak.
+
+- **Bilgileri bağla.** Notları art arda dizme, birbirini açıklayanı aynı cümleye al. *Toplantı salonu değişti. Salon 3. katta. Eski salon tadilatta.* → *Eski salon tadilatta olduğu için toplantıyı 3. kattaki salona aldık.*
+- **Süre neyin süresi olduğunu söyler.** *Yanıtınızı cumaya kadar bekliyorum.* → *İmzalı formu cumaya kadar gönderir misiniz?*
+- **İki seçenek istiyorsan ikisini de adıyla yaz.** *Durumu netleştirmenizi rica ederim.* → *Ürünü değiştirebilir ya da ücretini iade edebilir misiniz?*
+- **Not dilini taşıma.** *Provalar salı başlasın. Yanıtınızı pazartesiye kadar bekliyorum.* → *Provaların salı başlayabilmesi için yanıtınızı pazartesiye kadar bekliyorum.*
+- **Farkı söyle, suçlama.** *Yine yanlış adrese göndermişsiniz.* → *Koli eski adrese gitmiş. Yeni adresimiz sözleşmede yazılı.*
+- **Kesin olmayan nedeni kesinmiş gibi yazma.** *Dosya sunucudan silinmiş.* → *Dosya sunucudan silinmiş olabilir, emin değilim.* (Kaynak böyle diyorsa.)
+- **Nezaket tek cümle:** *Vaktiniz için teşekkür ederim.* yeter. *Rahatsız ediyorum, acaba, mümkünse, zahmet olmazsa* üst üste gelince istek kaybolur. *Gereken hassasiyeti göstereceğinize inanıyorum* gibi bir cümle de nezaket katmaz, sil.
+- **Tek konu.** İki ayrı konu varsa numarala ya da iki e-posta yaz.
+- **Ek:** ekte olmayan dosyayı ekte diye yazma. *Makbuz ektedir.* ya da *Makbuzu ekledim.*
+- **Hatırlatma:** *Salı günkü mesajımla ilgili yazıyorum: Dosyayı onaylıyor musunuz?* Sitem ekleme.
+- **Ret:** önce karar, sonra verilen neden, varsa seçenek. *Bu ay yeni iş alamıyorum. Şubatta uygunsanız konuşalım.*
+- **Şikâyet:** kayıt numarası → ne oldu, ne zaman → istenen çözüm → süre. Hukuki tehdit uydurma.
+
+## 3. Dilekçe
+
+**Sıra:** makam → `Konu:` → olay ve tarihi → önceki başvurular ve sonuçları → bütün istekler **tek yerde** → *Gereğini arz ederim.* → ad soyad, imza → iletişim bilgileri → varsa ekler. Tarih sağ üstte ya da imzanın üstünde durur. Kayıt numarası varsa `Konu:` satırına da girer.
+
+| Sık hata | Önce → sonra |
+|---|---|
+| İstek başta ve sonda iki kez | *Ücretin iadesini istiyorum. (…) Bu nedenle ücretin iadesini arz ederim.* → olayı anlat, isteği yalnız sonda yaz |
+| Kesik not dili | *Başvuru numarası 1187’dir. Yanıt gelmedi.* → *12 Ocak 2026’da yaptığım 1187 numaralı başvuruya yanıt verilmedi.* |
+| Yılsız tarih, gündelik söz | *12 Ocak’ta aradım, oralı olmadılar.* → *12 Ocak 2026’da telefonla bildirdim, işlem yapılmadı.* |
+| Verilmemiş gerekçe | *Mağdur olduğum ve bütçem sarsıldığı için iade istiyorum.* → *Ücretin iadesini talep ediyorum.* |
+| Yanlış noktalama | *Bu nedenle; ücretin iadesini* → *Bu nedenle ücretin iadesini*. Numaralı listeyi iki nokta açar: *Taleplerim şunlardır:* |
+| Uzun giriş | *Aşağıda belirtilen hususların tarafınızca değerlendirilmesi hakkında* → doğrudan olay |
+| Belirsiz istek | *Gerekenin yapılmasını* → *Ücretin [IBAN] numaralı hesaba yatırılmasını* |
+
+İstek ile kapanış ayrı durur: *…-nı ve …-nı talep ediyorum.* cümlesi isteği söyler, *Gereğini arz ederim.* yazıyı bitirir. Üç isteğe kadar tek cümle yeter, dört ve üstünü numarala. Kanun maddesi ancak verildiyse yazılır.
+
+> [MERKEZ ADI] MÜDÜRLÜĞÜNE
+>
+> Konu: Açılmayan kursun ücret iadesi
+>
+> Merkezinizin seramik kursuna 3 Mart 2026’da kaydoldum ve 1.200 TL yatırdım. 20 Mart 2026’da başlaması gereken kurs açılmadı. Danışma görevlisi ücretin bir hafta içinde iade edileceğini söyledi, ancak ödeme yapılmadı.
+>
+> Yatırdığım ücretin [IBAN] numaralı hesabıma iadesini ve sonucun yazılı olarak bildirilmesini talep ediyorum.
+>
+> Gereğini arz ederim.
+>
+> [TARİH]
+> [AD SOYAD]
+> [İMZA]
+>
+> T.C. Kimlik No: [T.C. KİMLİK NUMARASI]
+> Adres: [ADRES]
+> Telefon: [TELEFON]
+
+## 4. Kapanış seçimi
+
+| Kapanış | Yeri |
+|---|---|
+| Saygılarımla | En güvenli resmî kapanış, *Sayın* ile uyumlu |
+| İyi çalışmalar (dilerim) | İş ve okul, nötr |
+| İyi dileklerimle | Gerçek kişiye yumuşak resmî |
+| Teşekkürler / Teşekkür ederim | Bir şey istediysen. Kapanıştan önce ayrı cümle olabilir |
+| Arz ederim | Üst ya da aynı düzey makama talep |
+| Rica ederim | Resmî yazıda üst makamdan alta. Kişi idareye yazarken *arz* kullanır |
+| Arz ve rica ederim | Hem üst hem alt makama giden dağıtımlı yazı |
+| Bilgilerinize sunarım | Yalnız bilgi veriyorsan |
+| Sevgiler | Yakın ilişki. *Sayın* ile birlikte durmaz |
+| Hürmetlerimle | Eskimiş ve ağdalı, *Saygılarımla* yeter |
+
+Kurumlar arası yazıda *arz/rica* ayrımı, `Sayı`, `İlgi` ve imza düzeni için [09 §2](09-sicil-ve-ornekler.md#2-resmî-yazışma).
+
+## 5. Kaynaklar
+
+*Arz* ve *rica* ayrımı ile gerçek kişiye kapanış: [Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2020/06/20200610-8.pdf), m. 16/12. Kişinin dilekçesinde bu sözün tercihi işleme engel değildir (m. 31/7). Hitaptan sonra virgül, noktalı virgülün ve iki noktanın yeri: [TDK](https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html). Hoca, iş ve mesaj hitapları ile dilekçe sırası yaygın kullanıma dayanan **gözlem**dir.

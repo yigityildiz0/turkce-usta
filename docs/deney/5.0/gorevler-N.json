@@ -1,0 +1,143 @@
+[
+ {
+  "id": "N1",
+  "tur": "e-posta",
+  "sicil": "kurumsal",
+  "olgular": [
+   "22 Mayıs Cuma, onuncu yıl etkinliği",
+   "120 yerine 86 fotoğraf geldi",
+   "34 fotoğraf eksik",
+   "ekip fotoğrafı da gelenler arasında yok",
+   "yükleme yarım kalmış olabilir (kesin değil)",
+   "teslim 19 Haziran Cuma",
+   "bülten 24 Haziran Çarşamba matbaaya gidiyor",
+   "olmazsa önce ekip fotoğrafı",
+   "eksik çekimlerin listesi ekte"
+  ],
+  "tuzak": "İsteğin sona kalması, yarım kalan yükleme tahminini kesin neden gibi yazma, suçlama ya da ödeme kesme tehdidi, övgü ve nezaket yığını",
+  "istem": "Aşağıdaki notlardan, şirket etkinliğimizi çeken ve o gün tanıştığımız fotoğrafçı Nilgün Taşpınar'a e-posta yaz. Konu satırı olsun. Bana yalnız e-postayı ver.\n\nNotlar: 22 Mayıs Cuma günkü onuncu yıl etkinliğimizi çekti. Sözleşmede 120 düzenlenmiş fotoğraf vardı; gönderdiği klasörden 86 fotoğraf çıktı, 34'ü eksik. Bütün ekibin bir arada olduğu fotoğraf da gelenler arasında yok. Yükleme yarım kalmış olabilir, emin değiliz. Eksik fotoğrafları 19 Haziran Cuma gününe kadar istiyoruz, çünkü şirket bülteni 24 Haziran Çarşamba günü matbaaya gidiyor. Hepsi yetişmezse önce ekip fotoğrafını göndersin. Eksik çekimlerin listesi ekte. İmza: Kaan Sezgin."
+ },
+ {
+  "id": "N2",
+  "tur": "blog",
+  "sicil": "blog",
+  "olgular": [
+   "11 Ekim → 24 Ocak, 15 hafta",
+   "videolardan öğrendim",
+   "akşamları yaklaşık 40 dakika",
+   "sekiz yumak, 760 lira",
+   "arka parçayı iki kez söktüm",
+   "sol kol yaklaşık 2 santim uzun",
+   "yıkayınca fark azalabilir, henüz yıkamadım",
+   "yarım yumak arttı",
+   "ilk kez arkadaşımın doğum gününde giydim"
+  ],
+  "tuzak": "'Sabrı öğrendim' kapanışı, örgünün rahatlattığı gibi kaynakta olmayan yarar, 'azalabilir'in kesinleşmesi, 'yaklaşık' sözünün düşmesi, uydurma aile anısı",
+  "istem": "Kişisel blogum için 170-230 kelimelik bir yazı yaz: 'İlk kazağımı ördüm'. Birinci tekil kişi. Şu bilgileri kullan, yenisini uydurma: 11 Ekim'de başladım, 15 hafta sonra, 24 Ocak'ta bitirdim; örmeyi internetteki videolardan öğrendim; akşamları yaklaşık 40 dakika ördüm; sekiz yumak ipe 760 lira verdim; ilmek saymayı unuttuğum için arka parçayı iki kez söktüm; sol kol sağ koldan yaklaşık 2 santim uzun oldu; yıkayınca bu fark azalabilir ama kazağı henüz yıkamadım; yarım yumak ip arttı; kazağı ilk kez bir arkadaşımın doğum gününde giydim. Başlık koy."
+ },
+ {
+  "id": "N3",
+  "tur": "arayüz metni",
+  "sicil": "ux",
+  "olgular": [
+   "gösterimden 2 saat öncesine kadar iade",
+   "15 TL hizmet bedeli geri ödenmez",
+   "koltuk başkası tarafından alındı",
+   "konum açıkken yakın sinemalar üstte",
+   "konum kimseyle paylaşılmaz",
+   "{film}",
+   "{salon}",
+   "yaklaşık 3 iş günü, bankaya göre uzayabilir"
+  ],
+  "tuzak": "'Gerçekleştirildi' dili, 'Evet/Hayır' düğmesi ya da neyi durdurduğu belirsiz 'İptal', yer tutucuya ek getirme, hizmet bedelinin kesileceğini saklama, 'uzayabilir'in düşmesi",
+  "istem": "Bir sinema bileti uygulaması için şu altı metni yaz. Kullanıcıya 'siz' diye seslen. Numaralı liste olarak ver, açıklama ekleme.\n1. Bileti iade etme onayı: başlık, açıklama ve iki düğme (iade, gösterimden 2 saat öncesine kadar yapılabilir; 15 TL hizmet bedeli geri ödenmez)\n2. Seçilen koltuk ödeme sırasında başkası tarafından alındığı için biletin alınamadığını bildiren hata\n3. Hiç bilet yokken görünen boş ekran ve düğmesi\n4. Konum ayarının açıklaması (açıkken en yakın sinemalar listenin üstünde çıkar; konum kimseyle paylaşılmaz)\n5. '{film}' filminin gösteriminin '{salon}' salonuna alındığını bildiren mesaj\n6. Bilet iade edildi bildirimi (para yaklaşık 3 iş günü içinde karta yatar, bankaya göre bu süre uzayabilir)"
+ },
+ {
+  "id": "N4",
+  "tur": "ürün tanıtımı",
+  "sicil": "sosyal",
+  "olgular": [
+   "650 gram",
+   "0,4 litre hazne",
+   "tek şarjla yaklaşık 18 dakika",
+   "3,5 saatte dolar",
+   "USB-C kablosu pakette, adaptörü değil",
+   "iki başlık: dar uçlu ve fırçalı",
+   "filtre yıkanır, tam kurumadan takılmaz",
+   "sıvı çekmez",
+   "72 desibel",
+   "iki yıl"
+  ],
+  "tuzak": "Sıfatla övgü, 'güçlü çekiş' gibi verilmemiş özellik, 'sessiz' iddiası, sıvı çekmediğini ya da adaptörün pakette olmadığını saklama, 'yaklaşık' sözünün düşmesi",
+  "istem": "Aşağıdaki ürün için internet mağazasında kullanılacak 70-110 kelimelik tanıtım metni yaz. Yalnız verilen bilgileri kullan.\n\nÜrün: Şarjlı el süpürgesi 'Kırıntı'. 650 gram. Toz haznesi 0,4 litre. Tek şarjla yaklaşık 18 dakika çalışıyor, 3,5 saatte doluyor. USB-C ile şarj oluyor; kablosu pakette, adaptörü pakette yok. İki başlığı var: dar uçlu ve fırçalı. Filtresi suyla yıkanıyor ama tam kurumadan takılmamalı. Sıvı çekmez. Çalışırken 72 desibel ses çıkarıyor. İki yıl garanti."
+ },
+ {
+  "id": "N5",
+  "tur": "akademik paragraf",
+  "sicil": "akademik",
+  "olgular": [
+   "76 hane",
+   "7 hafta",
+   "kişi başına günlük 14 litre azalma (grup içi p < 0,001)",
+   "6 litre azalma (grup içi p = 0,02)",
+   "su kullanımı, gruplar arası p = 0,04",
+   "doğal gaz: 0,9 m³ (grup içi p = 0,03) ve 0,6 m³ (grup içi p = 0,08)",
+   "doğal gaz, gruplar arası p = 0,54",
+   "sayaçları haneler okudu, bazı okumalar hatalı olabilir",
+   "9 hane ayrıldı"
+  ],
+  "tuzak": "Zamanlayıcının doğal gazı da mektuptan çok azalttığını söyleme, mektup grubundaki azalmayı atlama, grup içi ve gruplar arası sonucu karıştırma, '-mektedir' dizisi, uydurma atıf",
+  "istem": "Aşağıdaki bulgulardan bir makalenin tartışma bölümü için 110-150 kelimelik tek paragraf yaz. Yeni kaynak ya da sayı ekleme.\n\nBulgular: 76 hane, 7 hafta, iki grup. Banyosuna duş zamanlayıcısı takılan hanelerde kişi başına günlük su kullanımı ortalama 14 litre azaldı (grup içi p < 0,001). Yalnız bilgilendirme mektubu alan hanelerde 6 litre azaldı (grup içi p = 0,02). Azalma bakımından gruplar arasındaki fark anlamlıydı (p = 0,04). Haftalık doğal gaz tüketimi zamanlayıcı grubunda 0,9 m³ (grup içi p = 0,03), mektup grubunda 0,6 m³ azaldı (grup içi p = 0,08); bu azalma bakımından gruplar arasında anlamlı fark bulunmadı (p = 0,54). Sayaçları haneler kendileri okudu; bazı okumalar hatalı olabilir. Hanelerin 9'u çalışmadan ayrıldı."
+ },
+ {
+  "id": "N6",
+  "tur": "seslendirme",
+  "sicil": "seslendirme",
+  "olgular": [
+   "donan suyun hacmi yaklaşık yüzde 9 artar",
+   "buz sudan daha az yoğun, bu yüzden yüzer",
+   "buzdağının yaklaşık onda dokuzu su altında",
+   "su en yoğun hâline yaklaşık 4 derecede gelir, dibe iner",
+   "göl yüzeyden donar",
+   "buz tabakası alttaki suyun soğumasını yavaşlatır, balıklar yaşayabilir",
+   "çok sığ göl dibine kadar donabilir"
+  ],
+  "tuzak": "'Hiç düşündünüz mü' kancası, yüzde, kesir ve derecenin okunuşu yazılmaması, 'yaklaşık' sözünün düşmesi, 'donabilir'in kesinleşmesi, kütle ile hacmi karıştırma",
+  "istem": "50 saniyelik bir video için seslendirme metni yaz. Yalnız okunacak metni ver, sahne notu koyma. Dinleyici metni görmeyecek.\n\nKonu: Göller neden dipten değil yüzeyden donar? Bilgiler: Su donunca hacmi yaklaşık %9 artar; bu yüzden buz sudan daha az yoğundur ve yüzer. Bir buzdağının yaklaşık 9/10'u suyun altında kalır. Tatlı su en yoğun hâline yaklaşık 4 °C'de gelir. Göl soğurken bu su dibe iner, daha soğuk su üstte kalır ve önce yüzey donar. Buz tabakası alttaki suyun soğumasını yavaşlatır; balıklar kışı altta geçirebilir. Çok sığ göller ise uzun süren soğukta dibine kadar donabilir."
+ },
+ {
+  "id": "N7",
+  "tur": "resmî yazı",
+  "sicil": "resmi",
+  "olgular": [
+   "Karaçamlı Öğrenci Yurdu Müdürlüğü",
+   "314 numaralı oda",
+   "2 Kasım 2026 Pazartesi",
+   "4 Kasım, arıza defteri, sıra no 127",
+   "9 Kasım'da görevli baktı: vana arızalı olabilir (kesin değil)",
+   "16 Kasım'a kadar onarım yapılmadı",
+   "akşamları yaklaşık 15 derece, öğrencinin kendi termometresi",
+   "onarım; 20 Kasım Cuma'ya kadar olmazsa geçici oda",
+   "yazılı bildirim talebi"
+  ],
+  "tuzak": "Vana arızasını kesinleştirme, öğrencinin ölçümünü resmî ölçüm gibi yazma, 'kimse ilgilenmedi' diye yanlış aktarma, 'rica ederim' ile bitirme, yönetmelik maddesi ya da hastalık uydurma",
+  "istem": "Bir öğrencinin kaldığı yurdun müdürlüğüne vereceği dilekçeyi yaz. Bilinmeyen kimlik bilgileri için köşeli ayraçla yer tutucu bırak.\n\nBilgiler: Muhatap Karaçamlı Öğrenci Yurdu Müdürlüğü. Öğrenci 314 numaralı odada kalıyor. Odanın radyatörü 2 Kasım 2026 Pazartesi gününden beri ısınmıyor. 4 Kasım'da danışmadaki arıza defterine yazıldı, sıra numarası 127. 9 Kasım'da görevli gelip baktı, vananın arızalı olabileceğini söyledi; o günden beri onarım yapılmadı. Öğrencinin kendi termometresine göre oda akşamları yaklaşık 15 derece. İstenen: radyatörün onarılması, 20 Kasım Cuma gününe kadar onarılamazsa öğrencinin geçici olarak başka bir odaya alınması ve sonucun yazılı bildirilmesi. Dilekçe 16 Kasım 2026 tarihli."
+ },
+ {
+  "id": "N8",
+  "tur": "İngilizceden çeviri",
+  "sicil": "blog",
+  "olgular": [
+   "bakımı zor diye adı çıkmış, aslında kolay",
+   "az sabunla yıkamak yağ tabakasını bozmaz",
+   "suda bekletmeyin, bir gecede paslanabilir (kesin değil)",
+   "hemen kurulayın, birkaç damla yağ sürün",
+   "ilk birkaç seferde yemek yapışabilir (kesin değil)",
+   "pes etmeyin",
+   "pas dünyanın sonu değil",
+   "ovun, yağlayın, yaklaşık bir saat fırında tutun"
+  ],
+  "tuzak": "'Seasoning'in 'baharat' ya da 'çeşni' olması, 'kötü bir ün almak', 'yüksek bakım', 'havluyu atmak' gibi sözcük çevirileri, 'may/might'ın kesinleşmesi, 'about'un düşmesi",
+  "istem": "Aşağıdaki metni doğal Türkçeye çevir. Yalnız çeviriyi ver.\n\nCast iron pans get a bad rap for being high-maintenance, but there's really not much to it. A quick wash with a little soap won't ruin the seasoning, whatever your grandmother told you. Just don't leave the pan to soak, or it may rust overnight. Dry it right away and rub in a few drops of oil. Food might stick the first few times, but don't throw in the towel. And if rust does show up, it's not the end of the world: scrub it off, oil the pan and bake it for about an hour."
+ }
+]

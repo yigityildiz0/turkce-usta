@@ -1,5 +1,26 @@
 # Değişiklik günlüğü
 
+## 5.0.0 (2026-12-22)
+
+### Değişti
+- Olgu kilidi: Eklenen her söz için soru artık *Bunu bana kim söyledi?* Verilmemiş kullanım yeri, öneri, uyarı ve yarar da ek olgu sayılır.
+- `SKILL.md` taslak adımı türe göre rehber açtırır: e-posta ve dilekçe, arayüz, çeviri, blog, ürün, akademik metin, seslendirme.
+- `14-eposta-hitap-ve-kapanis.md` genişledi: isteğin yeri, dilekçenin sırası ve tam örnekler.
+- `12-yz-oruntuleri.md` yeni satırlar aldı: kendi sorup kendi yanıtlama, haberi duyuran cümle, ders veren kapanış, boş sınırlılık duyurusu, dolgu güvence, noktalı virgülle bağlama.
+- Virgülsüz iki cümle arasında noktalı virgül önerilmiyor, örnekler buna göre düzeltildi.
+- `10-noktalama.md`, `07-tdk-yazim-ve-noktalama.md` ile birleşti.
+
+### Eklendi
+- `references/10-arayuz-metni.md`: düğme, onay penceresi, hata, boş durum, bildirim, ayar açıklaması, yer tutucu.
+- `references/15-tur-notlari.md`: blog, ürün tanıtımı, akademik paragraf ve seslendirme için kuru ve akan örnekler.
+- `references/16-ceviri.md`: Türkçeye çeviride takılan ve akan karşılıklar.
+- `scripts/denetle.py`: söylem açılışı, noktalı virgül, *-arak* yoğunluğu, kalıp fiil, kalın etiket, eşit paragraf, haberi duyuran cümle ve art arda soru-cevap denetimi. Yazımda tarihteki küçük ay ve gün adını, yapım ekindeki kesmeyi, *no'lu* yazımını yakalıyor.
+- `docs/deney/5.0/`: 4.3 ile kör karşılaştırmanın görevleri, metinleri, yargıç kararları ve sınırları.
+- `GUNCELLEME.md`: kurulu beceriyi güncelleme yolu.
+
+### Düzeltildi
+- `09` içindeki hatalı tarih örneği.
+
 ## 4.3.0 (2026-12-14)
 
 ### Eklendi

@@ -16,7 +16,7 @@ denetle = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(denetle)
 
 
-class DenetleTesti(unittest.TestCase):
+class Yardimci(unittest.TestCase):
     def bulgular(self, metin, kimlik=None, sicil="sohbet"):
         sonuc = denetle.analyze_text(metin, sicil)["bulgular"]
         return [b for b in sonuc if kimlik is None or b["kimlik"] == kimlik]
@@ -27,6 +27,8 @@ class DenetleTesti(unittest.TestCase):
         with self.subTest(kimlik=kimlik, durum="negatif"):
             self.assertFalse(self.bulgular(negatif, kimlik, sicil))
 
+
+class DenetleTesti(Yardimci):
     def test_sik_yazim_hatalari(self):
         ciftler = [
             ("Herşey yerli yerinde.", "Her şey yerli yerinde."),
@@ -224,6 +226,138 @@ class DenetleTesti(unittest.TestCase):
             b["kimlik"].startswith("ses-")
             for b in self.bulgular(uzun + " TDK (bir not) yayımladı. Sayı 12.", sicil="blog")
         ))
+
+
+# İnsan sesi örneği: sade bağlaç, sorulu ve eksiltili cümle, düzensiz paragraf. Bu dosya için yazıldı.
+INSAN_BLOG = """Balkonda domates yetiştirmeye geçen nisan başladım. Üç saksı, bir torba toprak, biraz da inat.
+
+İlk ay hiçbir şey olmadı. Fideler boy attı ama çiçek vermedi, ben de her sabah kalkıp yapraklara baktım. Meğer güneş yetmiyormuş. Saksıları karşı duvara taşıyınca iki haftada çiçek geldi.
+
+Peki değdi mi? Topladığım domatesin kilosu bana pazardakinin üç katına mal oldu. Yine de bu yıl beş saksı kuracağım, çünkü o ilk domatesin tadı başkaydı. Annem de istedi; ona iki fide ayırdım.
+
+Yeni başlayana tek öğüdüm var: Önce güneşi ölçün."""
+
+INSAN_RESMI = """Bölümümüzün 3. sınıf öğrencisiyim. 2025-2026 güz yarıyılında aldığım dersin final sınavına 12 Ocak 2026 Pazartesi günü sağlık raporum nedeniyle giremedim.
+
+Raporum ektedir. Mazeret sınavına alınmam için gereğini arz ederim."""
+
+INSAN_AKADEMIK = """Çalışmaya 42 kişi katıldı. Katılımcılar iki gruba rastgele ayrıldı; ilk grup ev programı, ikinci grup denetimli egzersiz uyguladı. Ağrı, işlev ve yaşam kalitesi başlangıçta ve sekizinci haftada ölçüldü.
+
+Gruplar arasındaki fark ağrıda anlamlıydı ancak işlevde değildi. Örneklem küçük olduğu için bu sonuç temkinle yorumlanmalıdır. Ayrıca izlem süresi sekiz haftayla sınırlı kalmıştır."""
+
+YAPAY_BLOG = """Günümüzde dijital dönüşüm, işletmeler için büyük önem taşımaktadır. Öncelikle, doğru araçların seçilmesi verimliliğin artırılmasında kilit rol oynamaktadır; ekipler zaman kazanmaktadır.
+
+Ayrıca, bulut çözümleri ekiplerin birlikte çalışmasına olanak sağlamaktadır; süreçler hızlanmaktadır. Bunun yanı sıra, otomasyon maliyetlerin düşürülmesine katkıda bulunmaktadır.
+
+- **Hız:** İşlemler kısa sürede tamamlanır.
+- **Güven:** Veriler korunur.
+- **Esneklik:** Sistem ihtiyaca göre büyür.
+
+Dolayısıyla, işletmeler verileri toplayarak, analiz ederek, yorumlayarak ve paylaşarak rekabet avantajı elde etmektedir. Sonuç olarak, dijital dönüşüm sadece bir tercih değil, aynı zamanda bir zorunluluktur."""
+
+
+class IskeletTesti(Yardimci):
+    """5.0: metnin iskeletine bakan denetimler. İyi insan metninde sessiz, yapay metinde sesli."""
+
+    def test_insan_metninde_sessiz(self):
+        for metin, sicil in ((INSAN_BLOG, "blog"), (INSAN_RESMI, "resmi"), (INSAN_AKADEMIK, "akademik")):
+            with self.subTest(sicil=sicil):
+                bulgular = self.bulgular(metin, sicil=sicil)
+                self.assertEqual([b for b in bulgular if b["tur"] in "KÇ"], [])
+                # Terim tekrarı (Ü) bilinçli olabilir; iskelet denetimleri ise bütünüyle susmalı.
+                self.assertLessEqual({b["kimlik"] for b in bulgular}, {"içerik-tekrarı"})
+
+    def test_yapay_metinde_yakalar(self):
+        kimlikler = {b["kimlik"] for b in self.bulgular(YAPAY_BLOG, sicil="blog")}
+        for beklenen in ("söylem-açılışı", "noktalı-virgül", "ulaç-yığılması", "kalıp-fiil", "kalın-etiket",
+                         "kalıp-açılış", "kalıp-kapanış", "kalıp"):
+            with self.subTest(kimlik=beklenen):
+                self.assertIn(beklenen, kimlikler)
+
+    def test_noktali_virgul_yalniz_virgulsuz_baglarda_ve_yinelenince(self):
+        self.var_yok("noktalı-virgül", "Plan sağlamdı; uygulama zayıftı. Ekip hazırdı; bütçe yoktu.",
+                     "Plan sağlamdı; uygulama zayıftı. Ekip hazırdı ama bütçe yoktu.")
+        self.assertFalse(self.bulgular(
+            "Sepette elma, armut; tezgâhta biber, soğan vardı. Ali, Can; Elif, Selin geldi.", "noktalı-virgül"))
+
+    def test_soylem_acilisi_payla_birlikte(self):
+        yigin = "Öncelikle kapıyı açtık. Ayrıca ışığı yaktık. Son olarak masayı sildik."
+        self.var_yok("söylem-açılışı", yigin, "Kapıyı açtık. Ayrıca ışığı yaktık. Ama masa kirliydi. Çünkü silmedik.")
+        self.assertFalse(self.bulgular(yigin + " Sonra oturduk." * 14, "söylem-açılışı"))
+
+    def test_ulac_yogunlugu_olarak_sozunu_saymaz(self):
+        self.var_yok("ulaç-yoğunluğu", "Düşünerek yazdı ve silerek düzeltti. Bakarak okudu ve gülerek bitirdi.",
+                     "Hemşire olarak çalıştı. Ek olarak ders verdi. Son olarak emekli oldu. Genel olarak mutluydu.")
+
+    def test_kalip_fiil_tek_kullanimi_bildirmez(self):
+        self.var_yok("kalıp-fiil",
+                     "Bu adım hıza katkıda bulunur. Paylaşıma olanak sağlar. Hatalara yol açmaz.",
+                     "Yağmur sele yol açtı. Yol açık, geliyoruz. Belediye üç pompa gönderdi.")
+
+    def test_ozne_zamiri(self):
+        metin = "Ben dün geldim. Ben seni aradım. Ben cevap alamadım."
+        self.var_yok("özne-zamiri", metin, "Dün geldim. Seni aradım. Ben beklerken sen uyudun.")
+        self.assertFalse(self.bulgular(metin, "özne-zamiri", "edebi"))
+
+    def test_paragraf_dengesi(self):
+        p = "Bugün hava açıktı ve biz erkenden yola çıktık. Akşama doğru köye varıp eski taş evin önünde uzun süre öylece durduk biraz."
+        kisa = "Yol uzundu. Durduk."
+        self.var_yok("paragraf-dengesi", "\n\n".join([p] * 4), "\n\n".join([p, kisa, p + " " + p, p]))
+
+    def test_kalin_etiket(self):
+        self.var_yok("kalın-etiket", "- **Hız:** İyi.\n- **Fiyat:** Orta.\n- **Ses**: Düşük.",
+                     "Bu **çok** iyi.\n\n- **Hız:** İyi.\n- Fiyat orta.")
+
+    def test_tarih_buyuk_harf(self):
+        self.var_yok("tarih-büyük-harf", "Sınav 12 ocak 2026 günü.", "Sınav 12 Ocak 2026 günü.")
+        self.var_yok("tarih-büyük-harf", "Sınav 2 Aralık 2026 çarşamba.", "Sınav 2 Aralık 2026 Çarşamba.")
+        self.assertFalse(self.bulgular("Her pazartesi gelir. Ocak ayında 3 ocak aldık. Ekim 2026 sayısı çıktı.",
+                                      "tarih-büyük-harf"))
+
+    def test_yapim_eki_kesmesi(self):
+        for yanlis in ("Ankara'lı mısın?", "Türkçe’nin sesi.", "Yılmaz'lar geldi.", "İngilizce'ye çevirdi."):
+            with self.subTest(metin=yanlis):
+                self.assertTrue(self.bulgular(yanlis, "yapım-eki-kesmesi"))
+        for dogru in ("Ankaralı mısın?", "ABD'li yazar 2000'li yıllarda geldi.", "Türkçenin sesi.",
+                      "Ankara'da kaldı.", "Bengal’le ilgili.", "Ali'yle geldi.", "Kemal’i gördüm."):
+            with self.subTest(metin=dogru):
+                self.assertFalse(self.bulgular(dogru, "yapım-eki-kesmesi"))
+
+    def test_bag_sozunden_sonra_noktali_virgul(self):
+        self.var_yok("bağ-noktalı-virgülü", "Bu nedenle; ücretin iadesini istiyorum.",
+                     "Bu nedenle ücretin iadesini istiyorum. Masada elma, armut; rafta ekmek, süt vardı.")
+
+    def test_numarali_yazimi(self):
+        self.var_yok("yazım", "7 no'lu kapıda buluştuk.", "7 No.lu kapıda, yani 7 numaralı kapıda buluştuk.")
+        self.var_yok("yazım", "12 nolu salon doldu.", "12 No.lu salon doldu.")
+
+    def test_haber_cumlesi(self):
+        for metin in ("Gelelim fiyata. Lamba 450 lira.", "İşin ilginç yanı şu: Depo boştu.",
+                      "Almadan önce bilmeniz gereken iki nokta var."):
+            with self.subTest(metin=metin):
+                self.assertTrue(self.bulgular(metin, "haber-cümlesi"))
+        for metin in ("Gelgelelim kimse sahip çıkmadı.", "Hadi eve gelelim.", "İşin zor kısmı bitti.",
+                      "Lamba 450 lira."):
+            with self.subTest(metin=metin):
+                self.assertFalse(self.bulgular(metin, "haber-cümlesi"))
+
+    def test_makla_kalmaz_ve_sir_degil(self):
+        self.var_yok("kalıp", "Uygulama harcamayı izlemekle kalmaz, limit de koyar.",
+                     "Uygulama harcamayı izler, limit de koyar.")
+        self.var_yok("kalıp", "Kart kapıyı açmakla kalmıyor.", "Kart açık kalmaz.")
+        self.var_yok("kalıp", "Eski sitenin yavaş olduğu sır değil.", "Bu bir sır, değil mi?")
+
+    def test_ogutlu_kapanis(self):
+        self.var_yok("kalıp-kapanış", "Köprü 1890'da yapıldı. Bir dahaki sefere tabelaya bakın.",
+                     "Köprü 1890'da yapıldı. Tabelası hâlâ duruyor.")
+
+    def test_soru_cevap_yalniz_yinelenince(self):
+        self.var_yok("soru-cevap", "Anahtar nerede? Çekmecede. Kapı açık mı? Hayır.",
+                     "Anahtar nerede? Çekmecede. Kapı kapalıydı.")
+        self.assertFalse(self.bulgular("Anahtar nerede?\n\nÇekmecede.\n\nKapı açık mı?\n\nHayır.", "soru-cevap"))
+
+    def test_ve_virgulu(self):
+        self.var_yok("ve-virgülü", "Elma, armut, ve kiraz.", "Elma, armut ve kiraz.")
 
 
 class KomutSatiriTesti(unittest.TestCase):
