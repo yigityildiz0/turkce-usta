@@ -12,14 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: ubuntu-latest, python: "3.9" }
+          - { os: windows-latest, python: "3.9" }
           - { os: ubuntu-latest, python: "3.14" }
           - { os: macos-latest, python: "3.12" }
           - { os: windows-latest, python: "3.14" }
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 -m unittest discover -s testler -p "*_test.py"
