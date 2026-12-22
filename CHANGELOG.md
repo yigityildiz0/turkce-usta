@@ -1,5 +1,18 @@
 # Değişiklik günlüğü
 
+## 5.1.0 (2026-12-22)
+
+### Değişti
+- `scripts/denetle.py` yazım denetimi artık sabit sözcük listesiyle sınırlı değil: kök sözlüğü ve ek dizilimi bilen çözümleyiciyle ekli biçimleri de görüyor. Eski liste ve kurallar korunuyor.
+- Çıktının ilk satırı neyin tarandığını söylüyor; bulgu yoksa bunun temiz metin demek olmadığı yazılıyor. `--json` alanları aynen kaldı; `sozluk`, `taranan`, `listelenmeyen`, `not`, `duzeltme`, `oneriler` ve `adet` eklendi.
+
+### Eklendi
+- `scripts/bicim.py` (ek çözümleyici ve yazım önerisi), `scripts/sozluk/` (kök sözlüğü, Zemberek-NLP'den, Apache-2.0), `scripts/sozluk_uret.py`.
+- Yeni kesin kurallar: yanlış gövde ve her eki, *her şey / bir şey* ailesi, bitişik soru eki, konuşma dili gelecek ve şimdiki zaman, zamire bitişik *de*, il ve ülke adında eksik kesme.
+- `Y` düzeyi: olası yazım hatası; çıkış kodunu değiştirmez.
+- `--duzelt` ve `--sozluk` seçenekleri.
+- `testler/yazim_test.py`.
+
 ## 5.0.0 (2026-12-22)
 
 ### Değişti

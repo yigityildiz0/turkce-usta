@@ -4,7 +4,7 @@ description: "Türkçe yazının ustası: cümle türleri, bağlaç envanteri, T
 license: MIT
 metadata:
   repository: "https://github.com/yigityildiz0/turkce-usta"
-  version: "5.0.0"
+  version: "5.1.0"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity, deepseek-harness, qwen-code, kimi-code"
 ---
 
@@ -19,7 +19,7 @@ Bu skill bir yasak listesi değil, bir envanterdir. Türkçenin bütün cümle t
 Her uzun metinde bu dört adımı uygula. Düzeltme isteğinde 1. adım kaynak metindir.
 
 1. **Taslak.** Önce okuru, mecrayı (göz mü kulak mı), sicili ve hitabı (sen/siz) belirle. Türün dosyası varsa yazmadan aç: e-posta, mesaj, dilekçe [14](references/14-eposta-hitap-ve-kapanis.md) · arayüz metni [10](references/10-arayuz-metni.md) · çeviri [16](references/16-ceviri.md) · blog, ürün tanıtımı, akademik metin, seslendirme [15](references/15-tur-notlari.md). Ne söyleyeceğini Türkçe sırala: bilinen bilgi başta, yeni ve vurgulu bilgi yüklemin hemen önünde. Konuya doğrudan gir, bilgileri alt alta dizme, birbirine bağla.
-2. **Örüntü taraması.** Taslağı [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) kataloğuna karşı oku. Betik çalıştırabiliyorsan önce `python scripts/denetle.py <dosya> [--sicil <ad>]` ile deterministik ön tarama yap (siciller: sohbet, blog, teknik, kurumsal, resmi, akademik, edebi, ux, seslendirme, sosyal). Bulgu ipucudur, hüküm değildir.
+2. **Örüntü taraması.** Taslağı [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) kataloğuna karşı oku. Betik çalıştırabiliyorsan önce `python scripts/denetle.py <dosya> [--sicil <ad>]` ile deterministik ön tarama yap (siciller: sohbet, blog, teknik, kurumsal, resmi, akademik, edebi, ux, seslendirme, sosyal). Bulgu ipucudur, hüküm değildir. **K** kesin yazım hatasıdır; **Y** kök sözlüğünün çözümleyemediği olası hatadır: Her Y'yi cümlesindeki anlama bakarak sen karara bağla (ad, terim ya da yabancı sözcük olabilir), öneriyi körlemesine uygulama ve bu eleme için metni uzatma. Betiğin listelemediği sözcükler ile anlam hataları sana kalır; bulgu olmaması metnin temiz olduğunu göstermez.
 3. **Çeşitlendirme.** Bulunan tekdüzeliği envanterle kır:
    - Cümle kuruluşu: kurallı ve devrik, eksiltili, soru, ünlem, sıralı, bağlı, girişik cümle ([11-cumle-turleri.md](references/11-cumle-turleri.md)).
    - Bağ: ilişkinin türünü tam adlandıran bağlayıcı. Karşıtlıkta *ama* da *oysa* da *ne var ki* de *hâlbuki* de vardır; her birinin nüansı başkadır ([03-baglaclar-ve-gecisler.md](references/03-baglaclar-ve-gecisler.md)).

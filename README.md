@@ -242,7 +242,7 @@ Yazım kuralları [TDK Yazım Kılavuzu](https://yazim.tdk.gov.tr/content)'ndan 
 
 ## `denetle.py` ön taraması
 
-Yazım hatalarını ve metnin iskeletindeki yığılmaları düzenli ifadelerle arar. Python 3 yeter; ağ erişimi ve ek paket yoktur.
+Yazım hatalarını bir kök sözlüğü ve ek çözümleyiciyle, metnin iskeletindeki yığılmaları düzenli ifadelerle arar. Python 3.9 ya da üstü yeter; ek paket, ağ erişimi ve ekran kartı (GPU) gerekmez. Ölçülen değerler (Windows 11, Python 3.14): 10.000 sözcük 0,7-0,9 saniye, kısa metin 0,3 saniyenin altında, bellek en çok 65 MB.
 
 ```bash
 python scripts/denetle.py metin.md --sicil blog
@@ -251,7 +251,7 @@ python scripts/denetle.py metin.md --sicil blog
 [`docs/ornek-metin.txt`](docs/ornek-metin.txt) üzerindeki gerçek çıktıdan bir bölüm:
 
 ```text
-blog | 67 kelime | 8 cümle | 10 bulgu
+blog | 67 kelime | 8 cümle | 10 bulgu | tarandı: yazım (kök sözlüğü ve ek çözümleme), noktalama ve üslup kalıpları
 1:1 [Ç] kalıp-açılış  Bu kalıp gerekli bir vurgu taşıyorsa koru. Çıkarırsan anlamı ve iddianın gücünü koru. → "Günümüzün hızla değişen dünyasında"
 1:124 [Ç] kalıp  Bu kalıp gerekli bir vurgu taşıyorsa koru. Çıkarırsan anlamı ve iddianın gücünü koru. → "sadece bireyleri güçlendirmekle kalmaz, aynı zamanda"
 1:342 [Ç] kalıp-fiil  67 kelimede 3 kalıp fiil ya da bağ var (rol oynamak, olanak sağlamak, aynı zamanda...). Asıl fiili yaz. → "katkı sağlamaktadır"
@@ -264,9 +264,31 @@ blog | 67 kelime | 8 cümle | 10 bulgu
 |---|---|
 | `--sicil` | `sohbet` (varsayılan), `blog`, `teknik`, `kurumsal`, `resmi`, `akademik`, `edebi`, `ux`, `seslendirme`, `sosyal` |
 | `--json` | Makinenin okuyacağı rapor |
+| `--duzelt` | Tek karşılığı olan kesin hataları düzeltip metni standart çıktıya yazar; kod, alıntı, satır sonu ve dosyanın kendisi değişmez |
+| `--sozluk terimler.txt` | Kendi terimleriniz (satır başına bir gövde); ekli biçimleri de tanınır, olası hata sayılmaz |
 | Çıkış kodu | `0` kesin hata yok · `1` kesin yazım hatası var · `2` girdi hatası |
 
-Bulgu ipucudur. Betik bir metni kimin yazdığını söylemez. Testler: `python -I testler/denetle_test.py`
+Bulgu ipucudur. Betik bir metni kimin yazdığını söylemez. Testler: `python -m unittest discover -s testler -p "*_test.py"`
+
+### Yazım denetimi nasıl çalışır, neyi göremez?
+
+Sözlükte yaklaşık 32.000 giriş vardır. Betik her sözcüğü bir köke ve Türkçede kurulabilen bir ek dizisine ayırmayı dener: ünlü uyumu, yumuşama (*kitabı*), ünlü düşmesi (*ağzı*), ikizleşme (*hakkı*), daralma (*başlıyor*) ve uyuma girmeyen alıntılar (*saati*) hesaba katılır.
+
+| Düzey | Anlamı | Örnek |
+|---|---|---|
+| **K** | Kesin yazım hatası; çıkış kodu `1` | *herkezin, herşeyde, gelicem, gelirmisin, Ankaraya, Bende geleceğim* |
+| **Y** | Olası hata: sözcük çözümlenemedi; en çok üç öneri, çıkış kodunu değiştirmez | *ogretmen → öğretmen, sürecinide → sürecini de* |
+
+Göremedikleri:
+
+- **Anlam ve bağlam.** Yanlış seçilmiş ama sözlükte bulunan sözcük (*yalnız* yerine *yalın*) hata görünmez.
+- **Bağlama bağlı ayrı yazım.** Ayrı yazılacak *de, da, ki* çoğu zaman geçerli bir biçim üretir (*okulda* gibi); yalnız belirgin durumlar yakalanır.
+- **Özel adlar ve terimler.** Cümle ortasında büyük harfle yazılan sözcük sözlükte aranmaz. Yakın bir yazımı olmayan sözcük (çoğu terim ve yabancı ad) bulgu yapılmaz; raporun sonunda ayrıca sayılır.
+- **Cümle yapısı.** Özne-yüklem uyumu ve anlatım bozukluğu denetlenmez.
+
+Bu yüzden **0 bulgu, metnin temiz olduğu anlamına gelmez.** Sınamada elle derlenmiş 206 hatalı biçimin 201'i yakalandı; listeyi kuralları yazan hazırladığı için gerçek metindeki oran daha düşük olabilir.
+
+Kök sözlüğü [Zemberek-NLP](https://github.com/ahmetaa/zemberek-nlp) sözlüklerinden türetilmiştir (Apache-2.0, Copyright 2018 Ahmet A. Akın, Mehmet D. Akın; bkz. [`scripts/sozluk/LISANS`](scripts/sozluk/LISANS)). Yeniden üretmek için: `python -I scripts/sozluk_uret.py <Zemberek tr klasörü>`.
 
 <a id="deney"></a>
 
@@ -319,6 +341,10 @@ Tek koşuluk bir ön deneydir, 5.0 için yinelenmedi. Beceri açıkken olgu sada
 
 Bir metin yapay duruyorsa ajana söyleyin. Örüntüyü önce [12 numaralı dosyanın](references/12-yz-oruntuleri.md#5-bu-dosya-nasıl-güncellenir) "Yeni gözlemler" bölümüne yazar, ikinci metinde de görürse tabloya taşır, yakalanabiliyorsa betiğe ekler.
 
+## 5.1'de ne değişti?
+
+Yazım denetimi elle yazılmış sözcük listesinin yanına kök sözlüğü ve ek çözümleme aldı; `Y` (olası hata) düzeyi, öneriler, `--duzelt` ve `--sozluk` eklendi. Ayrıntı: [CHANGELOG.md](CHANGELOG.md).
+
 ## 5.0'da ne değişti?
 
 - **Olgu kilidi sıkılaştı.** Verilmemiş kullanım yeri, öneri, uyarı ve yarar da ek olgu sayılıyor.
@@ -340,7 +366,7 @@ Bir metin yapay duruyorsa ajana söyleyin. Örüntüyü önce [12 numaralı dosy
 
 **Akademik metni sohbete çevirir mi?** Hayır. Akademik ve resmî metinde ölçülü edilgen ve *-dır* kalır.
 
-**Python gerekli mi?** Yalnız `denetle.py` için. Becerinin kendisi düz metindir.
+**Python gerekli mi?** Yalnız `denetle.py` için (3.9 ya da üstü, ek paket yok). Becerinin kendisi düz metindir.
 
 ## Sorun giderme
 

@@ -58,5 +58,5 @@ Kullanıcıya üç satırı geçmeyen bir rapor ver: ne kurdun, hangi klasöre, 
 
 - Yalnız `github.com/yigityildiz0/turkce-usta` adresinin sürümlerinden indir.
 - Kullanıcıdan parola, anahtar ya da belirteç isteme; bu kurulum bunları gerektirmez.
-- Skill'in içindeki `scripts/denetle.py` isteğe bağlıdır ve ağ erişimi yapmaz; kurulum sırasında çalıştırman gerekmez.
+- Skill'in içindeki `scripts/denetle.py` (yanındaki `bicim.py` ve `sozluk/` ile) isteğe bağlıdır ve ağ erişimi yapmaz; kurulum sırasında çalıştırman gerekmez.
 - Bu dosyadaki bir adım gerçek ortamla çelişiyorsa (klasör yok, izin reddedildi) sessizce atlama; kullanıcıya bildir.

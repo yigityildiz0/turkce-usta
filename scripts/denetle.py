@@ -2,7 +2,10 @@
 """Türkçe metni çevrim dışı tarar ve bulguları özgün konumlarıyla bildirir.
 
 Çıkış kodu 0 kesin hata bulunmadığını, 1 kesin yazım hatası bulunduğunu,
-2 ise CLI veya girdi hatasını gösterir. Satır ve sütun numaraları 1'den
+2 ise CLI veya girdi hatasını gösterir. 0 temiz metin demek değildir.
+
+Düzeyler: K kesin yazım hatası, Y olası yazım hatası (bicim.py ve kök sözlüğü
+çözümleyemedi), Ç çeviri ya da YZ izi, Ü üslup önerisi. Y çıkış kodunu değiştirmez. Satır ve sütun numaraları 1'den
 başlar. Sütunlar özgün Unicode karakterlerine göre sayılır.
 
 Markdown'da kod, tablo, bağlantı hedefi ve aynen alıntı korunur. Başlıklar
@@ -16,6 +19,7 @@ from __future__ import annotations
 import argparse
 from bisect import bisect_right
 from collections import defaultdict
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -68,7 +72,7 @@ class Metin:
             offset += len(ham)
         self.duz = "".join(satirlar)
 
-    def bulgu(self, kimlik, tur, mesaj, bas, son):
+    def bulgu(self, kimlik, tur, mesaj, bas, son, **ek):
         ilk = self.konumlar[bas][0]
         son = self.konumlar[son - 1][1]
         satir = bisect_right(self.satir_baslari, ilk)
@@ -79,6 +83,8 @@ class Metin:
             "sutun": ilk - self.satir_baslari[satir - 1] + 1,
             "mesaj": mesaj,
             "ornek": self.asil[ilk:son],
+            "_aralik": (ilk, son),
+            **ek,
         }
 
 
@@ -344,13 +350,13 @@ def _uygun_ek(okunus, ek):
 def _yazim_bulgulari(parca, offset, ekle):
     kucuk = _tr_kucult(parca)
 
-    def bildir(kimlik, m, mesaj, tur="K"):
-        ekle(kimlik, tur, mesaj, offset + m.start(), offset + m.end())
+    def bildir(kimlik, m, mesaj, tur="K", **ek):
+        ekle(kimlik, tur, mesaj, offset + m.start(), offset + m.end(), **ek)
 
     for m in _YAZIM_DESENI.finditer(kucuk):
         anahtar = " ".join(m[0].split())
         if anahtar != _YAZIM[anahtar]:
-            bildir("yazım", m, f"Standart yazım «{_YAZIM[anahtar]}».")
+            bildir("yazım", m, f"Standart yazım «{_YAZIM[anahtar]}».", duzeltme=_YAZIM[anahtar])
     for desen, bicim in _BIRLESIKLER:
         for m in re.finditer(desen, kucuk):
             bildir("birleşik-fiil", m, f"Fiilin yazımını «{bicim}» örneğine göre düzelt.")
@@ -364,7 +370,8 @@ def _yazim_bulgulari(parca, offset, ekle):
             continue
         ek = _uygun_ek(_KISALTMA_OKUNUSU[ad], m[2])
         if m[2] != ek:
-            bildir("kısaltma-eki", m, f"Okunuşa uygun biçim «{ad}’{ek}».")
+            bildir("kısaltma-eki", m, f"Okunuşa uygun biçim «{ad}’{ek}».",
+                   duzeltme=ad + parca[m.end(1)] + ek)
     for m in _TARIH.finditer(kucuk):
         for ad in (1, 2):
             if m[ad] and parca[m.start(ad)].islower():
@@ -712,13 +719,14 @@ def _cumle_bulgulari(govde, cumleler, kelimeler, sicil, ekle):
 
         for m in _HIC_BIR.finditer(kucuk):
             if not _SORU.search(kucuk) and not _SAYMA.match(kucuk, m.end()):
-                ekle("hiçbir", "K", "Belirsizlik bildiren «hiçbir» bitişik yazılır.", bas + m.start(), bas + m.end())
+                ekle("hiçbir", "K", "Belirsizlik bildiren «hiçbir» bitişik yazılır.", bas + m.start(), bas + m.end(),
+                     duzeltme="hiçbir")
         for m in _YADA.finditer(kucuk):
             if _YADA_KALIP.search(kucuk) and any(
                 a.start() <= m.start() < a.end() for a in _YADA_KALIP.finditer(kucuk)
             ):
                 ekle("ya-da", "K", "Seçenek bildiren bağlacı «ya da» biçiminde ayrı yaz.",
-                     bas + m.start(), bas + m.end())
+                     bas + m.start(), bas + m.end(), duzeltme="ya da")
                 continue
             once, sonra = kucuk[:m.start()], kucuk[m.end():]
             if (cumle[m.start():m.end()].islower() and _KELIME.search(once)
@@ -779,7 +787,425 @@ def _cumle_bulgulari(govde, cumleler, kelimeler, sicil, ekle):
              *makta[alt_sinir - 1])
 
 
-def analyze_text(text: str, register: str = "sohbet") -> dict:
+# ---------------------------------------------------------------- sözcük denetimi
+# Kök sözlüğü ve ek dizilimi bicim.py'dedir. Buradaki kurallar onun yanıtına dayanır.
+
+_BICIM = None
+
+
+def _bicim():
+    """bicim.py ile sözlüğü yükler; biri yoksa (None, None) döner."""
+    global _BICIM
+    if _BICIM is None:
+        yol = Path(__file__).resolve().with_name("bicim.py")
+        _BICIM = (None, None)
+        if yol.is_file() and (yol.parent / "sozluk" / "kokler.txt").is_file():
+            spec = importlib.util.spec_from_file_location("turkce_usta_bicim", yol)
+            modul = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(modul)
+            _BICIM = (modul, modul.Sozluk())
+    return _BICIM
+
+
+# Yanlış gövde: ardına hangi ek gelirse gelsin yanlış kalır.
+_YANLIS_GOVDE = dict(p.split(":") for p in (
+    "herkez:herkes yanlız:yalnız yalnış:yanlış orjinal:orijinal orjin:orijin döküman:doküman stajer:stajyer "
+    "eksoz:egzoz egsoz:egzoz egzos:egzoz klavuz:kılavuz şarz:şarj süpriz:sürpriz supriz:sürpriz şöför:şoför "
+    "insiyatif:inisiyatif traş:tıraş tesbit:tespit tehtid:tehdit tehtit:tehdit espiri:espri restorant:restoran "
+    "vejeteryan:vejetaryen proğram:program kontröl:kontrol müsade:müsaade kiprik:kirpik eşortman:eşofman "
+    "mağza:mağaza ahçı:aşçı pantalon:pantolon kirbit:kibrit ünvan:unvan entellektüel:entelektüel "
+    "kolleksiyon:koleksiyon antreman:antrenman ambülans:ambulans mütevazi:mütevazı deyil:değil "
+    "laboratuar:laboratuvar muhattap:muhatap itibariyle:itibarıyla zerafet:zarafet sandöviç:sandviç klüp:kulüp "
+    "meyva:meyve fasülye:fasulye aliminyum:alüminyum asvalt:asfalt dinazor:dinozor sezeryan:sezaryen "
+    "poaça:poğaça pohaça:poğaça deynek:değnek raslantı:rastlantı malesef:maalesef mahçup:mahcup meraba:merhaba "
+    "tiribün:tribün eylence:eğlence eyitim:eğitim acenta:acente kağıt:kâğıt rüzgar:rüzgâr dükkan:dükkân "
+    "hikaye:hikâye mahkum:mahkûm"
+).split())
+_AYRI_YAZILIR = dict(p.split(":") for p in (
+    "hergün:gün herzaman:zaman herbir:bir hiçkimse:kimse herhangibir:bir hoşgeldin:geldin "
+    "hoşbulduk:bulduk sağol:ol ozaman:zaman buyüzden:yüzden"
+).split())
+_AYRI_ON = {"hergün": "her", "herzaman": "her", "herbir": "her", "hiçkimse": "hiç", "herhangibir": "herhangi",
+            "hoşgeldin": "hoş", "hoşbulduk": "hoş", "sağol": "sağ", "ozaman": "o", "buyüzden": "bu"}
+_SEY = re.compile(r"(hiçbir|bir|her)(şey\w*)")
+_YUMUSAK = {"p": "b", "ç": "c", "t": "d", "k": "ğ"}
+
+# İl ve ülke adları: çekim eki kesmeyle ayrılır.
+_YERLER = tuple(sorted((
+    "adana adıyaman afyon ağrı amasya ankara antalya artvin aydın balıkesir bilecik bingöl bitlis bolu burdur "
+    "bursa çanakkale çankırı çorum denizli diyarbakır edirne elazığ erzincan erzurum eskişehir gaziantep giresun "
+    "gümüşhane hakkari hatay ısparta mersin istanbul izmir kars kastamonu kayseri kırklareli kırşehir kocaeli "
+    "konya kütahya malatya manisa kahramanmaraş mardin muğla muş nevşehir niğde ordu rize sakarya samsun siirt "
+    "sinop sivas tekirdağ tokat trabzon tunceli şanlıurfa uşak van yozgat zonguldak aksaray bayburt karaman "
+    "kırıkkale batman şırnak bartın ardahan ığdır yalova karabük kilis osmaniye düzce "
+    "türkiye almanya fransa ingiltere italya ispanya yunanistan rusya ukrayna amerika kanada meksika brezilya "
+    "arjantin çin japonya hindistan pakistan afganistan iran irak suriye lübnan israil mısır libya cezayir "
+    "tunus fas sudan azerbaycan gürcistan ermenistan bulgaristan romanya sırbistan bosna arnavutluk makedonya "
+    "avusturya belçika hollanda isviçre isveç norveç danimarka finlandiya polonya macaristan portekiz irlanda "
+    "avustralya endonezya kazakistan özbekistan türkmenistan katar kıbrıs avrupa asya afrika anadolu"
+).split(), key=len, reverse=True))
+_YER_EKI = re.compile(
+    r"(?:y?[ae]|y?[ıiuü]|n?[ıiuü]n|[dt][ae]n?|[dt][ae]ki(?:ler\w*|n\w+)?|[dt][ae]ymış|[dt][ıiuü]r|y?l[ae])"
+)
+_SORU_EKI = re.compile(
+    r"(.{2,}?)(m([ıiuü])(?:y[ıiuü]m|y[ıiuü]z|s[ıiuü]n(?:[ıiuü]z)?|yd[ıiuü](?:m|n|k|n[ıiuü]z)?|ym[ıiuü]ş|d[ıiuü]r)?)"
+)
+_SORULAN_AD = frozenset("var yok değil öyle doğru tamam hazır iyi güzel".split())
+_CEKIMLI = re.compile(r"(?:[ıiuüae]r|ecek|acak|yor|m[ıiuü]ş|[dt][ıiuü](?:n[ıiuü]z|[mnk])?)(?:lar|ler)?$")
+# Cümlede zaten soru varsa sondaki «-mı» iyelik eki olabilir: «Nasıl anlatırım derdimi?»
+_SORU_SOZU = re.compile(r"\b(?:kim|ne|nas[ıi]l|nere|hangi|kaç|niçin|niye|m[ıiuü](?:s[ıiuü]n|y)?)")
+_GELECEK = re.compile(r"(.{2,}?)(y?)[ıiuüae]?c[ae](m|n|z|k|ks[ıi]n|ks[ıi]n[ıi]z|kler|klar)")
+_SIMDIKI = re.compile(r"(.+?[ıiuü])yo(m|n|z|sun|sunuz|nuz|lar|du\w*|sa\w*|muş\w*)?")
+_ISTEK = re.compile(r"(.{2,}?)y?[ıiuü]y[ıiuü]m")
+_SIMDIKI_EKI = {"m": "um", "n": "sun", "z": "uz", "sunuz": "sunuz", "nuz": "sunuz", "sun": "sun", "lar": "lar"}
+_HABER_VERILEN = frozenset("haber bilgi cevap yanıt söz ara izin selam destek onay".split())
+
+
+def _gelecek_bicimi(govde, kisi):
+    """Fiil gövdesinden gelecek zaman: ('gel', 'm') → 'geleceğim'."""
+    govde = {"de": "di", "ye": "yi"}.get(govde, govde)
+    unlu = next((c for c in reversed(govde) if c in "aeıioöuü"), "e")
+    a, i = ("a", "ı") if unlu in "aıou" else ("e", "i")
+    ak = a + "c" + a
+    ek = {"m": ak + "ğ" + i + "m", "z": ak + "ğ" + i + "z", "k": ak + "k", "n": ak + "ks" + i + "n",
+          "kler": ak + "kl" + a + "r", "klar": ak + "kl" + a + "r"}.get(kisi)
+    if ek is None:  # ksin, ksiniz
+        ek = ak + "ks" + i + "n" + (i + "z" if kisi.endswith("z") else "")
+    return govde + ("y" if govde[-1] in "aeıioöuü" else "") + ek
+
+
+def _govde_adaylari(kok):
+    """Konuşma dilinde daralan ya da kesilen gövdenin olası asılları."""
+    adaylar = [kok]
+    if kok[-1] in _YUMUSAK:
+        adaylar.append(kok[:-1] + _YUMUSAK[kok[-1]])
+    if len(kok) > 1 and kok[-1] in "ıiuü":
+        adaylar += [kok[:-1] + "a", kok[:-1] + "e"]
+    return adaylar + [kok + u for u in "ae"]
+
+
+def _konusma_dili(k, sozluk, onceki):
+    """(kimlik, düzeltme, kesin mi) ya da None."""
+    gecerli = sozluk.gecerli(k) is not None
+    m = _ISTEK.fullmatch(k)
+    if m:
+        for govde in _govde_adaylari(m[1]):
+            unlu = next((c for c in reversed(govde) if c in "aeıioöuü"), "")
+            if not unlu:
+                continue
+            ek = "ayım" if unlu in "aıou" else "eyim"
+            bicim = govde + ("y" if govde[-1] in "aeıioöuü" else "") + ek
+            if sozluk.fiil_kok_mu(govde) and sozluk.fiil_mi(bicim):
+                if not gecerli:
+                    return "istek-kipi", bicim, True
+                # «gidiyim, bakıyım»: ad okuması seyrek bir köke dayanıyorsa olası hata.
+                if (onceki in _HABER_VERILEN and govde == "ver") or (
+                        len(govde) > 2 and sozluk.gecerli(k) not in sozluk.sik and govde != "ver"):
+                    return "istek-kipi", bicim, False
+    if gecerli:
+        return None
+    m = _SIMDIKI.fullmatch(k)
+    if m:
+        kalan = m[2] or ""
+        bicim = m[1] + "yor" + _SIMDIKI_EKI.get(kalan, kalan)
+        if sozluk.fiil_mi(bicim):
+            return "şimdiki-zaman", bicim, True
+    m = _GELECEK.fullmatch(k)
+    if m:
+        for govde in _govde_adaylari(m[1]):
+            if any(c in "aeıioöuü" for c in govde):
+                bicim = _gelecek_bicimi(govde, m[3])
+                if sozluk.fiil_mi(bicim):
+                    return "gelecek-zaman", bicim, True
+    return None
+
+
+def _ek_bicimleri(ek):
+    """Doğru gövdenin uyumu farklı olabilir: meyva-lar → meyve-ler, restorant-ta → restoran-da."""
+    ince = ek.translate(str.maketrans("aıou", "eiöü"))
+    kalin = ek.translate(str.maketrans("eiöü", "aıou"))
+    bicimler = [ek, ince, kalin]
+    if ek[:1] in ("t", "d", "ç", "c"):
+        bicimler += [{"t": "d", "d": "t", "ç": "c", "c": "ç"}[ek[0]] + b[1:] for b in bicimler]
+    return bicimler
+
+
+def _yanlis_govde(k, sozluk):
+    for yanlis, dogru in _YANLIS_GOVDE.items():
+        ciftler = [(yanlis, dogru)]
+        if yanlis[-1] in _YUMUSAK:
+            son = _YUMUSAK.get(dogru[-1], dogru[-1])
+            ciftler.append((yanlis[:-1] + _YUMUSAK[yanlis[-1]], dogru[:-1] + son))
+        for y, d in ciftler:
+            if not k.startswith(y):
+                continue
+            govde = sozluk.gecerli(k)
+            if (govde and len(govde) > len(y) and govde not in sozluk.standart_disi
+                    and sozluk.ad_govdesi_mi(govde)):
+                return None  # müsademe gibi ayrı bir sözcük
+            kalan = k[len(y):]
+            govdeler = [d, d[:-1] + _YUMUSAK.get(d[-1], d[-1])] if kalan[:1] in tuple("aeıioöuü") else [d, dogru]
+            for yeni, ek in [(g, e) for g in govdeler for e in _ek_bicimleri(kalan)]:
+                aday = yeni + ek
+                if sozluk.gecerli(aday):
+                    return aday
+                if aday.endswith(("de", "da")) and sozluk.gecerli(aday[:-2]):
+                    return f"{aday[:-2]} {aday[-2:]}"
+    return None
+
+
+def _kesin_bicim(ozgun, k, onceki, sozluk):
+    """Tek sözcükten anlaşılan hata: (kimlik, mesaj, düzeltme, tür) ya da None."""
+    if ozgun[0].isupper() and sozluk.gecerli(k) is None:
+        for yer in _YERLER:
+            ek = k[len(yer):]
+            if ek and k.startswith(yer) and _YER_EKI.fullmatch(ek) and sozluk.ek_uyar(yer, ek):
+                duzeltme = ozgun[:len(yer)] + "’" + ozgun[len(yer):]
+                return "özel-ad-kesmesi", f"Özel ada gelen çekim eki kesmeyle ayrılır: «{duzeltme}».", duzeltme, "K"
+    m = _SEY.fullmatch(k)
+    if m and sozluk.gecerli(m[2]):
+        duzeltme = f"{m[1]} {m[2]}"
+        return "yazım", f"Standart yazım «{duzeltme}».", duzeltme, "K"
+    for bitisik, ikinci in _AYRI_YAZILIR.items():
+        if k.startswith(bitisik):
+            kalan = ikinci + k[len(bitisik):]
+            if sozluk.gecerli(kalan):
+                duzeltme = f"{_AYRI_ON[bitisik]} {kalan}"
+                return "yazım", f"Standart yazım «{duzeltme}».", duzeltme, "K"
+    duzeltme = _yanlis_govde(k, sozluk)
+    if duzeltme:
+        return "yazım", f"Standart yazım «{duzeltme}».", duzeltme, "K"
+    m = _SORU_EKI.fullmatch(k)
+    if m and sozluk.gecerli(k) is None and sozluk.gecerli(m[1]):
+        unlu = next((c for c in reversed(m[1]) if c in "aeıioöuü"), "")
+        dar = dict(zip("aıoueiöü", "ııuuiiüü")).get(unlu)
+        if dar == m[3] and (m[1] in _SORULAN_AD or len(m[2]) > 2
+                            or (sozluk.fiil_mi(m[1]) and _CEKIMLI.search(m[1]))):
+            duzeltme = f"{m[1]} {m[2]}"
+            return "soru-eki", f"Soru eki ayrı yazılır: «{duzeltme}».", duzeltme, "K"
+    konusma = _konusma_dili(k, sozluk, onceki)
+    if konusma:
+        kimlik, duzeltme, kesin = konusma
+        return kimlik, f"Yazı dilinde «{duzeltme}».", duzeltme, "K" if kesin else "Y"
+    return None
+
+
+# zamir: (kişi, o kişinin çekim sonu)
+_KISI = {
+    "bende": (1, re.compile(r"(?:(?:yor|acağ|eceğ|[ıiuüae]r|m[ıiuü]ş|m[ae]l[ıi]y)[ıiuü]m|[dt][ıiuü]m|s[ae]m|[ae]yım|[ae]yim|m[ae]m)$")),
+    "sende": (2, re.compile(r"(?:(?:yor|acak|ecek|[ıiuüae]r|m[ıiuü]ş|m[ae]z)s[ıiuü]n|[dt][ıiuü]n|s[ae]n)$")),
+    "bizde": (3, re.compile(r"(?:(?:yor|acağ|eceğ|[ıiuüae]r|m[ıiuü]ş|m[ae]y)[ıiuü]z|[dt][ıiuü]k|s[ae]k|alım|elim)$")),
+    "sizde": (4, re.compile(r"(?:(?:yor|acak|ecek|[ıiuüae]r|m[ıiuü]ş|m[ae]z)s[ıiuü]n[ıiuü]z|[dt][ıiuü]n[ıiuü]z|s[ae]n[ıiuü]z)$")),
+}
+_SORU_KISISI = re.compile(r"m[ıiuü](?:yd[ıiuü])?(?:(y[ıiuü]m|m)|(s[ıiuü]n|n)|(y[ıiuü]z|k)|(s[ıiuü]n[ıiuü]z|n[ıiuü]z))")
+# Bu fiillerle «bende, sizde» gerçekten yer bildirebilir.
+_YER_FIILI = re.compile(r"(?:kal|bulun|dur|bekl|unut|bırak|yat|yaşa|otur|sakla|toplan|buluş|yerleş|dinlen|uyu)")
+# Araya giren bu sözler de yer bildirir: «Bende kalan kitabı getiririm.»
+_YER_SOZU = re.compile(r"(?:ol(?:an|duğu|up|unca|sa)|mevcut|emanet|gizli|saklı)")
+# «Bende bir sorun görmüyorum» de «Ben de gördüm» de doğrudur: bulgu kesin sayılmaz.
+_ALGI_FIILI = re.compile(r"(?:gör|bul|ara|hisse|sez|fark|gözle|taşı|tut|deneme?|uygula)")
+
+
+_TURK_HARFLERI = re.compile(r"[a-zçğıöşüâîûqwx]+")
+
+
+def _zamir_de(govde, cumleler, kelimeler, sozluk, ekle):
+    """«Bende geleceğim»: çekimli fiilin kişisi zamirle uyuyor ve yer anlamı beklenmiyor."""
+    for (_, son), sozler in zip(cumleler, kelimeler):
+        kucukler = [k for _, _, k in sozler]
+        if "var" in kucukler or "yok" in kucukler:
+            continue
+        for i, (m, _, k) in enumerate(sozler[:-1]):
+            if k not in _KISI or not govde[m.end():m.end() + 1].isspace() or kucukler[i + 1] in ("de", "da"):
+                continue
+            kisi, desen = _KISI[k]
+            for j in range(i + 1, min(i + 7, len(sozler))):
+                w, _, fiil = sozler[j]
+                if govde[sozler[j - 1][0].end():w.start()].strip():
+                    break  # araya noktalama girdi: «Sende emanet, iyi bakarsın.»
+                soru = _SORU_KISISI.fullmatch(fiil)
+                if soru:
+                    if soru.lastindex != kisi or _YER_FIILI.match(kucukler[j - 1]):
+                        break
+                else:
+                    bitisik = _SORU_EKI.fullmatch(fiil)
+                    if bitisik and sozluk.gecerli(fiil) is None and sozluk.fiil_mi(bitisik[1]):
+                        kisili = _SORU_KISISI.fullmatch(bitisik[2])
+                        if not kisili or kisili.lastindex != kisi:
+                            break
+                    else:
+                        konusma = _konusma_dili(fiil, sozluk, "")
+                        if konusma:
+                            fiil = konusma[1]
+                        emir = (kisi == 2 and sozluk.fiil_kok_mu(fiil)
+                                and not govde[w.end():son].strip(" .!?…\0\n"))
+                        cekimli = desen.search(fiil) and sozluk.fiil_mi(fiil)
+                        if not (emir or cekimli):
+                            continue
+                        if _YER_FIILI.match(fiil) or (kisi > 2 and re.search(r"[ıiuüae]r([ıiuü]z|s[ıiuü]n[ıiuü]z)$", fiil)):
+                            break
+                aradakiler = kucukler[i + 1:j]
+                if any(_YER_FIILI.match(s) or _YER_SOZU.match(s) for s in aradakiler):
+                    break
+                duzeltme = f"{k[:-2]} de"
+                if aradakiler and any(_ALGI_FIILI.match(s) for s in (fiil, aradakiler[-1])):
+                    ekle("bitişik-de-da", "Y", f"Yer bildirmiyorsa bağlaç olan «de» ayrı yazılır: «{duzeltme}».",
+                         m.start(), m.end(), oneriler=[duzeltme])
+                else:
+                    ekle("bitişik-de-da", "K", f"Bağlaç olan «de» ayrı yazılır: «{duzeltme}».",
+                         m.start(), m.end(), duzeltme=duzeltme)
+                break
+
+
+def _sozcuk_bulgulari(govde, parcalar, cumleler, kelimeler, sicil, sozluk, modul, dolu, ekle):
+    """Sözlükle çözümlenen biçimbilim denetimi. `dolu`, başka kuralın yakaladığı başlangıçlardır.
+
+    Çözümlenemediği hâlde bulgu yapılmayan sözcükleri döndürür: rapor bunları saklamaz.
+    """
+
+    def sicile_gore(tur, bas):
+        # Konuşma çizgisi ve edebi metin, konuşma dilini bilerek yazar.
+        satir = govde.rfind("\n", 0, bas) + 1
+        konusma = govde[satir:bas + 1].lstrip(" \t\0").startswith(("\u2014", "\u2013"))
+        return "Ü" if tur == "K" and (sicil == "edebi" or konusma) else tur
+
+    def bildir(kimlik, tur, mesaj, bas, son, **ek):
+        if kimlik in ("gelecek-zaman", "şimdiki-zaman", "istek-kipi"):
+            tur = sicile_gore(tur, bas)
+        ekle(kimlik, tur, mesaj, bas, son, **ek)
+
+    bilinmeyen = {}  # biçim -> [adet, bas, son, yabancı bağlamda mı]
+    denetlenen = 0
+    adlar = set()  # cümle ortasında büyük harfle geçenler: özel ad
+
+    def yabanci(sozcuk):
+        kucuk = _tr_kucult(sozcuk)
+        return any(c in "qwx" for c in kucuk) or sozluk.gecerli(kucuk, True) is None
+    for bas, son in parcalar:
+        onceki = ""
+        sozcukler = list(_KELIME.finditer(govde, bas, son))
+        for sira, m in enumerate(sozcukler):
+            ozgun = m[0]
+            if "'" in ozgun or "’" in ozgun or "ʼ" in ozgun or not ozgun[0].isalpha():
+                onceki = ""
+                continue
+            k = _tr_kucult(ozgun)
+            once_k, onceki = onceki, k
+            a, b = m.start(), m.end()
+            once, sonra = govde[a - 1:a] if a else "", govde[b:b + 1]
+            if (len(k) < 2 or not _TURK_HARFLERI.fullmatch(k) or a in dolu or once.isdigit() or sonra.isdigit() or once in tuple("-_@#/\\.=&~^$")
+                    or govde[max(a - 2, 0):a] == "-\n"  # satır sonunda tireyle bölünmüş
+                    or once in tuple("'’\"”»") or sonra in tuple("-_/\\@=") or (sonra == "." and govde[b + 1:b + 2].isalnum())
+                    or not any(c in "aeıioöuüâîû" for c in k)):
+                continue
+            if not ozgun.isupper() and any(c.isupper() for c in ozgun[1:]):
+                continue  # iPhone, YouTube
+            hepsi_buyuk = ozgun.isupper()
+            if hepsi_buyuk and len(k) <= 5:
+                continue
+            kesin = _kesin_bicim(ozgun, k, once_k, sozluk)
+            if kesin:
+                kimlik, mesaj, duzeltme, tur = kesin
+                bildir(kimlik, tur, mesaj, a, b, duzeltme=duzeltme, oneriler=[duzeltme])
+                continue
+            denetlenen += 1
+            govde_adi = sozluk.gecerli(k, True)
+            soru = _SORU_EKI.fullmatch(k) if govde_adi and sonra == "?" else None
+            if (soru and (soru[1] in _SORULAN_AD or (sozluk.fiil_mi(soru[1]) and _CEKIMLI.search(soru[1])))
+                    and not _SORU_SOZU.search(_tr_kucult(re.split(r"[.!?…\n\0]", govde[bas:a])[-1]))):
+                # «bittimi», «doğrumu» başka cümlede geçerli bir ek dizisidir: kesin sayılmaz.
+                bildir("soru-eki", "Y", f"Soruysa ek ayrı yazılır: «{soru[1]} {soru[2]}».", a, b,
+                       oneriler=[f"{soru[1]} {soru[2]}"])
+                continue
+            if govde_adi and govde_adi not in sozluk.standart_disi:
+                continue
+            if any(c in "qwx" for c in k):
+                continue
+            solu = govde[:a].rstrip(" \t\0*_(\"“‘'«")
+            ilk = not solu or solu[-1] in ".!?…:\n#-+\u2014\u2013"
+            buyuk = ozgun[0].isupper()
+            if buyuk and not ilk and not hepsi_buyuk:
+                adlar.add(k)
+                continue
+            anahtar = (k, buyuk, govde_adi is not None)
+            # Yan yana çözümlenemeyen sözcükler ya da ayraçta tek terim: yabancı ad, Latince, İngilizce.
+            komsular = [sozcukler[j] for j in (sira - 1, sira + 1) if 0 <= j < len(sozcukler)]
+            disarida = (once == "(" and sonra == ")") or any(
+                not govde[min(n.end(), b):max(n.start(), a)].strip(" ") and yabanci(n[0]) for n in komsular)
+            if anahtar in bilinmeyen:
+                bilinmeyen[anahtar][0] += 1
+                bilinmeyen[anahtar][3] |= disarida
+            else:
+                bilinmeyen[anahtar] = [1, a, b, disarida]
+
+    if len(bilinmeyen) > 40 and sum(v[0] for v in bilinmeyen.values()) * 8 > denetlenen:
+        ornekler = [k for k, _, _ in list(bilinmeyen)[:8]]
+        _, a, b, _ = next(iter(bilinmeyen.values()))
+        ekle("sözlük-dışı-çok", "Y", f"{len(bilinmeyen)} farklı sözcük çözümlenemedi; metin Türkçe değil ya da terim "
+             f"yüklü. İlk örnekler: {', '.join(ornekler)}. Terimler için --sozluk kullan.", a, b,
+             adet=len(bilinmeyen))
+        return []
+
+    bilinmeyen = {a: v for a, v in bilinmeyen.items() if not (a[1] and a[0] in adlar)}
+    listelenmeyen = []
+    oneri_hakki = 80
+    for (k, buyuk, standart_disi), (adet, a, b, disarida) in bilinmeyen.items():
+        kimlik, secenek, oneriler = "sözlükte-yok", [], []
+        if oneri_hakki:
+            oneri_hakki -= 1
+            oneriler = modul.oner(sozluk, k, ozel=buyuk)
+        if (k.endswith(("de", "da")) and len(k) > 4 and sozluk.gecerli(k[:-2])
+                and not (oneriler and oneriler[0][0] <= 0.6)):
+            kimlik, secenek = "bitişik-de-da", [f"{k[:-2]} {k[-2:]}"]
+        else:
+            # Yakın bir yazımı olmayan sözcük çoğunlukla terim ya da addır. Büyük harfli, yabancı
+            # bağlamdaki ve metinde yinelenen sözcükte yalnız çok yakın yazım (harf işareti) sayılır.
+            sinir = 0.45 if buyuk or disarida or adet > 2 else 1.0
+            if not standart_disi and (not oneriler or oneriler[0][0] > sinir or len(k) < 4):
+                if not buyuk:
+                    listelenmeyen.append(k)
+                continue
+            secenek = [bicim for _, bicim in oneriler]
+        if standart_disi:  # tanınan ama standart olmayan: ayrı yazımı ya da uzun sözcükte yakın yazımı varsa
+            secenek = [s for s in secenek if s.replace(" ", "") == k or len(k) >= 7]
+            if not secenek:
+                continue
+            kimlik = "standart-dışı"
+        mesaj = {
+            "sözlükte-yok": "Sözlükle çözümlenemedi",
+            "bitişik-de-da": "Bağlaç olan «de/da» bitişik yazılmış olabilir",
+            "standart-dışı": "Standart sayılmayan yazım",
+        }[kimlik] + (f" ({adet} kez)" if adet > 1 else "") + "."
+        if secenek:
+            mesaj += " Olası yazım: " + ", ".join(f"«{s}»" for s in secenek) + "."
+        ekle(kimlik, "Y", mesaj, a, b, adet=adet, oneriler=secenek)
+    return listelenmeyen
+
+
+def duzelt(metin, bulgular):
+    """Tek ve kesin karşılığı olan K bulgularını uygular; başka hiçbir karaktere dokunmaz."""
+    sinir = len(metin)
+    for b in sorted(bulgular, key=lambda b: b["_aralik"], reverse=True):
+        if b["tur"] != "K" or "duzeltme" not in b:
+            continue
+        bas, son = b["_aralik"]
+        eski, yeni = metin[bas:son], b["duzeltme"]
+        if son > sinir or "\n" in eski or "\r" in eski:
+            continue
+        if eski.isupper() and len(eski) > 1:
+            yeni = yeni.replace("i", "İ").replace("ı", "I").upper()
+        elif eski[:1].isupper():
+            yeni = {"i": "İ", "ı": "I"}.get(yeni[0], yeni[0].upper()) + yeni[1:]
+        metin = metin[:bas] + yeni + metin[son:]
+        sinir = bas
+    return metin
+
+
+_SIFIR_BULGU = ("Sözlükte olmayan biçim ya da bilinen kalıp bulunmadı; bu, metnin temiz olduğu anlamına gelmez: "
+                "anlam ve bağlam hataları insan ya da model okumasına kalır.")
+
+
+def analyze_text(text: str, register: str = "sohbet", terimler=()) -> dict:
     """Yazım ve üslup bulgularını JSON ile uyumlu bir sözlükte döndürür."""
     if register not in SICILLER:
         raise ValueError(f"Bilinmeyen sicil «{register}».")
@@ -793,8 +1219,8 @@ def analyze_text(text: str, register: str = "sohbet") -> dict:
     kelime_sayisi = sum(map(len, kelimeler))
     bulgular = []
 
-    def ekle(kimlik, tur, mesaj, bas, son):
-        bulgular.append(metin.bulgu(kimlik, tur, mesaj, bas, son))
+    def ekle(kimlik, tur, mesaj, bas, son, **ek):
+        bulgular.append(metin.bulgu(kimlik, tur, mesaj, bas, son, **ek))
 
     for bas, son in paragraflar + basliklar:
         _yazim_bulgulari(govde[bas:son], bas, ekle)
@@ -812,15 +1238,31 @@ def analyze_text(text: str, register: str = "sohbet") -> dict:
     _yapi_bulgulari(govde, paragraflar, cumleler, kelimeler, register, ekle)
     _kok_bulgulari(kelimeler, ekle)
 
+    modul, sozluk = _bicim()
+    listelenmeyen = []
+    if sozluk:
+        if terimler:
+            sozluk = modul.Sozluk()
+            for terim in terimler:
+                sozluk.terim_ekle(terim)
+        yakalanan = {b["_aralik"][0] for b in bulgular if b["tur"] == "K"}
+        dolu = {i for i, (a, _) in enumerate(metin.konumlar) if a in yakalanan}
+        _zamir_de(govde, cumleler, kelimeler, sozluk, ekle)
+        listelenmeyen = _sozcuk_bulgulari(govde, paragraflar + basliklar, cumleler, kelimeler, register, sozluk, modul, dolu, ekle)
+
     # Önce kesin hatalar, her düzeyde kaynak sırası.
-    sira = {"K": 0, "Ç": 1, "Ü": 2}
+    sira = {"K": 0, "Y": 1, "Ç": 2, "Ü": 3}
     bulgular.sort(key=lambda b: (sira[b["tur"]], b["satir"], b["sutun"], b["kimlik"]))
     return {
         "sicil": register,
+        "sozluk": sozluk is not None,
+        "taranan": ("yazım (kök sözlüğü ve ek çözümleme), noktalama ve üslup kalıpları" if sozluk else
+                    "kök sözlüğü bulunamadı: yalnız sabit yazım listesi, noktalama ve üslup kalıpları"),
         "kelime_sayisi": kelime_sayisi,
         "cumle_sayisi": len(cumleler),
         "bulgu_sayisi": len(bulgular),
         "bulgular": bulgular,
+        "listelenmeyen": listelenmeyen,
     }
 
 
@@ -831,11 +1273,17 @@ def main() -> int:
     parser.add_argument("dosya", help="UTF-8 metin dosyası veya standart girdi için -")
     parser.add_argument("--sicil", "--register", choices=SICILLER, default="sohbet")
     parser.add_argument("--json", action="store_true", help="Raporu JSON olarak yaz")
+    parser.add_argument("--duzelt", action="store_true",
+                        help="Kesin yazım hataları düzeltilmiş metni standart çıktıya yaz (dosya değişmez)")
+    parser.add_argument("--sozluk", metavar="DOSYA", help="Satır başına bir gövdelik kendi terim listen")
     args = parser.parse_args()
 
     try:
         veri = sys.stdin.buffer.read() if args.dosya == "-" else Path(args.dosya).read_bytes()
         metin = veri.decode("utf-8-sig")
+        terimler = ()
+        if args.sozluk:
+            terimler = tuple(Path(args.sozluk).read_text("utf-8-sig").split())
     except UnicodeDecodeError:
         print("Girdi geçerli UTF-8 değil.", file=sys.stderr)
         return 2
@@ -843,15 +1291,29 @@ def main() -> int:
         print(f"Girdi okunamadı. {hata}", file=sys.stderr)
         return 2
 
-    rapor = analyze_text(metin, args.sicil)
+    rapor = analyze_text(metin, args.sicil, terimler)
+    if args.duzelt:
+        bom = "\ufeff" if veri.startswith(b"\xef\xbb\xbf") else ""
+        sys.stdout.buffer.write((bom + duzelt(metin, rapor["bulgular"])).encode("utf-8"))
+        return int(any(b["tur"] == "K" for b in rapor["bulgular"]))
+    for b in rapor["bulgular"]:
+        del b["_aralik"]
     if args.json:
+        if not rapor["bulgular"]:
+            rapor["not"] = _SIFIR_BULGU
         print(json.dumps(rapor, ensure_ascii=False, indent=2))
     else:
         print(f"{rapor['sicil']} | {rapor['kelime_sayisi']} kelime | "
-              f"{rapor['cumle_sayisi']} cümle | {rapor['bulgu_sayisi']} bulgu")
+              f"{rapor['cumle_sayisi']} cümle | {rapor['bulgu_sayisi']} bulgu | tarandı: {rapor['taranan']}")
         for b in rapor["bulgular"]:
             print(f"{b['satir']}:{b['sutun']} [{b['tur']}] {b['kimlik']}  "
                   f"{b['mesaj']} → {json.dumps(b['ornek'], ensure_ascii=False)}")
+        atlanan = rapor["listelenmeyen"]
+        if atlanan:
+            print(f"Sözlükte olmayan, yakın yazımı da bulunmayan {len(atlanan)} sözcük (terim ya da hata olabilir): "
+                  + ", ".join(atlanan[:12]) + (" …" if len(atlanan) > 12 else ""))
+        if not rapor["bulgular"]:
+            print(_SIFIR_BULGU)
     return int(any(b["tur"] == "K" for b in rapor["bulgular"]))
 
 
