@@ -80,8 +80,8 @@ class SozlukTesti(unittest.TestCase):
     def test_incelemede_kacan_metin(self):
         metin = ("Bende yarın toplantıya gelicem. Herşeyde haklısın ama biraz yavaş "
                  "konuşsan iyi olur. Yarın görüşürüz, sende gel.")
-        kesin = [b for b in self.yazim(metin) if b["tur"] == "K"]
-        self.assertGreaterEqual(len(kesin), 3)
+        kesin = [b["ornek"] for b in self.yazim(metin) if b["tur"] == "K"]
+        self.assertEqual(sorted(kesin), ["Bende", "Herşeyde", "gelicem", "sende"])
 
     def test_dogru_cumlelerde_sessiz(self):
         for metin in DOGRU:
@@ -90,7 +90,8 @@ class SozlukTesti(unittest.TestCase):
 
     def test_zamire_bitisik_de_yer_bildirebiliyorsa_kesin_sayilmaz(self):
         for metin, tur in (("Bende bir sorun görmüyorum.", "Y"), ("Bende bir tuhaflık hissediyorum.", "Y"),
-                           ("Bende yarın gelirim.", "K"), ("Bende seni seviyorum.", "K")):
+                           ("Bende yarın gelirim.", "K"), ("Bende toplantıya geleceğim.", "K"),
+                           ("Bende durumu anlattım.", "K"), ("Bende seni seviyorum.", "K")):
             with self.subTest(metin=metin):
                 self.assertEqual([b["tur"] for b in self.yazim(metin)], [tur])
 

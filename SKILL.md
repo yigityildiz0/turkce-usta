@@ -4,7 +4,7 @@ description: "Türkçe yazının ustası: cümle türleri, bağlaç envanteri, T
 license: MIT
 metadata:
   repository: "https://github.com/yigityildiz0/turkce-usta"
-  version: "5.1.0"
+  version: "5.1.1"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity, deepseek-harness, qwen-code, kimi-code"
 ---
 

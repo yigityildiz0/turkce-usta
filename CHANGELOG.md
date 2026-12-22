@@ -1,5 +1,10 @@
 # Değişiklik günlüğü
 
+## 5.1.1 (2026-12-22)
+
+### Düzeltildi
+- 5.1.0 "Bende yarın toplantıya geleceğim" cümlesindeki ayrı yazım hatasını kaçırıyordu: *toplantı* sözcüğünü yer bildiren *toplanmak* fiili sanıyordu.
+
 ## 5.1.0 (2026-12-22)
 
 ### Değişti

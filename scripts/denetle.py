@@ -1001,7 +1001,11 @@ _SORU_KISISI = re.compile(r"m[ıiuü](?:yd[ıiuü])?(?:(y[ıiuü]m|m)|(s[ıiuü]
 # Bu fiillerle «bende, sizde» gerçekten yer bildirebilir.
 _YER_FIILI = re.compile(r"(?:kal|bulun|dur|bekl|unut|bırak|yat|yaşa|otur|sakla|toplan|buluş|yerleş|dinlen|uyu)")
 # Araya giren bu sözler de yer bildirir: «Bende kalan kitabı getiririm.»
-_YER_SOZU = re.compile(r"(?:ol(?:an|duğu|up|unca|sa)|mevcut|emanet|gizli|saklı)")
+# Fiilin kendisi aranır, kökü benzeyen ad değil: «Bende toplantıya geleceğim.»
+_YER_SOZU = re.compile(
+    _YER_FIILI.pattern + r"(?:y?[ae]n|[dt][ıiuü]ğ|y?[ae]c[ae][kğ]|y?[ıiuü]p$|y?[ıiuü]nc[ae]$)"
+    r"|(?:olan|olduğu|olup|olunca|olsa|mevcut|emanet|gizli|saklı)"
+)
 # «Bende bir sorun görmüyorum» de «Ben de gördüm» de doğrudur: bulgu kesin sayılmaz.
 _ALGI_FIILI = re.compile(r"(?:gör|bul|ara|hisse|sez|fark|gözle|taşı|tut|deneme?|uygula)")
 
@@ -1045,7 +1049,7 @@ def _zamir_de(govde, cumleler, kelimeler, sozluk, ekle):
                         if _YER_FIILI.match(fiil) or (kisi > 2 and re.search(r"[ıiuüae]r([ıiuü]z|s[ıiuü]n[ıiuü]z)$", fiil)):
                             break
                 aradakiler = kucukler[i + 1:j]
-                if any(_YER_FIILI.match(s) or _YER_SOZU.match(s) for s in aradakiler):
+                if any(_YER_SOZU.match(s) for s in aradakiler):
                     break
                 duzeltme = f"{k[:-2]} de"
                 if aradakiler and any(_ALGI_FIILI.match(s) for s in (fiil, aradakiler[-1])):
