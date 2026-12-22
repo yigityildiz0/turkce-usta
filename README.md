@@ -451,7 +451,7 @@ Beceri düz metinden ve çevrim dışı tek bir Python betiğinden oluşur; ağ 
 
 ## Benzer projeler
 
-[turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill) · [turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer) · [turkish-humanizer](https://github.com/deligoez/turkish-humanizer)
+[turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill) · [turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer) · turkish-humanizer (deligoez, artık yayında değil)
 
 ## Lisans
 
