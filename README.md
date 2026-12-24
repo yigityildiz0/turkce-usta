@@ -2,6 +2,10 @@
   <img src="docs/kapak.png" alt="Türkçe Usta kapağı: ç, ğ, ı, ö, ş ve ü harfleri" width="100%">
 </p>
 
+<p align="center">
+  <img src="assets/logo.svg" width="96" height="96" alt="Türkçe Usta logosu: dolma kalem ucu ve yumuşak g işareti">
+</p>
+
 <h1 align="center">Türkçe Usta</h1>
 
 <p align="center"><b>Yapay zekâya doğal, TDK'ye uygun Türkçe yazdıran ve metninizi düzelten bir beceri (skill).</b><br>
