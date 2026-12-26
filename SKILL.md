@@ -1,10 +1,10 @@
 ---
 name: turkce-usta
-description: "Türkçe yazının ustası: cümle türleri, bağlaç envanteri, TDK noktalama kuralları ve Türkçe yapay zekâ örüntüleriyle metni doğal, zengin ve kusursuz yazar ya da düzeltir. Uzun ya da başkasına gidecek her Türkçe metinde kullanıcı istemese de kendiliğinden kullan: e-posta, mesaj taslağı, dilekçe, makale, blog, web sitesi, ürün ve arayüz metni, sunum ya da video metni, seslendirme, sosyal medya gönderisi, duyuru, mektup, ön yazı. Kullanıcı 'Türkçeleştir', 'doğallaştır', 'düzelt', 'yapay durmasın', 'daha akıcı yap', 'imla kontrol' dediğinde ya da bir metni Türkçeye çevirttiğinde de kullan. /turkce-usta ile elle de çağrılır. Kısa sohbet yanıtı, kod ve kod yorumu için gerekmez."
+description: "Türkçe metni doğal, akıcı ve TDK'ye uygun yazar ya da düzeltir. E-posta, dilekçe, makale, sunum, seslendirme, çeviri gibi uzun veya başkasına gidecek her Türkçe metinde kullan (/turkce-usta)."
 license: MIT
 metadata:
   repository: "https://github.com/yigityildiz0/turkce-usta"
-  version: "5.1.1"
+  version: "5.1.2"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity, deepseek-harness, qwen-code, kimi-code"
 ---
 

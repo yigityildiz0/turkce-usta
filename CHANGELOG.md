@@ -1,5 +1,10 @@
 # Değişiklik günlüğü
 
+## 5.1.2 (2026-12-26)
+
+### Değişti
+- `SKILL.md` açıklama alanı Opus/Sonnet 5.6 bağlam verimliliği için tek satırda (191 karakter) sadeleştirildi.
+
 ## 5.1.1 (2026-12-22)
 
 ### Düzeltildi
