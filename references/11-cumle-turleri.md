@@ -1,27 +1,27 @@
 # Türkçe Cümle Türleri (Referans Dokümanı)
 
-Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/Türkçeleştirme" yeteneğinin cümle çeşitliliği bölümünü besleyecek referans. Üç dokümanın ilkidir (diğerleri: Türkçe Bağlaçlar, Türkçe Noktalama).
+Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/Türkçeleştirme" yeteneğinin cümle çeşitliliği bölümünü besleyecek referans.
 
 ## Özet ve öneriler
 
-1. Cümleler dört eksende sınıflanır: yüklemin türü, öğelerin dizilişi, anlam, yapı. Bu çerçeve bütün kaynaklarda aynı; alt tür adları ve sınırlar kaynaktan kaynağa değişiyor (aşağıda "Terim ayrılıkları"). Kanıt: iyi (ders notları + akademik makaleler).
-2. Cümle türlerini TDK Yazım Kılavuzu tanımlamaz; konu dilbilgisi kitaplarının (Ergin, Banguoğlu, Korkmaz) alanı. Bu belgedeki tanımlar ders notlarından ve makalelerden; tablolardaki örnekler özgündür (kaynaktan alınmadı), kaynak örnekleri yalnız paraphrase edildi.
+1. Cümleler dört eksende sınıflanır: yüklemin türü, ögelerin dizilişi, anlam, yapı. Bu çerçeve bütün kaynaklarda aynı; alt tür adları ve sınırlar kaynaktan kaynağa değişiyor (aşağıda "Terim ayrılıkları"). Kanıt: iyi (ders notları + akademik makaleler).
+2. Cümle türlerini TDK Yazım Kılavuzu tanımlamaz; konu dil bilgisi kitaplarının (Ergin, Banguoğlu, Korkmaz) alanı. Bu belgedeki tanımlar ders notlarından ve makalelerden; tablolardaki örnekler özgündür (kaynaktan alınmadı), kaynak örnekleri yalnız paraphrase edildi.
 3. "Yapay zekâ Türkçesi hep özne-nesne-yüklem ve hep ve/ama/çünkü" iddiası bu araştırmada bağımsız bir kaynakla doğrulanmadı; bir video anlatımında öne sürülen fikir olarak ele aldım. Aşağıdaki "Çeşitleme reçetesi" kısmı kaynaklı bilgi değil, yazarlık çıkarımıdır ve öyle işaretlidir.
 4. En sık karışan çiftler: devrik/eksiltili (devrikte yüklem vardır, sondadır değil; eksiltilide yüklem yoktur), sıralı/bağlı (virgül/noktalı virgül mü, bağlaç mı), fiilimsili cümle (basit değil, girişik birleşik).
-5. Skill için tek bir sınıflandırma kitabı seç ve belirt; ek fiil düşmesi konusunda kaynaklar çelişiyor (bkz. "Çelişen bulgular").
-6. Akademik/resmî metinde öncelik: kurallı, bağlı ve girişik cümle; devrik ve eksiltili cümle de uygundur; vurguyu taşıdığı yerde seçilir. Sohbet ve edebî metinde eksiltili/devrik doğaldır.
-7. Her cümle birden çok türe girer ("Ne güzel tesadüf!" hem ünlem hem olumlu hem kurallı hem basit). Skill'e "tür seç" yerine "dört eksende etiketle" öğret.
+5. Ek fiilin düşmesi konusunda kaynaklar çelişiyor (bkz. "Çelişen bulgular"). Bu rehberde ek fiilin düşmesi cümleyi eksiltili yapmaz.
+6. Akademik/resmî metinde öncelik: kurallı, bağlı ve girişik cümle; devrik seyrek ve yalnız vurguyu taşıdığı yerde, eksiltili yalnız başlık ve notta. Sohbet ve edebî metinde eksiltili/devrik doğaldır.
+7. Her cümle birden çok türe girer ("Ne güzel tesadüf!" hem ünlem hem olumlu hem kurallı hem basit).
 
 ## 0. Sınıflandırma haritası
 
 | Eksen | Türler |
 |---|---|
 | Yüklemin türü | fiil cümlesi, isim cümlesi |
-| Öğelerin dizilişi | kurallı (düz), devrik, eksiltili |
+| Ögelerin dizilişi | kurallı (düz), devrik, eksiltili |
 | Anlam | olumlu, olumsuz, soru, ünlem, emir, istek/dilek, şart, gereklilik |
 | Yapı | basit, birleşik (girişik, iç içe, şartlı, ki'li/ilgi), sıralı (bağımlı/bağımsız), bağlı (ki'li/diğer bağlaçlı), karma |
 
-Örnek çözümleme: "Dün gece, yolda yürürken, eski bir arkadaşıma rastladım." Fiil cümlesi, kurallı, olumlu, birleşik (girişik: zarf-fiil "yürürken").
+Örnek çözümleme: "Dün gece yolda yürürken eski bir arkadaşıma rastladım." Fiil cümlesi, kurallı, olumlu, birleşik (girişik: zarf-fiil "yürürken").
 
 ## 1. Yüklemine göre
 
@@ -30,15 +30,15 @@ Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/T
 | Fiil cümlesi | Yüklemi çekimli fiil olan cümle | Hasta dün akşam kontrole geldi. | Rapor perşembe günü teslim edilecek. | Olay, eylem, süreç anlatımı; haber, vaka sunumu, yönerge. Akıcı, hareketli anlatım. |
 | İsim cümlesi | Yüklemi isim veya isim soylu sözcük olan cümle (ek fiil: -dır, -idi, -imiş) | Sınav çok zordu. | Bu karar kesindir. | Durum, nitelik, tanım, hüküm bildirir. Akademik tanım ve resmî hüküm cümlelerinde doğal ("X, Y'dir"). Ritimde duraklama ve ağırlık sağlar. |
 
-Not: "Yüklemi isim olan cümle fiil cümlesi sanılıyor" ders notlarında sık uyarılan hata. Çözüm: önce yüklemi bul, yükleme göre türü belirle.
+Not: "Yüklemi isim olan cümle fiil cümlesi sanılıyor" ders notlarında sık uyarılan hata. Çözüm: Önce yüklemi bul, yükleme göre türü belirle.
 
-## 2. Öğelerinin dizilişine göre
+## 2. Ögelerinin dizilişine göre
 
 | Tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman kullanılır |
 |---|---|---|---|---|
 | Kurallı (düz) | Yüklem cümlenin sonunda | Doktor hastayı dikkatle muayene etti. | Öğrenciler ödevlerini sabaha kadar tamamladı. | Varsayılan; akademik, resmî, bilgilendirici metnin omurgası. |
-| Devrik | Yüklem cümle sonunda değil; yüklemden sonra öğe var | Başladı yağmur, tam da şemsiyemi unuttuğum gün. | Anlatamam sana, ne kadar yorgunum. | Vurgu (öne alınan öğe ağırlık kazanır), duygu, sohbet, şiir/edebî anlatım, atasözü kafiyesi. Resmî ve akademik metinde seyrek. |
-| Eksiltili | Yüklem yok; yargı bağlamdan çıkarılır | – Toplantı kaçta? – Üçte. | Önce bir çay, sonra konuşuruz. | Konuşma ve diyalog, hızlı tempo, başlık/not tutma, etkili kısa vurgu; "…" ile bırakılan yarım cümle. Akademik metinde uygun değil. |
+| Devrik | Yüklem cümle sonunda değil; yüklemden sonra öge var | Başladı yağmur, tam da şemsiyemi unuttuğum gün. | Anlatamam sana, ne kadar yorgunum. | Vurgu (öne alınan öge ağırlık kazanır), duygu, sohbet, şiir/edebî anlatım, atasözü kafiyesi. Resmî ve akademik metinde seyrek. |
+| Eksiltili | Yüklem yok; yargı bağlamdan çıkarılır | "Toplantı kaçta?" "Üçte." | Önce bir çay, sonra konuşuruz. | Konuşma ve diyalog, hızlı tempo, başlık/not tutma, etkili kısa vurgu; "…" ile bırakılan yarım cümle. Akademik metinde uygun değil. |
 
 Devrik cümlenin işlevleri (kaynaklarda belirtilenler): şiirde ve günlük konuşmada sık görülür; atasözlerinde kafiye için kurulabilir; ünlem ve emir cümleleri devrik olabilir ("Gel şuraya!" gibi); mensur metinde amaç anlatıma güç katmak ve dikkat çekmektir.
 
@@ -77,23 +77,23 @@ Banguoğlu ve Korkmaz'a göre birleşik cümle, esas yargıyı taşıyan temel c
 
 | Alt tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman |
 |---|---|---|---|---|
-| Girişik | Yan cümle fiilimsiyle (isim-fiil, sıfat-fiil, zarf-fiil) kurulur; temel cümlenin bir öğesi olur | Egzersizin ağrıyı azalttığını gördük. | Eve dönerken market alışverişi yaptım. | Akademik/resmî metinde sıkıştırılmış, bilgi yoğun anlatım; zaman, neden, koşul ilişkilerini tek cümleye sığdırma. Çok katlı kurulursa okuru yorar. |
+| Girişik | Yan cümle fiilimsiyle (isim-fiil, sıfat-fiil, zarf-fiil) kurulur; temel cümlenin bir ögesi olur | Egzersizin ağrıyı azalttığını gördük. | Eve dönerken market alışverişi yaptım. | Akademik/resmî metinde sıkıştırılmış, bilgi yoğun anlatım; zaman, neden, koşul ilişkilerini tek cümleye sığdırma. Çok katlı kurulursa okuru yorar. |
 | İç içe | Bir cümle (genellikle aktarılan söz) başka bir cümlenin içinde yer alır; asıl yargı sonda | Danışman, "Bu bölümü yeniden yazın." dedi. | Annem "Akşam yemeğe gel." diye tembihledi. | Alıntı, söz aktarma, diyalog; gazetecilik ve edebî anlatım. |
 | Şartlı | Şart cümlesi ana cümleyi zaman, şart, sebep, benzetme yönünden tamamlar | Ağrı geçmezse kontrole gelin. | Vaktim olsaydı seni de götürürdüm. | Koşul, öneri, gerçek dışı durum; klinik öneri, plan, sohbet. |
 | Ki'li / ilgi | "ki" ile ana yargıya bağlanan yan cümle (ana cümle genellikle başta) | Duydum ki sınav ertelenmiş. | Biliyorum ki işi zamanında bitirirsin. | Bildirme, vurgu, sohbet ve anlatı; "-diği için" yerine daha canlı. Akademik metinde "…ki" yerine girişik yapı tercih edilir. |
 
 ### 4.3 Sıralı cümle
 
-Anlamca ilgili bağımsız cümlelerin virgül veya noktalı virgülle art arda sıralanması (bağlaç kullanılmaz).
+Anlamca ilgili bağımsız cümlelerin virgülle art arda sıralanması (bağlaç kullanılmaz). Noktalı virgül yalnız cümlelerin içinde virgül varsa gelir ([07 §2](07-tdk-yazim-ve-noktalama.md)).
 
 | Alt tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman |
 |---|---|---|---|---|
-| Bağımlı sıralı | Cümleler ortak bir öğeyi (genelde özne) paylaşır | Kalktı, yüzünü yıkadı, çantasını aldı. | Dün akşama kadar çalıştım, çok yoruldum. | Ardışık eylemler; hızlı ve akıcı tempo, seri anlatım. |
-| Bağımsız sıralı | Hiçbir öğe ortak değil; anlam ilgisi var | Dışarıda kar yağıyor, içeride soba yanıyor. | Sözü bol, işi az. | Karşıtlık/paralellik, atasözü ritmi, vurgu; noktalı virgül gerektiğinde cümle gruplarını ayırır. |
+| Bağımlı sıralı | Cümleler ortak bir ögeyi (genelde özne) paylaşır | Kalktı, yüzünü yıkadı, çantasını aldı. | Dün akşama kadar çalıştım, çok yoruldum. | Ardışık eylemler; hızlı ve akıcı tempo, seri anlatım. |
+| Bağımsız sıralı | Hiçbir öge ortak değil; anlam ilgisi var | Dışarıda kar yağıyor, içeride soba yanıyor. | Sözü bol, işi az. | Karşıtlık/paralellik, atasözü ritmi, vurgu; noktalı virgül gerektiğinde cümle gruplarını ayırır. |
 
 ### 4.4 Bağlı cümle
 
-Bağlaçlarla bağlanan cümleler; bağlaçlar cümle öğesi sayılmaz.
+Bağlaçlarla bağlanan cümleler; bağlaçlar cümle ögesi sayılmaz.
 
 | Alt tür | Tanım | Örnek 1 | Örnek 2 | Ne zaman |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@ Aşağıdakiler ders notlarından türetilmiş yazarlık önerileridir; araştı
 | Hep "ve / ama / çünkü" | Bağlı cümle | Sıralı cümle (virgülle), şartlı cümle, ki'li cümle, farklı bağlaç ([03](03-baglaclar-ve-gecisler.md)) |
 | Hep aynı uzunluk | 15 sözcüklük cümleler | Uzun cümle + 3-5 sözcüklük basit cümle (ritim) |
 | Hep olumlu bildirme | Olumlu cümle | Soru/sözde soru, olumsuz sınırlama, emir (yönerge) |
-| Her cümle yüklemle biter | Kurallı cümle | Devrik cümle ve eksiltili cümle: vurgu, sohbet ve edebî anlatımda öne çıkar; her türde seçilebilir |
+| Her cümle yüklemle biter | Kurallı cümle | Önce boyu ve bağı değiştir. Devrik ve eksiltili cümle vurgu, sohbet ve edebî anlatım içindir; bilgilendirici metinde yüklem sonda kalır ([01 §2](01-cumle-ve-bilgi-yapisi.md)) |
 
 Yazı türüne göre öncelik (çıkarım):
 
@@ -125,7 +125,7 @@ Yazı türüne göre öncelik (çıkarım):
 | Resmî yazışma | Kurallı, emir/rica kalıbı, gereklilik (-mAlI), isim cümlesi | Devrik, ünlem, eksiltili |
 | Sohbet / mesaj | Basit, eksiltili, devrik, ünlem, soru | Uzun girişik zincirleri |
 | Edebî / anlatı | Devrik, eksiltili, sıralı, ki'li, ünlem, iç içe | Aşırı terim yoğunluğu |
-| Sunum / video metni | Kısa basit, soru, sıralı, emir, eksiltili | Sekiz-on öğeli girişik cümleler |
+| Sunum / video metni | Kısa basit, soru, sıralı, emir, eksiltili | Sekiz-on ögeli girişik cümleler |
 
 ## 6. Sık karışan noktalar (hata ayıklama)
 
@@ -140,11 +140,11 @@ Yazı türüne göre öncelik (çıkarım):
 
 ## 7. Çelişen bulgular ve belirsizlikler
 
-- Ek fiil düşmesi: Bir ders notu isim cümlesinde ek fiilin (-dır) açıkça bulunmamasını eksiltili cümle sayar; başka bir ders notu yalnız ek fiilin düşmesinin cümleyi eksiltili yapmadığını söyler. Skill'e hangi yaklaşımın seçildiğini yaz.
+- Ek fiil düşmesi: Bir ders notu isim cümlesinde ek fiilin (-dır) açıkça bulunmamasını eksiltili cümle sayar; başka bir ders notu yalnız ek fiilin düşmesinin cümleyi eksiltili yapmadığını söyler. Bu rehber ikincisini izler.
 - Girişik cümle: Banguoğlu girişik cümleyi karmaşık birleşik cümle başlığı altında ad-fiil, sıfat-fiil, zarf-fiil cümlesi diye üçe ayırır; Hatiboğlu girişik ve iç içe cümleleri ayırmayıp "yantümce" adı altında toplar; bazı araştırmacılar fiilimsinin yargı taşımadığını, bu yüzden birleşik yapı oluşturmadığını savunur (ikincil kaynak, arama özeti). Okul programında fiilimsili cümle girişik birleşik kabul edilir.
 - "Ki'li" ve "ilgi cümlesi": turkedebiyati.org "ilgi cümlesi" adıyla birleşik cümlenin altına alır ve ayrıca "ki'li bağlı cümle"yi bağlı cümlenin altına koyar; Ergin'de ki'li birleşik cümle ayrı bir başlıktır. Terim ve kapsam kaynaktan kaynağa değişir; belge, iki kullanımı da gösterir.
 - "Şartlı" ve "koşullu" aynı anlamda kullanılır.
-- Bu belgedeki örneklerin hepsi özgün; terimlerle örtüşmesi tek tek bir dilbilgisi kitabıyla karşılaştırılmadı. Kritik kullanımda (sınav, ders kitabı) Ergin "Türk Dil Bilgisi" veya Korkmaz "Türkiye Türkçesi Grameri" ile doğrulanmalı. Bu iki kitabın tam metnine erişemedim.
+- Bu belgedeki örneklerin hepsi özgün; terimlerle örtüşmesi tek tek bir dil bilgisi kitabıyla karşılaştırılmadı. Kritik kullanımda (sınav, ders kitabı) Ergin "Türk Dil Bilgisi" veya Korkmaz "Türkiye Türkçesi Grameri" ile doğrulanmalı. Bu iki kitabın tam metnine erişemedim.
 
 ## 8. Kaynaklar (erişim 2026-12-13; etiket + kanıt notu)
 

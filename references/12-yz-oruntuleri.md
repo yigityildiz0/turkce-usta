@@ -21,7 +21,7 @@ Türkçe metnin en belirgin YZ izi buradadır. Karşı hamlenin malzemesi [11-cu
 
 | No | Örüntü | Nasıl görünür | Karşı hamle | Kanıt |
 |---|---|---|---|---|
-| Y1 | Tek kalıp cümle | Her cümle özne-nesne-yüklem sırasında, hepsi kurallı, hepsi olumlu bildirme | Bilgi sırasına göre kur: vurgulu öge yüklemin önüne; yerinde devrik, eksiltili, soru, sıralı, bağlı, girişik cümle | [gözlem] Kocagül 2026 metinlerin yapısal tekdüzeliğini YZ tabanı sayar [bağımsız] |
+| Y1 | Tek kalıp cümle | Her cümle özne-nesne-yüklem sırasında, hepsi kurallı, hepsi olumlu bildirme | Bilgi sırasına göre kur: vurgulu öge yüklemin önüne; sıralı, bağlı, girişik, soru cümlesi; devrik en son çare (YZ metinlerinin %54'ünde, insanın %4,5'inde: [01 §2](01-cumle-ve-bilgi-yapisi.md)) | [gözlem] Kocagül 2026 metinlerin yapısal tekdüzeliğini YZ tabanı sayar [bağımsız] |
 | Y2 | Bağlaç üçlüsüne çökme | Bütün ilişkiler *ve, ama, çünkü* ile kurulur | İlişkinin türünü adlandıran bağlayıcıyı seç (oysa, hâlbuki, ne var ki, madem, demek ki, şu hâlde, üstelik, hatta, kısacası...) ya da bağı ekle kur (*-ınca, -dığı için, -sa, -ken*) | [gözlem] |
 | Y3 | Tek tip cümle boyu | Bütün cümleler 12-18 kelime arası | Boyu bilginin işine göre değiştir: uzun akan cümlenin ardından kısa ve net bir cümle | Stilometri: entropi ve çeşitlilik YZ'yi ayırır [bağımsız, Türkçe değil] |
 | Y4 | Cümle başı geçiş yığını | Paragraflar *Ayrıca, Ancak, Öte yandan, Bununla birlikte* ile açılır | Bağ kendiliğinden belliyse sil; gerekiyorsa cümle içine al ya da ekle kur (*Yol kapalı olduğu için gelemedim.*). *Çünkü*yü cümle sonuna atmak doğallık katmaz, metin öyle konuşan birinin ağzındaysa kalır | Kocagül 2026 [bağımsız] |
@@ -54,7 +54,7 @@ Türkçe metnin en belirgin YZ izi buradadır. Karşı hamlenin malzemesi [11-cu
 |---|---|---|---|
 | B1 | Uzun tire (—) ara söz olarak | Virgül, ayraç ya da ayrı cümle. TDK'de uzun çizgi yalnız konuşma çizgisidir ([07 §2](07-tdk-yazim-ve-noktalama.md#2-noktalama)) | Pangram 10 kat [ticari]; Vikipedi artık "tarihsel" iz sayıyor [topluluk] |
 | B2 | Markdown aşırılığı | Düz yazıda kalın, madde ve başlık yığma; e-posta ve mektup düz paragraftır | Pangram [ticari]; Vikipedi [topluluk] |
-| B3 | İngilizce başlık büyük harfi | Türkçe başlıkta yalnız ilk kelime ve özel adlar büyük (*Yeni ürünün tanıtım planı*) | [topluluk] |
+| B3 | İngilizce başlık büyük harfi | Şablon aksini istemiyorsa Türkçe başlıkta yalnız ilk kelime ve özel adlar büyük (*Yeni ürünün tanıtım planı*) | [topluluk] |
 | B4 | Oxford virgülü | *A, B ve C*: *ve*den önce virgül yok | TDK [bağımsız] |
 | B5 | Noktalı virgülle bağlama | İçinde virgül olmayan iki cümle arasına nokta, virgül ya da ek (*Plan sağlamdı ama uygulama zayıftı.*). Virgüllü grupları ayıran noktalı virgül kalır | İnsan metinlerinin %15'inde, YZ metinlerinin %77'sinde; Kocagül 2026 [bağımsız] |
 

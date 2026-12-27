@@ -173,7 +173,7 @@ Başka bir çalışmada, ana dili Türkçe olan 19-24 yaşındaki 84 öğrencide
 |---|---|
 | “Yüz kelime, aşağı yukarı bir dakika eder.” | Prova hızı dakikada 120 kelimeyse 100 kelime 50 saniye sürer. |
 | “45 saniyenin hepsine söz sığdırabiliriz.” | Görüntü tek başına 5 saniye kalacaksa sese 40 saniye ayrılır. Dakikada 120 kelimeyle yaklaşık 80 kelime eder. |
-| “`1.250,75 TL` iki kelime.” | “Bin iki yüz elli lira yetmiş beş kuruş” dokuz kelime. Süreyi söylenen biçimden ölç. |
+| “`1.250,75 TL` iki kelime.” | “Bin iki yüz elli lira yetmiş beş kuruş” sekiz kelime. Süreyi söylenen biçimden ölç. |
 
 ## 9. Örnek metinler
 
@@ -225,6 +225,6 @@ Kapanma nedeni, gün, iki ayrı saat ve aynı gün teslim almanın koşulu korun
 
 **Usta sürüm**
 
-> Gökkuşağının alt kısmı nerede, hiç düşündün mü? Yerinde duruyor. Gökkuşağı tam bir daire, yer alt kısmını örttüğü için sana yalnız yukarıdaki yay kalıyor. Uçaktan bakan biri dairenin tamamını görebiliyor. Yerden yakalamak istiyorsan güneşi arkana, yağmuru karşına al.
+> Gökkuşağı aslında tam bir daire. Yer alt kısmını örttüğü için sana yalnız yukarıdaki yay kalıyor. Uçaktan bakan biri dairenin tamamını görebiliyor. Yerden yakalamak istiyorsan güneşi arkana, yağmuru karşına al.
 
-**Ne değişti:** Selam kalıbının yerini dinleyicinin gerçekten merak edebileceği bir soru aldı. *Ancak* ve *Ayrıca* açılışları, *-mektedir* yığını, *İşin ilginç yanı şu* duyurusu gitti. Ara soruyu metin kendi sorup hemen kendi yanıtlıyordu, yerine bilginin kendisi geldi. Hitap baştan sona *sen*. Öneriye *istiyorsan* koşuluyla geçildi. Son cümle son bilgi, *bir dahaki sefere* kapanışına gerek kalmadı. Dört bilginin hepsi yerinde, *görebiliyor* sözündeki ihtimal korundu ve yeni olgu eklenmedi. Türün öteki notları için [15 §4](15-tur-notlari.md#4-seslendirme).
+**Ne değişti:** Selam kalıbı gitti, metin en şaşırtıcı bilgisiyle açılıyor. *Ancak* ve *Ayrıca* açılışları, *-mektedir* yığını, *İşin ilginç yanı şu* duyurusu gitti. Ara soruyu metin kendi sorup hemen kendi yanıtlıyordu, yerine bilginin kendisi geldi. Hitap baştan sona *sen*. Öneriye *istiyorsan* koşuluyla geçildi. Son cümle son bilgi, *bir dahaki sefere* kapanışına gerek kalmadı. Dört bilginin hepsi yerinde, *görebiliyor* sözündeki ihtimal korundu ve yeni olgu eklenmedi. Türün öteki notları için [15 §4](15-tur-notlari.md#4-seslendirme).

@@ -81,7 +81,7 @@ Kullanıcının biçim ve kapsam talimatını uygula. *Yalnız imla* istendiyse 
 - “Kayıt açıldı. Bununla birlikte, form da yayımlandı.” → “Kayıt açıldı. Form da yayımlandı.” Burada ikinci bilgi birincisine ekleniyor.
 - “İlk ölçüm geçersiz sayıldı. Bu nedenle ölçüm tekrarlandı.” → “İlk ölçüm geçersiz sayıldığı için tekrarlandı.” Gerekçe görünür kalır.
 - “Ekip dosyaları incelemektedir. Şu anda iki kaydı karşılaştırmaktadır.” → “Ekip dosyaları inceliyor. Şu anda iki kaydı karşılaştırıyor.” Devam eden iki eylem korunur.
-- “Dosyayı kaydetme işlemini gerçekleştirmek için tıklayınız.” → “Dosyayı kaydet.” Düğmenin metni eylemi adlandırır.
+- “Dosyayı kaydetme işlemini gerçekleştirmek için tıklayınız.” → “Dosyayı kaydet” Düğmenin metni eylemi adlandırır.
 
 ## 4. Sohbet ve destek dili
 
@@ -223,7 +223,7 @@ Kaynağın iddiası şüpheliyse önce düzeltme ile doğrulama işini ayır. Ya
 - “Oran 7:15, başlangıç saati 14.30.” → İki gösterimi kendi işlevine göre oku. Bir oran eşleşmesini saat hatası sayma.
 - “TDK’ya yazdım.” → “TDK’ye yazdım.” Kısaltmanın son harfinin okunuşuna bak. [TDK, Kısaltmalar](https://yazim.tdk.gov.tr/content/11-kisaltmalar.html)
 
-Denetim modunda alıntıyı ve gerekçeyi göster. **K** kesin hatayı, **Ç** çeviri ya da kalıp belirtisini, **Ü** üslup ve ritim önerisini gösterir. Olgu, alıntı, sayı ve hukuki anlamı etkileyen bulgular önce gelir. Salt üslup tercihi hata puanı almasın. Aynı kısa örnekleri farklı modellerde sınarken olgu sadakatini, doğallığı ve göreve uyumu insan okumasıyla değerlendir. Seslendirme örneğini ayrıca dinle.
+Denetim modunda alıntıyı ve gerekçeyi göster. **K** kesin hatayı, **Y** olası yazım hatasını, **Ç** çeviri ya da kalıp belirtisini, **Ü** üslup ve ritim önerisini gösterir. Olgu, alıntı, sayı ve hukuki anlamı etkileyen bulgular önce gelir. Salt üslup tercihi hata puanı almasın. Aynı kısa örnekleri farklı modellerde sınarken olgu sadakatini, doğallığı ve göreve uyumu insan okumasıyla değerlendir. Seslendirme örneğini ayrıca dinle.
 
 ## 10. On saniyelik son kontrol
 

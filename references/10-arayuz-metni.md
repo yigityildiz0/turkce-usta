@@ -17,7 +17,7 @@ Düğme, hata iletisi, boş durum, bildirim, onay penceresi ya da ayar açıklam
 | Onay penceresi | Ne olacağı soruda, düğmede aynı fiil ve nesnesi | *Emin misiniz? Evet / Hayır* → *3 dosya silinsin mi? Dosyaları sil / Vazgeç* |
 | Onay açıklaması | Başlıkta olmayan tek bilgi, en düz sözle | *3 dosya silinsin mi? 3 dosyanız silinecek ve sildiğiniz dosyalar eski yerine dönmeyecek.* → *3 dosya silinsin mi? Bu işlemi geri alamazsınız.* |
 | Hata | Başlıkta ne olduğu, altında kısa cümlelerle neden ve ne yapılabileceği. Suçlama yok | *Geçersiz giriş gerçekleştirildi.* → *Parola yanlış. Yeniden deneyin.* · *Form kaydedilemedi.* → ***Form kaydedilemedi.** Bitiş tarihi boş. Tarihi girip yeniden deneyin.* |
-| Nedeni bilinmeyen hata | Bilinmediğini gizleme | *Beklenmeyen bir hata meydana gelmiştir.* → *Dosya yüklenemedi. Birazdan yeniden deneyin.* |
+| Nedeni bilinmeyen hata | Bilinmediğini gizleme | *Beklenmeyen bir hata meydana gelmiştir.* → *Dosya yüklenemedi, nedenini bulamadık. Birazdan yeniden deneyin.* |
 | Boş durum | Kısa başlık, ilk adıma çağıran bir cümle, tek düğme | *Görüntülenecek veri bulunmamaktadır.* → ***Henüz notunuz yok.** İlk notunuzu ekleyin, burada görünsün. [Not ekle]* |
 | İlerleme ve durum | Kısa edilgen doğaldır | *Yükleme işlemi gerçekleştiriliyor* → *Yükleniyor* |
 | Başarı | Sonuç, kutlama değil. Kısa bildirim noktasız olabilir | *Harika! İşleminiz başarıyla tamamlandı!* → *Kaydedildi* |

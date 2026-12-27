@@ -17,7 +17,7 @@ Metin cümle düzeyinde temiz olduğu hâlde hâlâ yapay, dolambaçlı ya da ok
 
 - “Son dönemdeki performans verileri incelendiğinde hat kapasitesinde bir gevşeme olduğu görülmüştür.” → “Hat kapasitesi bu çeyrekte yüzde 18 düştü, dördüncü çeyrek risk altında. İki kişi daha almamızı öneriyorum, onayınızı cuma gününe kadar bekliyorum.” Hüküm, gerekçe ve talep sırayla geldi. Rakamlar kaynakta varsa kullanılır; yoksa `[somut veri: ...]` bırakılır.
 
-**[Varsayılan]** Beklenen eylemi açıkça yaz ve gün ver: “Cuma gününe kadar onay verir misiniz?” Örtük talep kimsenin işi olmaz. Seçenek sunarken önce *önerini* söyle, ardından alternatifleri tek satırlık artı eksi ile ver. Sorunu bildiren her cümlenin yanında bir çıkış yolu olsun.
+**[Varsayılan]** Beklenen eylemi açıkça yaz ve gün ver: “Cuma gününe kadar onay verir misiniz?” Örtük talep kimsenin işi olmaz. Seçenek sunarken önce *önerini* söyle, ardından alternatifleri tek satırlık artı eksi ile ver. Sorunu bildirirken kaynakta çıkış yolu varsa yanına yaz; yoksa uydurma.
 
 **[Varsayılan]** Sıfat yerine sayı, birim ve bağlam kullan: “beklentinin epey altında” yerine “hedefin yüzde 12 altında, 84 bin lira eksik”. Kaynakta sayı yoksa uydurma; ya yer tutucu bırak ya da sıfatı olduğu gibi koru.
 
@@ -30,7 +30,7 @@ Metin cümle düzeyinde temiz olduğu hâlde hâlâ yapay, dolambaçlı ya da ok
 1. **Önce gerçek okuru seç.** Hedef, ideal okur ve bu okurun bildiği şey belli olsun; yalnız onun için yeni, ilginç ya da acil olanı tut.
 2. **Başlık somut bir olgu söylesin.** Yaklaşık on kelimeyi geçmesin: “Güncelleme var” yerine “Ofis 14 Mart'ta Ana Cadde'ye taşınıyor”. Tık yemi yok.
 3. **İlk cümle başlığı tekrar etmesin.** Başlıkta olmayan, akılda kalmasını istediğin tek olguyu versin.
-4. **Neden önemli, okur için.** İkinci paragraf bu olgunun *okura* etkisini bir iki cümleyle söylesin (yöneticiye gelir etkisi, meslektaşa iş yükü etkisi); yazarın emeğini değil.
+4. **Neden önemli, okur için.** Kaynakta varsa ikinci paragraf bu olgunun *okura* etkisini bir iki cümleyle söylesin (yöneticiye gelir etkisi, meslektaşa iş yükü etkisi); yazarın emeğini değil.
 5. **Etiketler yerinde kalsın.** *Büyük resim*, *Ama*, *Sonuç* gibi kısa etiketleri içerik gerçekten o işi yapıyorsa kullan; altı boş ya da ince bir etiket gürültüdür.
 6. **Uzun kaynak varsa en sona bağlantı ya da yönlendirme koy.** Yoksa uydurma.
 7. **Kısa tut ama okurun harekete geçmesi için gereken bağlamı kesme.** Yaklaşık yüz elli ile iki yüz kelime bir gövde için makul bir üst sınırdır; bu bir ölçü değil sezgidir.

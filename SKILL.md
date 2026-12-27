@@ -1,16 +1,16 @@
 ---
 name: turkce-usta
-description: "Türkçe metni doğal, akıcı ve TDK'ye uygun yazar ya da düzeltir. E-posta, dilekçe, makale, sunum, seslendirme, çeviri gibi uzun veya başkasına gidecek her Türkçe metinde kullan (/turkce-usta)."
+description: "Türkçe metni doğal, akıcı ve TDK'ye uygun yazar ya da düzeltir. E-posta, dilekçe, makale, sunum, seslendirme, çeviri gibi uzun veya başkasına gidecek her Türkçe metinde; ayrıca 'Türkçeleştir', 'doğallaştır', 'yapay durmasın', 'imla' isteklerinde kullan (/turkce-usta)."
 license: MIT
 metadata:
   repository: "https://github.com/yigityildiz0/turkce-usta"
-  version: "5.1.2"
+  version: "5.2.0"
   compatibility: "claude-code, claude-ai, codex, chatgpt, gemini, gemini-cli, antigravity, deepseek-harness, qwen-code, kimi-code"
 ---
 
 # Türkçe Usta
 
-Model Türkçeyi bilir ama dar bir kısmını kullanır. Yapay zekâ Türkçesinin asıl izi kelime değil tekdüzeliktir: Bütün cümleler özne-nesne-yüklem sırasında kurulur, bütün ilişkiler *ve, ama, çünkü* üçlüsüyle bağlanır, cümleler hep aynı boydadır. İngilizce "humanizer" araçları bunu göremez, çünkü *delve* gibi kelimeleri arar.
+Model Türkçeyi bilir ama dar bir kısmını kullanır. Yapay zekâ Türkçesinde en çok göze çarpan iz kelime değil tekdüzeliktir: Cümleler aynı kalıpta kurulur, bütün ilişkiler *ve, ama, çünkü* üçlüsüyle bağlanır, cümleler hep aynı boydadır. İngilizce "humanizer" araçları bunu göremez, çünkü *delve* gibi kelimeleri arar.
 
 Bu skill bir yasak listesi değil, bir envanterdir. Türkçenin bütün cümle türlerini, bütün bağlayıcılarını, eklerini ve noktalamasını önüne serer; hangisini seçeceğine anlam, okur ve kulak karar verir. *Lakin*, *zira*, *hâlbuki*, *gelgelelim* dâhil her kelime serbesttir. Ölçüt tek: Seçilen biçim o cümlede en iyi işi görüyor mu?
 
@@ -21,7 +21,7 @@ Her uzun metinde bu dört adımı uygula. Düzeltme isteğinde 1. adım kaynak m
 1. **Taslak.** Önce okuru, mecrayı (göz mü kulak mı), sicili ve hitabı (sen/siz) belirle. Türün dosyası varsa yazmadan aç: e-posta, mesaj, dilekçe [14](references/14-eposta-hitap-ve-kapanis.md) · arayüz metni [10](references/10-arayuz-metni.md) · çeviri [16](references/16-ceviri.md) · blog, ürün tanıtımı, akademik metin, seslendirme [15](references/15-tur-notlari.md). Ne söyleyeceğini Türkçe sırala: bilinen bilgi başta, yeni ve vurgulu bilgi yüklemin hemen önünde. Konuya doğrudan gir, bilgileri alt alta dizme, birbirine bağla.
 2. **Örüntü taraması.** Taslağı [12-yz-oruntuleri.md](references/12-yz-oruntuleri.md) kataloğuna karşı oku. Betik çalıştırabiliyorsan önce `python scripts/denetle.py <dosya> [--sicil <ad>]` ile deterministik ön tarama yap (siciller: sohbet, blog, teknik, kurumsal, resmi, akademik, edebi, ux, seslendirme, sosyal). Bulgu ipucudur, hüküm değildir. **K** kesin yazım hatasıdır; **Y** kök sözlüğünün çözümleyemediği olası hatadır: Her Y'yi cümlesindeki anlama bakarak sen karara bağla (ad, terim ya da yabancı sözcük olabilir), öneriyi körlemesine uygulama ve bu eleme için metni uzatma. Betiğin listelemediği sözcükler ile anlam hataları sana kalır; bulgu olmaması metnin temiz olduğunu göstermez.
 3. **Çeşitlendirme.** Bulunan tekdüzeliği envanterle kır:
-   - Cümle kuruluşu: kurallı ve devrik, eksiltili, soru, ünlem, sıralı, bağlı, girişik cümle ([11-cumle-turleri.md](references/11-cumle-turleri.md)).
+   - Cümle kuruluşu: sıralı, bağlı, girişik, soru, eksiltili; devrik yalnız vurgu ya da ses gerektirdiğinde, çünkü yığılınca kendisi yapay zekâ izi olur ([11-cumle-turleri.md](references/11-cumle-turleri.md)).
    - Bağ: ilişkinin türünü tam adlandıran bağlayıcı. Karşıtlıkta *ama* da *oysa* da *ne var ki* de *hâlbuki* de vardır; her birinin nüansı başkadır ([03-baglaclar-ve-gecisler.md](references/03-baglaclar-ve-gecisler.md)).
    - Ek gücü: bağlacın yerini çoğu zaman bir ek tutar (*-ınca, -dığı için, -sa, -ken, -ıp, -madan*), kip ve görünüş anlamı inceltir ([02](references/02-ekler-kipler-ve-ses-olaylari.md)).
    - Ritim: uzun akan bir cümlenin ardından kısa ve net bir cümle ([05](references/05-anlatim-duygu-ve-ritim.md)).
@@ -44,7 +44,7 @@ Kullanıcı kendi cümle boyunu, hitabını ya da üslup kurallarını verirse o
 
 - Yüklem varsayılan olarak sondadır; devrik cümle vurgu ya da ses için bilinçli seçilir.
 - Kısa ve net cümle ağırlıklıdır, ama boylar karışıktır. Edilgen ve *-mektedir* yığılmaz.
-- Çeviri kokan kalıp, boş giriş ve özet kapanış yoktur. Asıl istek başa gelir.
+- Çeviri kokan kalıp, boş giriş ve özet kapanış yoktur. Asıl istek başa gelir (dilekçede sona: [14 §3](references/14-eposta-hitap-ve-kapanis.md#3-dilekçe)).
 - Akademik metin, sunum, klinik metin ve resmî yazışmada emoji kullanılmaz; akademik ve resmîde edilgen çatı ve *-dır* sicilin gereği olarak ölçülü kalır.
 
 ## Modlar
@@ -53,7 +53,7 @@ Kullanıcı kendi cümle boyunu, hitabını ya da üslup kurallarını verirse o
 |---|---|---|
 | **yaz** | Yeni metin | Yalnız metin; ön söz ve kapanış yorumu yok |
 | **düzelt** (varsayılan, "Türkçeleştir") | Var olan ya da çevrilmiş metin | Temiz metin; istenmedikçe açıklama yok |
-| **denetle** | "Nerede bozuk?" | Alıntılı bulgu listesi: **K** kesin hata, **Ç** çeviri ya da YZ izi, **Ü** üslup önerisi |
+| **denetle** | "Nerede bozuk?" | Alıntılı bulgu listesi: **K** kesin hata, **Y** olası yazım hatası (kararı sen verirsin), **Ç** çeviri ya da YZ izi, **Ü** üslup önerisi |
 | **imla** | Yazım ve noktalama sorusu | Düzeltilmiş metin + `Yanlış → Doğru → Kural` tablosu |
 
 ## Başvuru dosyaları

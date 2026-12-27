@@ -12,7 +12,7 @@ Okura ve mecraya uygun bir ses seçerken, resmî belge hazırlarken veya aynı m
 
 ## 1. Sicil profilleri
 
-**[Varsayılan]** Model, saygılı görünmek için her metni bürokratikleştirebilir ya da sadeleştirme adına her metni sohbet tonuna indirebilir. Yazmadan önce okuru, ilişkiyi ve metnin o anda yapacağı işi belirle. Hitap bir kez seçildiğinde düğmelerde, hata iletilerinde ve kapanışta da tutarlı kalsın. Diyalogda veya alıntıda konuşanın hitabı korunur.
+**[Varsayılan]** Model, saygılı görünmek için her metni bürokratikleştirebilir ya da sadeleştirme adına her metni sohbet tonuna indirebilir. Yazmadan önce okuru, ilişkiyi ve metnin o anda yapacağı işi belirle. Hitap bir kez seçildiğinde hata iletilerinde, açıklamalarda ve kapanışta da tutarlı kalsın. Diyalogda veya alıntıda konuşanın hitabı korunur.
 
 | Sicil | Hitap | Cümle boyu | Bağlaç bandı | `-dır` ve `-mektedir` | Bu sicilde metni bozan (gözlem) |
 | --- | --- | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ Burada salı ve perşembe rakamla verilmiş bir tarihe bağlanmadığı için k�
 
 ### 9. Aşırı zenginleştirilmiş iş mesajı
 
-Sorun *lakin* ya da *zira* kelimesinin kendisi değil: aynı gerekçe iki kez söyleniyor ve rica, mesajın siciline uymayan yapmacık bir kalıba bürünüyor. Bağlaçların anlamı için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md).
+Sorun *lakin* ya da *zira* kelimesinin kendisi değil: Aynı gerekçe iki kez söyleniyor ve rica, mesajın siciline uymayan yapmacık bir kalıba bürünüyor. Bağlaçların anlamı için [03-baglaclar-ve-gecisler.md](03-baglaclar-ve-gecisler.md).
 
 | Bant ve bağlam | Önce | Sonra |
 | --- | --- | --- |

@@ -53,7 +53,7 @@ Model, İngilizce virgülleri Türkçeye taşıyabilir veya nefes alınan her ye
 
 - `Notları; masaya bıraktım.` → `Notları masaya bıraktım.`
 - `Sepette elma, armut, kiraz, tezgahta domates, biber, patlıcan vardı.` → `Sepette elma, armut, kiraz; tezgâhta domates, biber, patlıcan vardı.`
-- `Oda; dar, karanlık, soğuktu.` → `Oda dar, karanlık, soğuktu.` İki biçim de geçerli. Virgüllerin görevi açıksa sade dizim yeterli.
+- [Varsayılan] `Oda dar, karanlık, soğuktu.` ya da `Oda; dar, karanlık, soğuktu.` İki biçim de geçerli. Virgüllerin görevi açıksa sade dizim yeterli.
 - `Plan sağlamdı; uygulama zayıftı.` → `Plan sağlamdı, uygulama zayıftı.` İki yanda da virgül yok, noktalı virgülün ayıracağı bir şey de yok.
 
 **[Varsayılan]** Kuşkudaysan nokta koy. Noktalı virgül, Türkçe tartışma metinlerinde insanların %15’inde, yapay zekâ çıktılarının %77’sinde görülmüş. [Kocagül 2026](https://doi.org/10.47777/cankujhss.1957142)

@@ -40,6 +40,8 @@ flowchart LR
 
 Sayılar, adlar, tarihler ve iddianın gücü yerinde kalır. Kaynakta olmayan bilgi, öneri ve kullanım yeri eklenmez.
 
+**Kime göre?** Yapay zekâya e-posta, dilekçe, makale, ürün metni ya da çeviri yazdırıp sonucu elle düzeltmekten yorulanlara. Kısa sohbet yanıtına ve koda karışmaz. Metni yapay zekâ denetleyicilerinden geçirmeyi de vadetmez; amacı okunur Türkçedir.
+
 | Durumunuz | Gidilecek yer |
 |---|---|
 | 🤖 Yapay zekâm kursun | [Yapay zekâya kurdurun](#yapay-zekaya-kurdur) |
@@ -189,7 +191,7 @@ Codex için hedef klasör `"$HOME\.agents\skills"`, Antigravity için `"$HOME\.g
 |---|---|---|
 | `yaz` | Yeni metin | Yalnız metin |
 | `düzelt` (varsayılan) | Var olan ya da çevrilmiş metin | Temiz metin |
-| `denetle` | "Nerede bozuk?" | Alıntılı bulgular: **K** kesin hata, **Ç** çeviri ya da YZ izi, **Ü** üslup |
+| `denetle` | "Nerede bozuk?" | Alıntılı bulgular: **K** kesin hata, **Y** olası yazım hatası, **Ç** çeviri ya da YZ izi, **Ü** üslup |
 | `imla` | Yalnız yazım ve noktalama | Düzeltilmiş metin ve `Yanlış → Doğru → Kural` tablosu |
 
 ```text
@@ -345,11 +347,23 @@ Tek koşuluk bir ön deneydir, 5.0 için yinelenmedi. Beceri açıkken olgu sada
 
 Bir metin yapay duruyorsa ajana söyleyin. Örüntüyü önce [12 numaralı dosyanın](references/12-yz-oruntuleri.md#5-bu-dosya-nasıl-güncellenir) "Yeni gözlemler" bölümüne yazar, ikinci metinde de görürse tabloya taşır, yakalanabiliyorsa betiğe ekler.
 
-## 5.1'de ne değişti?
+## 5.2'de ne değişti?
+
+- **Çelişen kurallar tek karara bağlandı:** *ama* ve *fakat* önünde virgül, sıralı cümlede noktalı virgül, düğmede hitap, isteğin metindeki yeri.
+- **Devrik cümle artık çeşitlendirmenin ilk çaresi değil.** Yalnız vurgu ya da ses gerektirdiğinde seçilir.
+- **Olgu kilidiyle çelişen iki kural yumuşatıldı:** çıkış yolu ve okura etki, yalnız kaynakta varsa yazılır.
+- **Yazım ve örnek düzeltmeleri** yapıldı; "Türkçeleştir", "doğallaştır" ve "imla" istekleri beceriyi yine çağırıyor.
+
+5.2 için kör deneme yapılmadı; [deney](#deney) sonuçları 5.0'a aittir.
+
+<details>
+<summary><b>5.1 ve 5.0 değişiklikleri</b></summary>
+
+### 5.1
 
 Yazım denetimi elle yazılmış sözcük listesinin yanına kök sözlüğü ve ek çözümleme aldı; `Y` (olası hata) düzeyi, öneriler, `--duzelt` ve `--sozluk` eklendi. Ayrıntı: [CHANGELOG.md](CHANGELOG.md).
 
-## 5.0'da ne değişti?
+### 5.0
 
 - **Olgu kilidi sıkılaştı.** Verilmemiş kullanım yeri, öneri, uyarı ve yarar da ek olgu sayılıyor.
 - **Üç yeni rehber geldi:** arayüz metni, çeviri ve dört tür için (blog, ürün, akademik, seslendirme) kuru ile akan örnekler.
@@ -358,7 +372,9 @@ Yazım denetimi elle yazılmış sözcük listesinin yanına kök sözlüğü ve
 - **Noktalama dosyası** yazım dosyasıyla birleşti.
 - **`denetle.py`** metnin iskeletini de tarıyor: söylem açılışı, noktalı virgül, *-arak* yoğunluğu, kalıp fiil, eşit paragraf, haberi duyuran cümle, art arda soru-cevap.
 
-Önceki sürümler: [CHANGELOG.md](CHANGELOG.md).
+</details>
+
+Bütün sürümler: [CHANGELOG.md](CHANGELOG.md).
 
 ## Sık sorulanlar
 
@@ -418,7 +434,7 @@ Kullanıcının sınırı üslup kurallarından önce gelir; sınırı istekte a
 
 ## Güncelleme
 
-Yapay zekâ asistanına **“güncelle”** demek yeterli: indirilen klasördeki [GUNCELLEME.md](GUNCELLEME.md) ona depoyu, kurulu sürümü ve güvenli adımları söyler.
+Yapay zekâ asistanına **"güncelle"** demek yeterli: indirilen klasördeki [GUNCELLEME.md](GUNCELLEME.md) ona depoyu, kurulu sürümü ve güvenli adımları söyler.
 
 ## Kaldırma
 

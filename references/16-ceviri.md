@@ -20,11 +20,11 @@ Paragrafı oku, ne dediğini anla, sonra aynı şeyi Türkçe konuşan birine an
 | Uzun tire, noktalı virgül | Nokta koy ya da *ama, de, -ıp* ile bağla. |
 
 - **İhtimali koru.** *may, can, tends to, usually* → `-abilir`, *genellikle*, *çoğu kez*. *The app may ask you to sign in.* → ~~Uygulama giriş ister.~~ → *Uygulama giriş isteyebilir.*
-- **Yaklaşıklık sözü sayının hemen yanında durur.** *in about ten days* → ~~on gün kadar içinde~~ → *on gün kadar sonra*.
+- **Yaklaşıklık sözü sayının hemen yanında durur.** *in about ten days* → ~~yaklaşık önümüzdeki on gün içinde~~ → *yaklaşık on gün sonra*.
 - **Deyimi yerli deyimle karşıla.** Karşılığı yoksa ya da cümleyi büküyorsa düz söyle, sözcük sözcük çevirme.
 - **Tonu da çevir.** Kaynak samimiyse Türkçesi de evde söylendiği gibi olsun: Gündelik sözcük, kısa pekiştirme ve sesleniş bilgi değil tondur. Kaynakta olmayan benzetme, örnek ve bilgi ise girmez.
 - **Tek terim.** İşi yapan birinin kullanacağı adı seç, metin boyunca değiştirme. Türkçede yerleşik adı yoksa ne olduğunu birkaç sözcükle söyle.
-- **Biçim.** *9:30 PM* → 21.30 · *1,200.5* → 1.200,5 · *50%* → %50 · *ten feet* → yaklaşık üç metre · başlıkta yalnız ilk kelime ve özel ad büyük.
+- **Biçim.** *9:30 PM* → 21.30 · *1,200.5* → 1.200,5 · *50%* → %50 · *ten feet* → yaklaşık üç metre · başlıkta şablon yoksa yalnız ilk kelime ve özel ad büyük.
 - **Hitap.** Kaynaktaki *you* bütün metinde ya *siz* ya *sen* olur. Genel anlamdaysa *insan* ya da edilgen de olabilir.
 
 İki dilin söz dizimi farkı için [01 §10](01-cumle-ve-bilgi-yapisi.md#ingilizce-iskelet).

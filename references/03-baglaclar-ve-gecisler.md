@@ -1,13 +1,13 @@
 # Türkçe Bağlaçlar (Referans Dokümanı)
 
-Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/Türkçeleştirme" yeteneğinin bağlaç çeşitliliği bölümünü besleyecek referans (ve / ama / çünkü üçlüsüne tek kalıp bağımlılığını kırmak için). Üç dokümanın ikincisi.
+Hazırlanma tarihi: 2026-12-13. Amaç: Dil modeline yüklenip "Türkçe yazım/Türkçeleştirme" yeteneğinin bağlaç çeşitliliği bölümünü besleyecek referans (ve / ama / çünkü üçlüsüne tek kalıp bağımlılığını kırmak için).
 
 ## Özet ve öneriler
 
 1. Bağlaç "ve, ama, çünkü" üçlüsünden çok geniş bir sınıf. Akademik sınıflamada (Korkmaz) bağlaçlar kökenine, biçimine ve işlevine göre ayrılır; cümle bağlayıcıları ayrıca açıklama, sonuç, üsteleme, sebep, zıtlık gruplarına bölünür. Aşağıdaki anlam grupları bu sınıflamadan ve TDK Sözlük'ten derlendi.
-2. TDK Sözlük'ün sözcük türü etiketi ile "bağlaç" listeleri örtüşmüyor: `ancak`, `dolayısıyla`, `öyleyse`, `bu yüzden`, `nitekim`, `ayrıca`, `üstelik` sözlükte zarf/isim/edat; `ama`, `fakat`, `lakin`, `oysa`, `zira`, `çünkü`, `madem`, `yani`, `yoksa`, `hatta`, `eğer` bağlaç. Skill'de "bağlaç" yerine "cümle bağlayıcısı" ifadesi kullan; ikisi de kapsanır.
+2. TDK Sözlük'ün sözcük türü etiketi ile "bağlaç" listeleri örtüşmüyor: `dolayısıyla`, `öyleyse`, `bu yüzden`, `nitekim`, `ayrıca`, `üstelik` sözlükte zarf/isim/edat; `ama`, `fakat`, `lakin`, `ancak` (aynı zamanda zarf), `oysa`, `zira`, `çünkü`, `madem`, `yani`, `yoksa`, `hatta`, `eğer` bağlaç. Bu rehberde ikisi birden "cümle bağlayıcısı" diye anılır.
 3. Kılavuz'un (27. baskı, TDK) açık kuralları: `ve, veya, yahut, ya…ya` önünde ve ardında virgül konmaz; tekrarlı bağlaçlar (hem…hem, ister…ister, ne…ne) önünde ve ardında virgül konmaz; bağlaç `da/de` ayrı yazılır, `ta/te` olmaz ve kesmeyle ayrılmaz; bağlaç `ki` ayrı (`belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki` bitişik).
-4. `ama / fakat / ancak` önünde virgül konup konmayacağı Kılavuz'da açıkça yok. Ders notları "ama"dan önce virgül önerir, "fakat/lakin"de zorunlu görmez; bir ikincil kaynak tersini yazıyor. Pratik öneri: iki bağımsız cümleyi bağlıyorsa virgül, kelime arası karşıtlıkta (ucuz ama sağlam) virgülsüz.
+4. `ama / fakat / ancak` önünde virgül konup konmayacağı Kılavuz'da açıkça yok. Ders notları "ama"dan önce virgül önerir, "fakat/lakin"de zorunlu görmez; bir ikincil kaynak tersini yazıyor. Bu rehberin tercihi: kısa cümlede ve kelime arası karşıtlıkta virgülsüz, uzun cümlede durak gerekiyorsa virgül ([07 §2](07-tdk-yazim-ve-noktalama.md)).
 5. Üslup düzeyi (resmî/günlük) sütunu kaynaklı değil, benim çıkarımımdır; TDK sözlük bu etiketi vermiyor, yalnız `lakin ► ama`, `zira ► çünkü`, `binaenaleyh ► bundan dolayı`, `mamafih ► bununla birlikte` yönlendirmesi var.
 6. Yığılma gözlemi (çıkarım): cümle başında `Ayrıca`, `Ancak`, `Sonuç olarak`, `Bunun yanı sıra`, `Dolayısıyla` yığılması. Çeşitleme için bağlaç yerine ek-fiil yapıları (-ince, -erek, -dığı için), sıralı cümle ve noktalama kullan.
 7. İki nokta ve virgül kimi yerde bağlacın işini görür. Noktalı virgül içinde virgül bulunan grupları ayırır, virgülsüz iki cümleyi bağlamak için virgül, nokta ya da ek yeter. Kurallar [07 §2](07-tdk-yazim-ve-noktalama.md#2-noktalama).
@@ -30,10 +30,10 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 | Sözcük | Sözlükteki tür | Not |
 |---|---|---|
 | ama, fakat, lakin, oysa, hâlbuki, zira, çünkü, madem, mademki, eğer, şayet, yani, yoksa, hatta, ve, veya, veyahut, yahut, ya da, ister, örneğin, mesela, bile, dahi, da, ki, gelgelelim | bağlaç | `lakin ► ama`, `zira ► çünkü`, `hâlbuki ► oysa`, `şayet ► eğer`, `örneğin/mesela ► söz gelişi` |
-| ancak | zarf ("yalnızca") | Karşıtlık bağlacı kullanımı sözlükte ayrı tanımlı değil; ders kitapları bağlaç sayar |
+| ancak | zarf ("yalnızca") ve bağlaç | Karşıtlık anlamı sözlükte bağlaç etiketlidir |
 | dolayısıyla, öyleyse, o hâlde, şu hâlde, bu yüzden, bu sebeple, bundan dolayı, binaenaleyh, ayrıca, nitekim, kısacası, aksine, tersine, öte yandan, mamafih, bununla birlikte, aksi hâlde | zarf | Cümle başı bağlayıcı olarak kullanılır |
 | üstelik | zarf ve isim | |
-| ile | edat | |
+| ile | edat ve bağlaç | *Ali ile Ayşe geldi* cümlesinde bağlaç, *trenle geldi* cümlesinde edat |
 | yine de, demek ki, sonuç olarak, özetle, daha doğrusu, bunun yanı sıra | sözlükte madde yok | Yaygın kullanım; bulunamadı |
 
 ## 2. Anlam grupları ve kullanım
@@ -44,16 +44,16 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 
 | Bağlaç | Anlam inceliği | Düzey | Noktalama ve yazım | Örnek |
 |---|---|---|---|---|
-| ama | Genel karşıtlık, itiraz, uyarı | günlük-nötr | Bağımsız iki cümle arasında önünde virgül (uygulama); sözcük arası karşıtlıkta virgülsüz | Çok denedi, ama sonuç değişmedi. / Ucuz ama sağlam. |
+| ama | Genel karşıtlık, itiraz, uyarı | günlük-nötr | Kısa cümlede ve sözcük arasında virgülsüz; uzun cümlede durak gerekiyorsa önüne virgül | Çok denedi ama olmadı. / Ucuz ama sağlam. |
 | fakat | Ama'nın yazı dili karşılığı | nötr-yazı | Önünde virgül ya da cümle başında | Plan sağlamdı, fakat zamanlama yanlıştı. |
 | lakin | Sözlük `ama`ya yönlendirir | edebî, eskimeye yatkın | Yazılışı TDK Sözlük'te `lakin` | Her şey hazırdı, lakin kimse gelmedi. |
 | ancak | Karşıtlık veya kısıtlama; resmî ve akademik metnin favorisi | resmî-akademik | Cümle başında; ardından virgül tercihe bağlı. Zarf "yalnızca" anlamıyla karıştırma | Veriler tutarlı. Ancak örneklem küçük. |
 | oysa / oysaki / hâlbuki | Beklenen ile gerçek arasında keskin aykırılık; sitemli ton | nötr-günlük | Genelde cümle başı; `oysaki`, `hâlbuki` bitişik (Kılavuz) | Herkes hazırdı. Oysa kimse haber vermemişti. |
-| ne var ki | Beklenmeyen engel, yumuşak karşıtlık | yazı dili | Ayrı yazılır; ardından virgül | Ne var ki, bütçe yetmedi. |
+| ne var ki | Beklenmeyen engel, yumuşak karşıtlık | yazı dili | Ayrı yazılır; ardından virgül tercihe bağlı | Ne var ki bütçe yetmedi. |
 | gelgelelim | Aynı anlam; anlatıcı sesi | edebî-sohbet | Bitişik; sözlükte bağlaç ve mecaz | Güzel bir fikirdi, gelgelelim kimse sahip çıkmadı. |
 | yine de | Taviz sonrası devam | nötr | Cümle başı; virgül tercihe bağlı | Yorgundu. Yine de toplantıya girdi. |
-| buna karşılık / öte yandan | İki yönlü değerlendirme | resmî-akademik | Cümle başı, ardından virgül | Yöntem hızlı. Buna karşılık maliyeti yüksek. |
-| bununla birlikte / bununla beraber / mamafih | Taviz | resmî-akademik (mamafih eskimiş) | Cümle başı, virgül | Bulgular umut verici. Bununla birlikte kanıt düzeyi düşük. |
+| buna karşılık / öte yandan | İki yönlü değerlendirme | resmî-akademik | Cümle başı; virgül tercihe bağlı | Yöntem hızlı. Buna karşılık maliyeti yüksek. |
+| bununla birlikte / bununla beraber / mamafih | Taviz | resmî-akademik (mamafih eskimiş) | Cümle başı; virgül tercihe bağlı | Bulgular umut verici. Bununla birlikte kanıt düzeyi düşük. |
 | aksine / tersine | Önceki yargının tersi | nötr | `Aksine` önünde virgül/nokta | Ağrı azalmadı, aksine arttı. |
 | gerçi … ama; her ne kadar … -sA da | Önce kabul, sonra itiraz (taviz) | nötr; "her ne kadar" resmî | `gerçi` sözlükte zarf | Gerçi haklıydı, ama üslubu yanlıştı. |
 
@@ -62,7 +62,7 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 | Bağlaç | İnce fark | Düzey | Noktalama ve yazım | Örnek |
 |---|---|---|---|---|
 | çünkü | Gerekçe cümlenin başı | nötr | Önünde virgül ya da nokta; ardında virgül yok. Bitişik yazılır | Erken yattım, çünkü sabah sınavım vardı. |
-| zira | Aynı; sözlük `çünkü`ya yönlendirir | yazı, edebî | Ayrı yazılır, ardında virgül yok | Toplantı ertelendi, zira katılım düşüktü. |
+| zira | Aynı; sözlük `çünkü`ye yönlendirir | yazı, edebî | Ardında virgül yok | Toplantı ertelendi, zira katılım düşüktü. |
 | madem / mademki | Karşı tarafın da kabul ettiği gerekçe ("değil mi ki") | nötr | Gerekçe cümle başta, ana cümle sonra; `mademki` bitişik | Madem geldin, biraz oturalım. |
 | -dığı için, -dığından, nedeniyle, yüzünden | Bağlaçsız gerekçe; resmî dilde tercih | resmî-akademik | `yüzünden` olumsuz sonuç tonu | Sonuçlar, örneklem küçük olduğu için temkinle yorumlanmalı. |
 | ki (amaç) | Önce eylem, sonra amaç | sohbet-edebî | Ayrı yazılır | Erken çıktım ki yetişeyim. |
@@ -77,21 +77,21 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 | böylece / böylelikle | Süreç sonucu | nötr | Cümle içinde veya başta | Notları düzenledim, böylece tekrar kolaylaştı. |
 | demek ki | Gözlemden çıkarım | nötr-sohbet | Ayrı yazılır (Kılavuz: ki ayrı) | Işık yanıyor, demek ki evde. |
 | öyleyse / o hâlde / şu hâlde | Akıl yürütmede "buna göre" | nötr-yazı | `öyleyse` bitişik; `o hâlde`, `şu hâlde` ayrı (sözlük) | Herkes kabul ediyor, öyleyse oylayalım. |
-| sonuç olarak / kısacası / özetle | Özetleme, kapanış | nötr; art arda sıralanınca yapay durur | Cümle başı; virgül | Kısacası, plan işliyor. |
+| sonuç olarak / kısacası / özetle | Özetleme, kapanış | nötr; art arda sıralanınca yapay durur | Cümle başı; virgül tercihe bağlı | Kısacası plan işliyor. |
 
 ### 2.4 Ekleme / derecelendirme
 
 | Bağlaç | İnce fark | Düzey | Noktalama ve yazım | Örnek |
 |---|---|---|---|---|
-| ve | Eş görevli sözcük/öbek/cümle | tüm | Önünde ve ardında virgül yok (Kılavuz); üç öğede son virgül yerine ve | Elma, armut ve kiraz aldım. |
-| ile | Birliktelik, araç (edat) | tüm | Ayrı veya eke bitişik (`arkadaşıyla`) | Ali ile Ayşe geldi. |
+| ve | Eş görevli sözcük/öbek/cümle | tüm | Önünde ve ardında virgül yok (Kılavuz); üç ögede son virgül yerine ve | Elma, armut ve kiraz aldım. |
+| ile | Birliktelik, araç (edat); iki ögeyi bağlama (bağlaç) | tüm | Ayrı veya eke bitişik (`arkadaşıyla`) | Ali ile Ayşe geldi. |
 | hem … hem (de) | İkisi birlikte, vurgu | nötr | Tekrarlı bağlaç: önünde ve ardında virgül yok | Hem çalıştı hem dinlendi. |
 | da / de | Ekleme, "ayrıca"; sözlükte bağlaç | tüm | Ayrı yazılır; ünlü uyumuna uyar; `ta/te` olmaz; kesmeyle ayrılmaz; pekiştirme `da/de`'den sonra virgül yok | Sen de gel. |
 | ayrıca | Yeni bir madde ekler | nötr-yazı | Cümle başı | Ayrıca ödeme planı sunulur. |
 | üstelik | Ekleme + şiddetlendirme | nötr-sohbet | Cümle başı | Üstelik yol da kapalıydı. |
 | hatta | Derecelendirme (bile) | nötr | Önünde virgül | Sevmedi, hatta tiksindi. |
 | dahası / bir de / kaldı ki | Fazlası; ek gerekçe | nötr-yazı | `kaldı ki` ayrı | Zamanımız yok, kaldı ki elde veri de yok. |
-| bunun yanı sıra | Paralel ek bilgi | resmî-yazı; sık kullanımı yapay | Cümle başı + virgül | Bunun yanı sıra maliyet düştü. |
+| bunun yanı sıra | Paralel ek bilgi | resmî-yazı; sık kullanımı yapay | Cümle başı; virgül tercihe bağlı | Bunun yanı sıra maliyet düştü. |
 
 ### 2.5 Seçenek / dönüşümlülük
 
@@ -160,7 +160,7 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 | Sıralı cümleler | Virgülle ayrılır; içinde virgül varsa noktalı virgül | [resmî] Kılavuz |
 | Ara söz / ara cümle (ör. `dolayısıyla`, `yani`, `başka bir deyişle`) | Başına ve sonuna virgül (veya kısa çizgi) | [resmî] Kılavuz |
 | Cümle başı bağlayıcı (Ancak, Ayrıca, Bu nedenle) | Ardından virgül zorunlu değil, tercihe bağlı; tutarlı ol | [çıkarım] Kılavuz'da açık madde yok |
-| ama / fakat / lakin önünde virgül | Ders notları: ama'dan önce virgül; fakat/lakinde zorunlu değil. İkincil bir inceleme ise önünde/ardında virgül kullanılmadığını aktarıyor. Pratikte bağımsız cümleleri ayırırken virgül | [bağımsız] çelişkili, uygulama |
+| ama / fakat / lakin önünde virgül | Ders notları: ama'dan önce virgül; fakat/lakinde zorunlu değil. İkincil bir inceleme ise önünde/ardında virgül kullanılmadığını aktarıyor. Bu rehberde kısa cümle virgülsüz, uzun cümlede durak gerekiyorsa virgül | [bağımsız] çelişkili, uygulama |
 | Eski Kılavuz (2000) | "ancak, ama, lâkin, fakat, çünkü" önünde noktalı virgül önerilmiş; 2005 ve sonrası baskılarda bu kullanım listelenmiyor | [bağımsız] ikincil (arama özeti), tam metin doğrulanmadı |
 
 ## 4. Yazım denetimi (resmî, Yazım Kılavuzu 27. baskı)
@@ -213,7 +213,7 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 
 | # | Kaynak | Etiket | Kullanım |
 |---|---|---|---|
-| 1 | https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html | [resmî] TDK Yazım Kılavuzu (çevrimiçi, "Deneme Sürümü" etiketli) | Virgül, bağlaç uyarıları |
+| 1 | https://yazim.tdk.gov.tr/content/09-noktalama-isaretleri.html | [resmî] TDK Yazım Kılavuzu (çevrim içi, "Deneme Sürümü" etiketli) | Virgül, bağlaç uyarıları |
 | 2 | https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html | [resmî] | da/de, ki, mı, ile, ek-fiil yazımı |
 | 3 | https://yazim.tdk.gov.tr/content/05-buyuk-harflerin-kullanildigi-yerler.html | [resmî] | Özel ad başlığında ve, ile, da küçük harf |
 | 4 | https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/ (13 Şubat 2019) ve .../baglac-olan-kinin-yazilisi/ | [resmî] | da/de, ki |
@@ -228,5 +228,5 @@ Bağlaç, ilgeç/edattan şu bakımdan ayrılır: bağlaçlar öbek kurmaz ve ge
 - Üslup düzeyi (resmî/günlük) sütunu çıkarımdır; sözlük etiket vermiyor, ders notları sistematik düzey vermiyor.
 - `ama/fakat/lakin` önünde virgül: Kılavuz sessiz, kaynaklar çelişkili; belgedeki öneri uygulamadır.
 - `Ne … ne` ve `ne yazık ki` gibi kalıpların bazıları sözlükte yalnızca öbek madde; Korkmaz'ın tam sınıflama tablosuna ulaşamadım (özet aktarımdan).
-- `yine de, demek ki, sonuç olarak, özetle, daha doğrusu, bunun yanı sıra` TDK Sözlük'te madde olarak bulunamadı; kullanımları dilbilgisi pratiğinden.
+- `yine de, demek ki, sonuç olarak, özetle, daha doğrusu, bunun yanı sıra` TDK Sözlük'te madde olarak bulunamadı; kullanımları dil bilgisi pratiğinden.
 - Cümle başında `ve` için resmî kural bulunamadı.

@@ -1,5 +1,19 @@
 # Değişiklik günlüğü
 
+## 5.2.0 (2026-12-27)
+
+### Değişti
+- Çelişen kurallar tek karara bağlandı: *ama* ve *fakat* önünde virgül, cümle başı bağlayıcıdan sonra virgül, sıralı cümlede noktalı virgül, düğmede hitap, isteğin metindeki yeri.
+- Devrik cümle artık çeşitlendirmenin ilk çaresi değil: yapay zekâ metinlerinde insan metinlerinden çok daha sık görülüyor (01 §2). Yalnız vurgu ya da ses gerektirdiğinde seçilir.
+- Çıkış yolu ve okura etki, yalnız kaynakta varsa yazılır; olgu kilidiyle çelişen iki kural yumuşatıldı.
+- Deyim için sayı sınırı kaldırıldı.
+- Açıklamaya *Türkçeleştir*, *doğallaştır*, *yapay durmasın* ve *imla* istekleri geri eklendi.
+
+### Düzeltildi
+- *ancak* ve *ile* için eksik sözlük bilgisi, *çünküye* eki, *öge*, *dil bilgisi* ve *çevrim içi* yazımları, bir sayım hatası ve kendi kuralına uymayan örnekler.
+- Beceriyi geliştirene yazılmış notlar talimat olmaktan çıkarıldı.
+- Denetim etiketlerine betiğin zaten ürettiği **Y** (olası yazım hatası) eklendi.
+
 ## 5.1.2 (2026-12-26)
 
 ### Değişti

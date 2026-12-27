@@ -190,7 +190,7 @@ Köşeli ayraçtaki niyet dönüşüme yetki verir. Kaynak kesin tahmin bildiriy
 
 - *yolda idi* → *yoldaydı* Bitişik biçim seçildiğinde.
 - *Yarın gelecekmişiniz.* → *Yarın gelecekmişsiniz.*
-- *[Plan belli, sonucu bilinmiyor.] Gelmesi planlanmıştı ama gelmedi.* → *Gelecekti.*
+- *[Plan belli, sonucu bilinmiyor.] Gelmesi planlanmıştı.* → *Gelecekti.*
 - *[Eski alışkanlık.] Eskiden her pazar geliyordur.* → *Eskiden her pazar gelirdi.*
 
 ## 8. Kurallı birleşik fiiller
