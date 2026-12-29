@@ -4,7 +4,7 @@ Video, podcast veya başka bir sözlü anlatım yazarken ilk dinleyişte anlaş�
 
 ## İçindekiler
 
-- [1. İlk dinleyişte anlaşılma](#1-ilk-dinleyişte-anlaşılma)
+- [1. İlk dinleyişte anlaşılma](#1-i̇lk-dinleyişte-anlaşılma)
 - [2. Cümle ve nefes](#2-cümle-ve-nefes)
 - [3. Cümle odağı ve kelime vurgusu](#3-cümle-odağı-ve-kelime-vurgusu)
 - [4. Okunuş ve yazılış](#4-okunuş-ve-yazılış)

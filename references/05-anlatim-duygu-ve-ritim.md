@@ -8,7 +8,7 @@ Hikâye, deneme, diyalog veya kişisel bir metin yazarken duygunun cümlede nas�
 - [2. Duygu ve tutum atlası](#2-duygu-ve-tutum-atlası)
 - [3. Sıcaklık ve sahte empati](#3-sıcaklık-ve-sahte-empati)
 - [4. Ünlemler ve noktalama](#4-ünlemler-ve-noktalama)
-- [5. İkilemenin ritim işlevi](#5-ikilemenin-ritim-işlevi)
+- [5. İkilemenin ritim işlevi](#5-i̇kilemenin-ritim-işlevi)
 - [6. Anlatı teknikleri](#6-anlatı-teknikleri)
 - [7. Söz sanatlarının ölçüsü](#7-söz-sanatlarının-ölçüsü)
 - [8. Açılış ve kapanış](#8-açılış-ve-kapanış)
