@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/kapak.png" alt="Türkçe Usta kapağı: ç, ğ, ı, ö, ş ve ü harfleri" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/logo.svg" width="96" height="96" alt="Türkçe Usta logosu: dolma kalem ucu ve yumuşak g işareti">
+  <img src="docs/kapak.png" alt="Türkçe Usta kapağı: Yapay zekâya doğal Türkçe yazdırır." width="100%">
 </p>
 
 <h1 align="center">Türkçe Usta</h1>
